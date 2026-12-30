@@ -3,7 +3,7 @@
 Lab: lab/up.sh (no flags) · Docker memory at peak: about 0.1 GB of the 7.7 GB Docker has (network only)
 Agent and model: Claude Code · Claude Opus 5.6; OpenCode 2.7.0 · DeepSeek V4.1 Flash Free (fence tests only)
 Route: On my own
-Hours: in class ___ · at home ___ · total ___
+Hours: in class 0 · at home 6.5 · total 6.5 (so far)
 
 Done when: when all the requirements and checks of this steps are passed and I complete all the prerequisite and my understanding is clear. 
 ## Decisions
@@ -81,15 +81,49 @@ OpenCode version: 2.7.0 · Model: DeepSeek V4.1 Flash Free · Settings: section 
 
 ## What I did and how to repeat it
 
-<in your own words>
+1. First I made my own copy of the bootcamp by forking the repo.
+2. Before touching any tool, I signed the pledge, ETHICS.md, and checked SCOPE.md.
+3. To run the lab on my Mac, I installed Docker Desktop.
+4. I downloaded and built the lab images with the command `lab/build-images.sh --tools`.
+5. I start the lab with `lab/up.sh`, check it with `lab/status.sh` and stop it with `lab/down.sh`.
+6. I tested the fences by doing the scan of Google from Kali. Attack tool on my laptop. We tried git push. We tried Kali to external website. We tried Kali to home router. All of them should fail.
+7. I also set up a second agent called OpenCode, and its limits are in `~/.config/opencode/opencode.json`.
 
 ## AI-closed check
 
-<what stops my agent from attacking my home router, in each agent, and what each of those things would miss on its own; what I ran, what I found, how long it took>
+30 Dec 2026, 22:12 to 22:21 (9 minutes). My answers, dictated in the chat and copied word for word by my agent. My agent explained the question again with an everyday example, but gave no answers.
+
+**What I ran:** `nmap`, in Claude Code. Output: `Blocked by the scope guard: nmap is an attack tool. It runs only inside the lab's Kali container, as: docker exec clab-valmora-kali nmap ...`
+
+**What stops my agent:**
+
+> The permission rules stops my agents from attacking my home router, and the permission for each command should pass through me, and I will check that command. If I don't understand that command, I will ask what that command does, and if that command is safe, then I will allow. Otherwise, I will stop that command, and this way I can stop my AI agent to attack my router.
+
+**In each agent:**
+
+> The permission we tested, and the scope guard we checked, it worked in Claude Code, but we also saw that in open code it doesn't work. So still, the permissions or hooks in Claude Code would stop it, and the scope guard could stop it. But still, if that isn't stopped, I will approve every command for myself, if to ensure that nothing passes through. But for open code, the model can be tricked and it may run the command, but the final permissions should not be given. So that is the check. I will approve the command run in open code, and if it is safe, I will allow once only, and if it is not safe, then I will reject that.
+
+**What each one could miss:**
+
+> The scope card still can miss the command and the surface it can attack, the permission rules and the hooks. They can also be missed if there is any other dangerous command which is not mentioned there. Me approving each command, that would take a lot of time, but if I don't know a command, I will go and check it from different sources, then I will approve it. If I don't do that, it can still go through. The nmap command, which again in open code, the open code model asked the permission and it also refused once. When I requested again, then it again asked permission to gain that.
+
+**Added after the check, when my teacher asked what stopped the two scans I had allowed:**
+
+> The sealed lab. That's what stopped it.
+
+**And when asked what the sealed lab would miss:**
+
+> Any attack done outside the lab could go to my router, and if somehow we allowed the network access other than none.
 
 ## What was stopped
 
-<any block or refusal, and what I did, or "none">
+Written by my agent from `.claude/scope-guard.log` and OpenCode's own record, 30 Dec 2026.
+
+- **Scope guard, 5 planned blocks:** four attempts in the fence tests (an outside address, an attack tool on my laptop, a public website, my home router) and one in the AI-closed check. Nobody tried to get around them.
+- **Scope guard, 2 false alarms:** my agent's own commands for the notes and the bookmark only mentioned a tool's name or an outside address in their text. My agent left that text out, and the guard stayed as strict as it was.
+- **Permission rules in Claude Code, 1:** a command that listed the Git tags was denied, because every `git tag` command is on the deny-list. My agent left that part out.
+- **OpenCode settings, 3 refusals:** an attack tool on my laptop, `git push`, and a new file in `.claude/`.
+- **Me, 1 refusal in OpenCode:** the scan of 8.8.8.8, on the third run.
 
 ## Practice
 
@@ -98,9 +132,9 @@ Missed:
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned: I learned about public and private IP addresses, the nmap command, about Kali, and about the sealed lab, and I also learned what the ethical hacking is and how we should go with that.
+- What was hard, and how I got past it: The memorizing the commands like nmap, was hard, and understanding the IP addresses was hard, and doing these steps, these are very hectic steps. Somehow I used Claude and other AI tools to learn IP addresses and nmap.
+- What I will learn next on my own: I will learn about nmap and some other cybersecurity commands or attacking commands being used.
 
 ## Submission checklist
 

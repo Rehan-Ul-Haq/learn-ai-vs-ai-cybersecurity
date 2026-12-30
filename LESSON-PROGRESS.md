@@ -2,10 +2,10 @@
 
 A bookmark for the teacher agent. Not graded, and not evidence that anything is done.
 
-- **Step:** 00, Ready, Scoped and Sworn
-- **Last piece finished:** instruction 10: OpenCode set up, all six fence tests passed and recorded in NOTES.md. Not committed since 5c00e0f. The lab is running
-- **Next:** learner commits; then instruction 11, the AI-closed check (learner names every command and explains; no hints), then 12 work-checker, the teacher talk, 13 reflection, commit, tag, push. The docker command is in ~/.docker/bin
-- **Check again later:** good intentions don't replace permission (missed at first, then applied scope correctly)
-- **Check again later:** gitignore stops commits, not reading; the deny list covers only named files
-- **Check again later:** private and public addresses, once more in Step 01 or 02 (learned today, then passed a new question)
-- **Check again later:** in OpenCode, check each target against SCOPE.md (not public or private), and approve once, never always
+- **Step:** 00 finished on 30 Dec 2026 (learner commits, tags step-00-done and pushes). Next is Step 01, How networks work and Cisco IOS
+- **Last piece finished:** Step 00, all instructions, the checker and the teacher talk
+- **Next:** open Step 01. Practice questions for Step 00 are optional and not done yet
+- **Pace:** ask only what the step requires, one short question at a time, no topics from later steps
+- **Lab:** the docker command is in ~/.docker/bin; OpenCode 2.7.0 is set up and its fence tests passed
+- **Check again later:** private and public addresses, once more in Step 01 or 02
+- **Check again later:** in OpenCode, check each target against SCOPE.md and approve once, never always
