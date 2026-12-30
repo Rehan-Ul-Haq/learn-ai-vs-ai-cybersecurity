@@ -70,7 +70,7 @@ A bootcamp that only works for its worked example hasn't taught anything. Doing 
 
 ### What good looks like
 
-The new company's lab runs; its top attacks were found and fixed with tests and detections; Sentinel serves it with the cross-tenant suite passing; the timed drill ran end to end; and a non-technical board member could read the proposal and decide.
+The new company's lab runs; its top attacks were found and fixed with tests and detections; Sentinel serves it with the cross-tenant suite passing; the timed drill ran end to end; and a non-technical board member could read the proposal, see which gaps to close first, and decide.
 
 ### How your agent reaches the tools
 
@@ -130,7 +130,7 @@ Add my capstone company to Sentinel as a new tenant, connect its lab through its
 Run a timed incident on the capstone company: Sentinel first, me approving, my runbook adapted to the sector. Record the timeline, the evidence and the notifications.
 ```
 
-**7.** Find the client's gaps, assess production readiness and write the proposal. The profile comes first, as in step 32: you set the targets and the priorities.
+**7.** Find the client's gaps, assess production readiness and write the proposal. The profile comes first, as in step 32: you set the targets and the priorities. Your capstone company is invented, so its profile can stand in your public fork. A real client's profile lists its weak places, so it belongs in a private place that the client agrees to.
 
 ```text
 Write capstone/security-profile.md for my capstone company, in the form of governance/security-profile.md from step 32: 12 outcomes of NIST CSF 2.0 that matter most to this sector and its crown jewel, with at least one from each of the six functions, and their numbers and wording copied from the framework itself. Fill in the Current Profile as the company is now, after my fixes, only from evidence in capstone/. Leave the targets and the priorities empty, and stop. When I've filled them in, challenge them, list the gaps and draft the action plan with me.

@@ -73,7 +73,7 @@ An incident runbook with a kill switch (app off, branches on); a timed live dril
 
 ### What good looks like
 
-The drill runs from first alert to closure inside its time box, with the kill switch used, evidence captured with a chain of custody, notifications drafted on time and a post-mortem written; and every answer in the auditor's questionnaire links to real evidence in your fork.
+The drill runs from first alert to closure inside its time box, with the kill switch used, evidence captured with a chain of custody, notifications drafted on time and a post-mortem written; every answer in the auditor's questionnaire links to real evidence in your fork, or says that there is none; and you can name the bank's five biggest gaps and what closes each one.
 
 ### How your agent reaches the tools
 
@@ -141,10 +141,10 @@ Help me structure the post-mortem: timeline, what went well, what didn't, causes
 Create governance/control-map.md linking each control built in this bootcamp to ISO 27001 Annex A, NIST CSF 2.0 functions and my regulator's framework, with the evidence file in my fork for each. Add a risk register.
 ```
 
-Now compare the bank's security today with the security it needs. Fill in the targets and the priorities yourself, before you ask your agent about them.
+Now compare the bank's security today with the security it needs. Change any outcome in the table that doesn't belong there, then fill in the targets and the priorities yourself, before you ask your agent about them. A target isn't always 5: choose the level that fits the risk, the regulator's rules and what the bank can pay for, and write one line on why.
 
 ```text
-Write governance/security-profile.md, as NIST's quick-start guide for Organizational Profiles describes (https://doi.org/10.6028/NIST.SP.1301). Make a table of the 12 outcomes of NIST CSF 2.0 that matter most to Valmora, with at least one from each of the six functions. Copy each outcome's number and wording from the framework itself (https://doi.org/10.6028/NIST.CSWP.29), not from memory. Fill in the Current Profile only from my fork: what we do today, a rating from 1 (not started) to 5 (done and tested), and the evidence file or "no evidence". Leave the target and the priority of each outcome empty, and stop. I fill them in.
+Write governance/security-profile.md, as NIST's quick-start guide for Organizational Profiles describes (https://doi.org/10.6028/NIST.SP.1301). Make a table of the 12 outcomes of NIST CSF 2.0 that matter most to Valmora, with at least one from each of the six functions. Copy each outcome's number and wording from the framework itself (https://doi.org/10.6028/NIST.CSWP.29), not from memory. Fill in the Current Profile only from my fork: what we do today, a rating from 1 (not started) to 5 (done and tested), and the evidence file or "no evidence". Leave the target, the priority and the reason of each outcome empty, and stop. I fill them in.
 ```
 
 ```text
@@ -154,7 +154,7 @@ I've filled in the targets and the priorities in governance/security-profile.md.
 Then face the auditor.
 
 ```text
-Write the 15 questions that a bank's auditor would ask Valmora in governance/auditor-questionnaire.md, and show them to me. After my yes, answer them one by one, each answer linking to evidence. Mark any question where we have no evidence, and link it to its gap in governance/security-profile.md if it has one.
+Write the 15 questions that an auditor would ask Valmora, based on my regulator's framework, in governance/auditor-questionnaire.md, and show them to me. After my yes, answer them one by one, each answer linking to evidence. Mark any question where we have no evidence, and link it to its gap in governance/security-profile.md if it has one.
 ```
 
 **8. AI-closed check.** Given an incident timeline with AI closed, say what should have happened in the first fifteen minutes that didn't, and why. Close the chat's suggestions: you name every command, your agent only runs it, and you read and explain the output yourself. Record it in `NOTES.md` (what you ran, what you found, how long it took).
