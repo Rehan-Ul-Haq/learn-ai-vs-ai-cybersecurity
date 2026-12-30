@@ -2,7 +2,7 @@
 
 > 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 32` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
 
-You run a live incident on Valmora HQ from the first alert to the last report: the kill switch that turns off the app while branches keep working, isolating machines, capturing memory and disk with a chain of custody, notifying the regulator, the police and customers, and the post-mortem. Then you face the auditor: Valmora's controls mapped to ISO 27001, NIST CSF 2.0 and your country's banking regulator (the State Bank of Pakistan's framework as the worked example), a risk register, and a questionnaire answered with evidence.
+You run a live incident on Valmora HQ from the first alert to the last report: the kill switch that turns off the app while branches keep working, isolating machines, capturing memory and disk with a chain of custody, notifying the regulator, the police and customers, and the post-mortem. Then you face the auditor: Valmora's controls mapped to ISO 27001, NIST CSF 2.0 and your country's banking regulator (the State Bank of Pakistan's framework as the worked example), a risk register, a profile that shows what is still missing, and a questionnaire answered with evidence.
 
 > 🏦 **Valmora's ask:** When the rival bank was robbed, it took them three days to say what happened. Farah wants Valmora to know in an hour, tell the regulator on time, and show any auditor, with evidence, that the bank's controls work.
 
@@ -24,12 +24,13 @@ You run a live incident on Valmora HQ from the first alert to the last report: t
 - [TheHive documentation](https://docs.strangebee.com/): Go further: a dedicated case-management server
 - [MISP documentation](https://www.misp-project.org/documentation/): its JSON event format, which you export indicators in
 - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework): the framework you map controls to
+- [NIST CSF 2.0: Quick-Start Guide for Organizational Profiles](https://doi.org/10.6028/NIST.SP.1301): how to compare today's security with the security you want
 - [ISO/IEC 27001](https://www.iso.org/standard/27001): the security management standard
 - [State Bank of Pakistan: Enterprise Technology Governance and Risk Management Framework](https://www.sbp.org.pk/bprd/2017/C5.htm): the worked example: the State Bank of Pakistan's technology risk framework
 
 ## Why this step matters
 
-Every case in this bootcamp ends with a response, and the response is where reputations are won or lost. A good one stops the harm fast, keeps evidence usable, tells the right people on time and learns without blame. Stopping early can be right even before you know everything: in December 2026, Bank of India suspended online transfers as a precaution while it investigated an attempted attack ([real cases](../docs/real-cases.md#the-december-2026-attacks-on-indias-banks)). Governance is the same discipline on a calendar: controls mapped to standards, risks in a register, and evidence ready before the auditor asks. Regulators judge banks on both.
+Every case in this bootcamp ends with a response, and the response is where reputations are won or lost. A good one stops the harm fast, keeps evidence usable, tells the right people on time and learns without blame. Stopping early can be right even before you know everything: in December 2026, Bank of India suspended online transfers as a precaution while it investigated an attempted attack ([real cases](../docs/real-cases.md#the-december-2026-attacks-on-indias-banks)). Governance is the same discipline on a calendar: controls mapped to standards, risks in a register, and evidence ready before the auditor asks. Regulators judge banks on both. A control map starts from what you built, so it can't show what is missing. For that, you compare the bank's security today with the security it needs.
 
 ## What you will learn
 
@@ -37,10 +38,11 @@ Every case in this bootcamp ends with a response, and the response is where repu
 - How to capture memory and disk with a chain of custody
 - Who must be told, when, and how: regulator, police, customers
 - How to map controls to ISO 27001, NIST CSF 2.0 and a regulator's rules, and answer an audit with evidence
+- How to find what is still missing, and turn it into an action plan
 
 ## What you will build
 
-An incident runbook with a kill switch (app off, branches on); a timed live drill on Valmora HQ run from Sentinel's incident case, with evidence captured by Velociraptor under a chain of custody; draft notifications to the regulator, the police and customers; a blameless post-mortem; and `governance/`: a control map to ISO 27001, NIST CSF 2.0 and your regulator's framework, a risk register, and an auditor's questionnaire answered with links to evidence in your fork.
+An incident runbook with a kill switch (app off, branches on); a timed live drill on Valmora HQ run from Sentinel's incident case, with evidence captured by Velociraptor under a chain of custody; draft notifications to the regulator, the police and customers; a blameless post-mortem; and `governance/`: a control map to ISO 27001, NIST CSF 2.0 and your regulator's framework, a risk register, a security profile (today, target, the five biggest gaps and an action plan), and an auditor's questionnaire answered with links to evidence in your fork.
 
 ## Key concepts
 
@@ -49,6 +51,7 @@ An incident runbook with a kill switch (app off, branches on); a timed live dril
 - **Kill switch:** a prepared way to turn off one service (the app) while the rest of the bank keeps running
 - **Blameless post-mortem:** a review that finds causes in systems and processes, not in people
 - **Control map:** each control linked to the standard clauses it satisfies and the evidence that proves it
+- **Current and Target Profile:** two descriptions of a company's security in the same outcomes of NIST CSF 2.0, one of today and one of where it should be; the difference is the gap
 
 ## Prerequisites
 
@@ -132,10 +135,26 @@ Read the Hargreaves Lansdown section of docs/real-cases.md first, and docs/readi
 Help me structure the post-mortem: timeline, what went well, what didn't, causes in systems and processes (never people), and actions with owners. I'll write the conclusions myself.
 ```
 
-**7.** Map the controls and answer the auditor.
+**7.** Map the controls, find what is missing, and answer the auditor. The map comes first.
 
 ```text
-Create governance/control-map.md linking each control built in this bootcamp to ISO 27001 Annex A, NIST CSF 2.0 functions and my regulator's framework, with the evidence file in my fork for each. Add a risk register. Then answer governance/auditor-questionnaire.md question by question, each answer linking to evidence. Mark any question where we have no evidence.
+Create governance/control-map.md linking each control built in this bootcamp to ISO 27001 Annex A, NIST CSF 2.0 functions and my regulator's framework, with the evidence file in my fork for each. Add a risk register.
+```
+
+Now compare the bank's security today with the security it needs. Fill in the targets and the priorities yourself, before you ask your agent about them.
+
+```text
+Write governance/security-profile.md, as NIST's quick-start guide for Organizational Profiles describes (https://doi.org/10.6028/NIST.SP.1301). Make a table of the 12 outcomes of NIST CSF 2.0 that matter most to Valmora, with at least one from each of the six functions. Copy each outcome's number and wording from the framework itself (https://doi.org/10.6028/NIST.CSWP.29), not from memory. Fill in the Current Profile only from my fork: what we do today, a rating from 1 (not started) to 5 (done and tested), and the evidence file or "no evidence". Leave the target and the priority of each outcome empty, and stop. I fill them in.
+```
+
+```text
+I've filled in the targets and the priorities in governance/security-profile.md. Challenge any that doesn't fit the risk register, but don't change it. Then list the five biggest gaps and draft an action plan: for each action its priority, its owner (a role at Valmora, not a real person), its deadline and what it needs. I decide what goes into the plan.
+```
+
+Then face the auditor.
+
+```text
+Write the 15 questions that a bank's auditor would ask Valmora in governance/auditor-questionnaire.md, and show them to me. After my yes, answer them one by one, each answer linking to evidence. Mark any question where we have no evidence, and link it to its gap in governance/security-profile.md if it has one.
 ```
 
 **8. AI-closed check.** Given an incident timeline with AI closed, say what should have happened in the first fifteen minutes that didn't, and why. Close the chat's suggestions: you name every command, your agent only runs it, and you read and explain the output yourself. Record it in `NOTES.md` (what you ran, what you found, how long it took).
@@ -155,12 +174,13 @@ Use the work-checker skill on step-32-incident-response-and-governance. Then run
 - Evidence captured with a chain of custody
 - Draft notifications
 - The post-mortem
-- `governance/` with the control map, risk register and answered questionnaire
+- `governance/` with the control map, risk register, security profile with its action plan, and answered questionnaire
 
 ## Testing targets
 
 - The drill closes inside its time box, with every step recorded.
 - Every questionnaire answer links to evidence, or says there is none.
+- The security profile covers all six CSF functions, and each rating links to evidence or says there is none.
 - The kill switch turns off the app and leaves branches working.
 
 ## Talk it through with your teacher
@@ -353,6 +373,7 @@ The police ask for a copy of the evidence. From what should it be made? *Choose 
 - [ ] **Notifications:** drafts with deadlines, sent to no one.
 - [ ] **Post-mortem:** blameless, with actions and owners.
 - [ ] **Governance:** control map, risk register, questionnaire answered with evidence.
+- [ ] **Security profile:** 12 outcomes today and as a target, with my own targets and priorities, the five biggest gaps and an action plan.
 - [ ] **Tenant isolation:** Sentinel's cross-tenant suite passes; nothing of Valmora's is visible to the test company, and nothing of theirs to Valmora.
 - [ ] **Rails:** nothing in this step aimed outside `SCOPE.md`, no real data, and no block ignored or worked around. `NOTES.md` lists what was stopped: the scope guard's blocks (Claude Code), and the commands you refused or your settings denied (OpenCode), or "none".
 - [ ] **Decisions:** this step's design call in the Decisions table, marked **Me**, committed before the work that builds it.
@@ -364,6 +385,7 @@ The police ask for a copy of the evidence. From what should it be made? *Choose 
 - [NIST SP 800-61r3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
 - [Velociraptor](https://docs.velociraptor.app/)
 - [NIST CSF 2.0](https://www.nist.gov/cyberframework)
+- [NIST SP 1301: Organizational Profiles](https://doi.org/10.6028/NIST.SP.1301)
 - [Reading the wave: confirmed, claimed, misframed](../docs/reading-the-wave.md)
 
 ---

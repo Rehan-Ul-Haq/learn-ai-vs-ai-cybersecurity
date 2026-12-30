@@ -2,7 +2,7 @@
 
 > 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 33` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
 
-You do the whole bootcamp again, for a new client, on your own. You choose a sector (a hospital by default), design its network, build its lab, red-team it, defend it and respond to a timed incident. Sentinel serves it as a second tenant with the cross-tenant suite passing. You hand over a professional report with a production-readiness assessment and a one-page proposal: monthly cost, price, service levels, data-protection duties and known limits. Then you defend it.
+You do the whole bootcamp again, for a new client, on your own. You choose a sector (a hospital by default), design its network, build its lab, red-team it, defend it and respond to a timed incident. Sentinel serves it as a second tenant with the cross-tenant suite passing. You hand over a professional report with a production-readiness assessment and a one-page proposal: monthly cost, price, service levels, data-protection duties, known limits and the three gaps to close first. Then you defend it.
 
 > 🏦 **Valmora's ask:** Farah has referred you to a friend who runs a hospital group. The hospital wants what Valmora has: a network that holds, a 24/7 AI defender, and a proposal it can take to its board.
 
@@ -24,6 +24,7 @@ You do the whole bootcamp again, for a new client, on your own. You choose a sec
 
 - [MITRE ATT&CK](https://attack.mitre.org/): the new sector's likely attacks
 - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework): the client's control map
+- [NIST CSF 2.0: Quick-Start Guide for Organizational Profiles](https://doi.org/10.6028/NIST.SP.1301): the client's gaps, which your proposal answers
 - [NIST SP 800-115: technical guide to security testing](https://csrc.nist.gov/pubs/sp/800/115/final): the report
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework): the AI risk section of your assessment
 
@@ -40,7 +41,7 @@ A bootcamp that only works for its worked example hasn't taught anything. Doing 
 
 ## What you will build
 
-`capstone/`: the new company's network design and lab (topology file and configs), a red-team report and the fixes with tests, detection rules, Sentinel serving it as a second tenant with the cross-tenant suite passing, a timed incident drill, `REPORT.md`, `production-readiness.md` (what running Sentinel for this client would take) and `proposal.md` (one page: monthly operating cost, subscription price, service levels, data-protection duties, known limits).
+`capstone/`: the new company's network design and lab (topology file and configs), a red-team report and the fixes with tests, detection rules, Sentinel serving it as a second tenant with the cross-tenant suite passing, a timed incident drill, `REPORT.md`, `security-profile.md` (the client's security today, its target and the gaps), `production-readiness.md` (what running Sentinel for this client would take) and `proposal.md` (one page: monthly operating cost, subscription price, service levels, data-protection duties, known limits, the three gaps to close first).
 
 ## Key concepts
 
@@ -129,10 +130,14 @@ Add my capstone company to Sentinel as a new tenant, connect its lab through its
 Run a timed incident on the capstone company: Sentinel first, me approving, my runbook adapted to the sector. Record the timeline, the evidence and the notifications.
 ```
 
-**7.** Assess production readiness and write the proposal.
+**7.** Find the client's gaps, assess production readiness and write the proposal. The profile comes first, as in step 32: you set the targets and the priorities.
 
 ```text
-Help me draft capstone/production-readiness.md (uptime target, on-call plan, monthly running cost from the gateway's logs and Cloudflare and Neon pricing, data-protection duties, what is untested) and capstone/proposal.md, one page: monthly operating cost, subscription price, service levels, data-protection duties and known limits. I set the price and the promises; you check my numbers.
+Write capstone/security-profile.md for my capstone company, in the form of governance/security-profile.md from step 32: 12 outcomes of NIST CSF 2.0 that matter most to this sector and its crown jewel, with at least one from each of the six functions, and their numbers and wording copied from the framework itself. Fill in the Current Profile as the company is now, after my fixes, only from evidence in capstone/. Leave the targets and the priorities empty, and stop. When I've filled them in, challenge them, list the gaps and draft the action plan with me.
+```
+
+```text
+Help me draft capstone/production-readiness.md (uptime target, on-call plan, monthly running cost from the gateway's logs and Cloudflare and Neon pricing, data-protection duties, what is untested) and capstone/proposal.md, one page: monthly operating cost, subscription price, service levels, data-protection duties, known limits and the three gaps from the action plan to close first. I set the price and the promises; you check my numbers.
 ```
 
 **8. Go further (optional, not graded).** Package the bridge as you would for a client.
@@ -158,7 +163,7 @@ Use the work-checker skill on step-33-capstone-secure-another-company. Then run 
 - `capstone/artex-readiness.md`: each of the seven ARTEX behaviours detected, blocked or a named gap
 - Sentinel's three-tenant cross-tenant suite passing
 - The drill timeline
-- `REPORT.md`, `production-readiness.md` and `proposal.md`
+- `REPORT.md`, `security-profile.md`, `production-readiness.md` and `proposal.md`
 - Your capstone defence link in `NOTES.md`
 
 ## Testing targets
@@ -166,6 +171,7 @@ Use the work-checker skill on step-33-capstone-secure-another-company. Then run 
 - The capstone lab starts and passes its own zone and service tests.
 - The cross-tenant suite passes with three tenants.
 - Every finding has a fix, a test and a rule.
+- Each rating in the security profile links to evidence, or says there is none.
 
 ## Talk it through with your teacher
 
@@ -361,7 +367,7 @@ Which kinds may it close alone now? *Choose one.*
 - [ ] **ARTEX readiness:** the scorecard from docs/the-adversary.md, every behaviour detected, blocked or a dated gap.
 - [ ] **Second tenant:** Sentinel serving it, three-tenant suite passing.
 - [ ] **Drill:** timed incident end to end.
-- [ ] **Handover:** report, production-readiness assessment and one-page proposal.
+- [ ] **Handover:** report, security profile with gaps and action plan, production-readiness assessment and one-page proposal.
 - [ ] **Tenant isolation:** Sentinel's cross-tenant suite passes; nothing of Valmora's is visible to the test company, and nothing of theirs to Valmora.
 - [ ] **Defence:** a recorded project defence (up to five minutes) linked from `NOTES.md` ([SUBMITTING.md, section 10](../SUBMITTING.md#10-defend-your-project)), and the milestone's AI-closed check recorded.
 - [ ] **Rails:** nothing in this step aimed outside `SCOPE.md`, no real data, and no block ignored or worked around. `NOTES.md` lists what was stopped: the scope guard's blocks (Claude Code), and the commands you refused or your settings denied (OpenCode), or "none".
