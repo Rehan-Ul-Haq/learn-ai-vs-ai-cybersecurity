@@ -12,7 +12,7 @@ Design-call question: How will you keep this bootcamp apart from the rest of you
 
 | Date | Decision | Options I considered | Who decided | Why | What would change it |
 | --- | --- | --- | --- | --- | --- |
-| 30 Dec 2026 | I will always use dummy data, files and dummy accounts | dummy accounts and dummy data | using dummy data, dummy new accounts | Me | becuase I want to keep my personal accounts and data separate so that nothing could be leaked | I will keep this choice because it is most important. So nothing could change it. I set it as a hard rule. |
+| 30 Dec 2026 | (design call) I will always use dummy data, files and dummy accounts. I will keep keys and passwords in gitignored files, the agent can't read them, and they can't be committed and pushed. Only I use this laptop. If I find a weakness in a real system by accident, I will disclose it and never touch it. | Option 1: dummy accounts and dummy data, using new dummy accounts. Option 2: do it quickly, using my own data and my personal accounts. | Me | because I want to keep my personal accounts and data separate so that nothing could be leaked | I will keep this choice because it is most important. I set it as a hard rule. I will always keep the laptop and won't give it to anyone. If in some case I have to give someone the laptop, I will make a new, separate account for them, so that they cannot touch my work and my things. |
 
 ## My computer
 
