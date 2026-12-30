@@ -3,6 +3,8 @@
 A bookmark for the teacher agent. Not graded, and not evidence that anything is done.
 
 - **Step:** 00, Ready, Scoped and Sworn
-- **Last piece finished:** NOTES.md created, computer checked (Mac M2, 16 GB, Mac set-up path), talked about why the scope guard stays strict; plan for the step shown
-- **Next:** instruction 2, the design call: the row is complete in NOTES.md; learner commits it in GitHub Desktop, then the agent argues against it (without picking)
+- **Last piece finished:** instruction 4: pledge signed by the learner. The second design-call row, the readiness results and the pledge are not committed yet
+- **Next:** instruction 5: scope checked against the lab files and the guard explained; learner answers the setup-line question (github.com from Kali), then commits, then instruction 6, Docker
 - **Check again later:** good intentions don't replace permission (missed at first, then applied scope correctly)
+- **Check again later:** gitignore stops commits, not reading; the deny list covers only named files
+- **Check again later:** private and public addresses, once more in Step 01 or 02 (learned today, then passed a new question)
