@@ -1,0 +1,16 @@
+{
+  "name": "subnet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An IPv4 subnet calculator for the Valmora address plan (Step 02)",
+  "type": "module",
+  "scripts": {
+    "test": "tsc --noEmit && vitest run",
+    "calc": "node src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

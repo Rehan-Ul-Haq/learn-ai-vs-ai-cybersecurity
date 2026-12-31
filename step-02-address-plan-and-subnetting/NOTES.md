@@ -21,7 +21,31 @@ Design-call question: How will you split addresses across 40 branches, and what 
 
 ### The mistake I found in my agent's draft plan
 
+In `plan-ipv4.md`, the server network is a /28, but the last number of its mask was 224. I found it by checking branch 1. In my words: "it should be 240".
+
+My agent's note: the mistake was in all 41 places (head office and 40 branches), and my agent corrected them after I found it. My agent had put it in on purpose for this exercise, chosen at random.
+
 ### My ten hand answers
+
+**My method, in my own words:** /26: I will subtract it from 32. The answer would be 6. So I will take 2 raised to power 6 and it will become 64. So we have to add 63 in our IP address subnet, that is 10.66.34.64. We will add in the last part. So 64 plus 63, that would become 127. Now 127 would be our broadcast address. Last usable address would be 127 minus 1, and the first usable address would be the first IP address, which is .64, plus 1, it will become .65.
+
+| # | Subnet | First usable | Last usable | Broadcast |
+| --- | --- | --- | --- | --- |
+| 1 | 10.66.34.64/26 | .65 | .126 | .127 |
+
+**Nine more, worked out by my calculator** (`tools/subnet/`), not by hand:
+
+| Subnet | First usable | Last usable | Broadcast |
+| --- | --- | --- | --- |
+| 10.66.10.0/26 | .1 | .62 | .63 |
+| 10.66.24.128/26 | .129 | .190 | .191 |
+| 10.66.40.192/28 | .193 | .206 | .207 |
+| 10.66.6.208/28 | .209 | .222 | .223 |
+| 10.66.80.224/29 | .225 | .230 | .231 |
+| 10.66.0.192/28 | .193 | .206 | .207 |
+| 10.66.52.224/29 | .225 | .230 | .231 |
+| 10.66.254.0/30 | .1 | .2 | .3 |
+| 10.66.254.8/30 | .9 | .10 | .11 |
 
 ## Drill log
 
