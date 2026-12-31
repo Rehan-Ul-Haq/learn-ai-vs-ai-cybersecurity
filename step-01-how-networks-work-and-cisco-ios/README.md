@@ -16,7 +16,18 @@ You learn the network the way an engineer does: by watching it. Your agent captu
 
 ## Learn first
 
-> 📚 The book has no chapter on this step's subject (networking, servers, directories and endpoints are outside it), so this step links the official sources instead.
+**Read in the book first** (about 30 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 6, How a Network Moves Data**
+  - [6.1 What Crosses the Wire When You Open an App?](https://aicybersecurity.panaversity.org/docs/networks-for-defenders/how-data-moves/what-crosses-the-wire/)
+  - [6.2 Who Does What: Switches, Routers, Firewalls and Access Points](https://aicybersecurity.panaversity.org/docs/networks-for-defenders/how-data-moves/who-does-what/)
+  - [6.3 Layers, and What Each One Adds](https://aicybersecurity.panaversity.org/docs/networks-for-defenders/how-data-moves/layers/)
+  - [6.4 Ethernet Frames, IP Packets, TCP, UDP and Ports](https://aicybersecurity.panaversity.org/docs/networks-for-defenders/how-data-moves/frames-packets-ports/)
+  - [6.8 What an Attacker Does with It](https://aicybersecurity.panaversity.org/docs/networks-for-defenders/how-data-moves/what-an-attacker-does/)
+- **Chapter 14, Who May Touch the Network?**
+  - [14.1 Who May Log In? Local Users and AAA](https://aicybersecurity.panaversity.org/docs/networks-for-defenders/who-may-touch-the-network/who-may-log-in/)
+
+**Helps too, and can wait:** [2.6 Read What Your Agent Wrote](https://aicybersecurity.panaversity.org/docs/getting-started/read-what-your-agent-wrote/), [6.5 Copper, Fibre and Pins](https://aicybersecurity.panaversity.org/docs/networks-for-defenders/how-data-moves/cables-and-pins/), [6.6 When a Link Is Bad](https://aicybersecurity.panaversity.org/docs/networks-for-defenders/how-data-moves/when-a-link-is-bad/), [6.7 Hypervisors, Virtual Machines and Containers](https://aicybersecurity.panaversity.org/docs/networks-for-defenders/how-data-moves/virtual-machines-and-containers/).
 
 **Official docs**
 
