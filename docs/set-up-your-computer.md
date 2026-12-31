@@ -41,7 +41,7 @@ Your agent does these with you in Step 00, and you approve each command:
 
 ## Set up both agents if you can
 
-Claude Code and OpenCode are equal partners, and either can do every step. We recommend OpenCode as the best coding agent for the cybersecurity work: you choose the model, and it can run free or entirely on your laptop ([all the reasons](set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). [Set it up](set-up-opencode.md) and pass its fence tests before you use it in the lab.
+Claude Code builds and fixes, and OpenCode does the security testing ([two agents, two jobs](working-with-your-agent.md#two-agents-two-jobs)). OpenCode alone can also do every step. We recommend it as the best coding agent for the cybersecurity work: you choose the model, and it can run free or entirely on your laptop ([all the reasons](set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). [Set it up](set-up-opencode.md) and pass its fence tests before you use it in the lab.
 
 ## Optional extras
 
