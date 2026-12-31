@@ -27,7 +27,7 @@ for r in "$@"; do
     fi
     cp /etc/frr/sshd.conf /etc/ssh/sshd_config.d/valmora.conf
     /usr/sbin/sshd -t
-    pkill -x sshd || true
+    [ -f /run/sshd.pid ] && kill "$(cat /run/sshd.pid)" 2>/dev/null || true
     sleep 1
     /usr/sbin/sshd'
   echo "$r: netadmin and SSH are ready"

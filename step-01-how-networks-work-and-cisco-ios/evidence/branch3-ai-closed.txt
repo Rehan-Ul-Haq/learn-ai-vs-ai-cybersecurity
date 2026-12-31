@@ -1,0 +1,38 @@
+Branch 3 router: my AI-closed set-up, tested (31 Dec 2026 16:13)
+
+=== 1. show running-config
+Building configuration...
+
+Current configuration:
+!
+frr version 10.7.1_git
+frr defaults traditional
+hostname BR3-RTR
+service integrated-vtysh-config
+!
+end
+
+=== 2. show startup-config (in our lab: the saved files frr.conf and vtysh.conf)
+frr version 10.7.1_git
+frr defaults traditional
+hostname BR3-RTR
+service integrated-vtysh-config
+!
+service integrated-vtysh-config
+banner motd file /etc/frr/banner.txt
+
+=== 3. ssh netadmin@10.66.255.10 (then exit)
+Warning: Permanently added '10.66.255.10' (RSA) to the list of known hosts.
+This system belongs to Valmora Bank.
+Only authorized staff are allowed to use it.
+All the actions in the activities are logged and recorded.
+Any unauthorized access or attempt may lead to legal actions.
+This system belongs to Valmora Bank.
+Only authorized staff are allowed to use it.
+All the actions in the activities are logged and recorded.
+Any unauthorized access or attempt may lead to legal actions.
+BR3-RTR# exit
+(ssh ended with code 0)
+
+=== 4. telnet 10.66.255.10
+curl: (7) Failed to connect to 10.66.255.10 port 23 after 0 ms: Could not connect to server

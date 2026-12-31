@@ -1,11 +1,11 @@
 # Step 01 notes: How Networks Work, and Cisco IOS
 
-Lab: lab/up.sh --servers · Docker memory at peak: ___ GB (about 0.7 of 7.7 GB just after the start)
+Lab: lab/up.sh --servers · Docker memory at peak: about 0.7 GB of 7.7 GB (the highest reading, just after the start)
 Agent and model: Claude Code · Claude Opus 5.6
 Route: On my own
-Hours: in class 0 · at home ___ · total ___
+Hours: in class 0 · at home 5 · total 5
 
-Done when: <one sentence, in my own words, before I start>
+Done when: not written before I started
 
 ## Decisions
 
@@ -28,8 +28,11 @@ Design-call question: What should every Valmora router's login banner say, and w
 ### The three captured conversations
 
 Capture: `evidence/first.pcap`, 29 packets. DNS is packets 1 to 6, TCP and TLS 7 to 23, ping 24 to 29.
+My agent's explanation, layer by layer, is in `evidence/capture-explained.md`. My corrections are below.
 
 **The TCP handshake (packets 7, 8 and 9), in my own words:** The packet 7 went from staff computer to the web server with SYN flag as 072 as a sequence number, like the packet number being sent from the staff computer. In packet 8, the web server replied to the staff computer and it acknowledged by number 073 that the next packet I want is 073. This means that he has received 072, and along with that he also sent a sequence number 177, that is the packet being sent from his side. So in packet 9, staff computer sent acknowledgement flag with 178 number, acknowledging that he has received 177, and he also sent the new 073 packet, that is the sequence number of the packet 9.
+
+**The layers of packet 17, in my own words:** The transport layer security adds the security, and inside that it uses HTTP protocol, and has an application data. Then on top of it, transmission control protocol adds the source port, which is 58536, and destination port, which is 443. Sequence is also added, and acknowledge message is also added, and length is added. After that, internet protocol version 4 IPv4 is assigned the source and destination IP addresses. Then it is packed in another packet of Ethernet 2, where the MAC addresses are added. After that, it is converted to a frame, and that is sent to the relevant destination with IP address.
 
 **The ping's TTL (packet 25), in my own words:** The drop from 64 to 62 tells that you can say the network hops from where it passed through, or you can say the routers from which it passed through to reach the destination.
 
@@ -49,11 +52,44 @@ Capture: `evidence/ipv6.pcap`. ARP is packets 1 and 2, the IPv4 ping 3 and 4, Ne
 
 ### Router setup, and proof that it works
 
+- Settings: `lab/configs/<router>/`. Cisco form: `ios/basic-setup.txt`.
+- SSH works, and Telnet and root sign-in are refused, on all four routers: `evidence/ssh-and-telnet.txt`.
+- Branch 1's configuration is the same before and after a restart: `evidence/restart-br1.txt`.
+- To repeat it after the lab has been rebuilt: `lab/up.sh --servers`, then `lab/configs/router-login.sh`. The addresses in this step were temporary.
+
 ## AI-closed check
 
-(What I ran, what I found, how long it took. No AI help.)
+**What I ran** on branch 3's router, from blank, naming every command myself:
+
+```text
+enable
+configure terminal
+hostname BR3-RTR
+banner motd #<my-banner>#
+username netadmin secret <password>
+ip domain-name br3.rtr
+crypto key generate rsa modulus 2048
+line vty 0 15
+transport input ssh
+login local
+end
+copy running-config startup-config
+```
+
+My agent ran the matching lab command for each one. The save failed the first time because my agent had just restarted the routing programs. The same command worked the second time.
+
+**How I tested it** (my agent first showed me how to test a router, on a made-up example): `show running-config`, `show startup-config`, `ssh netadmin@10.66.255.10` and `telnet 10.66.255.10`. The output is in `evidence/branch3-ai-closed.txt`.
+
+**What I found, in my own words:** The running config shows the host name, which is correct for our router and the same one we configured. The second shows the banner and the host name, which settings are saved on the router, and they are correct. Third is the SSH access to the router, which is netadmin, and it shows the banner and that is also correct. And the last one is the telnet, which we have disabled, so this is failed and this means that telnet can't be used on this router, only SSH method remotely can be used to access the router.
+
+**How long it took:** about 4 minutes for the set-up (16:03 to 16:07).
+
+**From memory or not:** Honestly, I didn't memorize the commands fully, and I had to look at the table provided earlier in the chat. Memorizing the commands takes time and practice.
 
 ## What was stopped
+
+- My settings denied two of my agent's commands on 31 Dec 2026: one that listed git tags (every `git tag` command is denied), and one that listed the files in `lab/secrets/`. My agent left both parts out and went on without them.
+- The scope guard blocked nothing in this step. It asked before two of the commands that worked on the routers.
 
 ## Practice
 
@@ -74,6 +110,6 @@ Missed:
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned: I learned about the Cisco IOS form. I learned about the packets capture, and I diagnosed them too in the Wireshark program. Then I learned to configure the router, and the difference between SSH and Telnet, how to configure them. Then I learned about the IP version 4 broadcasting and IP version 6 multicasting.
+- What was hard, and how I got past it: The harder part was about the protocol sequence in the packets, like DNS protocol, then TCP protocol, then TLS protocol, and UDP protocol. I checked them from Wireshark and I asked a little about them from Claude.
+- What I will learn next on my own: Next, I will learn about IP version 6 and these protocols.
