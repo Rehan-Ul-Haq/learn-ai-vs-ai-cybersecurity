@@ -148,7 +148,11 @@ This is step 01 of the AI vs. AI bootcamp. Read AGENTS.md, SCOPE.md and step-01-
 I've written my design call for step 01 in the Decisions table of step-01-how-networks-work-and-cisco-ios/NOTES.md. The question is: What should every Valmora router's login banner say, and what must it never reveal? Read my choice and my reason. Give me the strongest case against it, one way an attacker or a bad day at Valmora could prove it wrong, and one thing I haven't considered. Don't pick an option for me and don't change any files.
 ```
 
-**3.** Capture three conversations in the lab and have your agent explain them.
+**3.** Capture three conversations in the lab and have your agent explain them. The lab starts blank, because you design its addresses and DNS yourself from step 2. So a script first gives the devices temporary ones, and the web server a test certificate. They disappear the next time you start the lab.
+
+```text
+Start the lab with its web server (lab/up.sh --servers), then run lab/step-01-setup.sh. Tell me in plain words what it set and what each part is for, and show me that the name lookup, the web page and the pings work.
+```
 
 ```text
 Capture traffic on the HQ router's staff-side interface for 30 seconds while a staff desktop looks up the web server's name, fetches its home page over HTTPS, and pings a branch desktop. Save it to step-01-how-networks-work-and-cisco-ios/evidence/first.pcap. Then read it with tshark and explain each conversation layer by layer: Ethernet, IP, TCP or UDP, then DNS, TLS or ICMP. For every claim, show me the field in the capture that proves it.
@@ -171,16 +175,22 @@ Show me one IPv6 packet from the lab next to one IPv4 packet: the header fields 
 **6.** Set up every router for management: hostname, banner, local users, SSH only, configuration saved. Your agent writes the IOS form beside each line.
 
 ```text
-On each of the four routers, set the hostname, the banner from my design call, a local admin user with a generated strong password stored in lab/secrets/ (never in the chat), SSH-only access, and save the configuration. Show me the FRRouting commands and, beside them, the Cisco IOS equivalent (hostname, banner motd, username secret, ip domain-name, crypto key generate rsa modulus 2048, line vty with transport input ssh and login local, copy running-config startup-config) in ios/basic-setup.txt. Then prove Telnet is refused and SSH works.
+On each of the four routers, set the hostname, the banner from my design call, a local admin user with a generated strong password stored in lab/secrets/ (never in the chat), SSH-only access, and save the configuration. FRRouting doesn't save the user or the SSH settings, so also write a script in lab/configs/ that puts them back after each lab/up.sh, which rebuilds the routers. It reads the passwords from lab/secrets/ and never prints them. Show me the FRRouting commands and, beside them, the Cisco IOS equivalent (hostname, banner motd, username secret, ip domain-name, crypto key generate rsa modulus 2048, line vty with transport input ssh and login local, copy running-config startup-config) in ios/basic-setup.txt. Then prove Telnet is refused and SSH works.
 ```
 
 **7.** Prove the configuration survives a restart.
 
 ```text
-Restart the branch-1 router container. Before and after, show me its running configuration and tell me which lines changed, if any. Then show me the IOS commands that would show the same thing on a Cisco router: show running-config, show startup-config, show version, show ip interface brief.
+Restart the branch-1 router with lab/up.sh --restart br1-rtr, which keeps its cables (docker restart would unplug them). Before and after, show me its running configuration and tell me which lines changed, if any. The temporary addresses and the SSH service aren't part of the saved configuration, so put them back and show me that SSH works again. Then show me the IOS commands that would show the same thing on a Cisco router: show running-config, show startup-config, show version, show ip interface brief.
 ```
 
-**8. AI-closed check.** Your agent resets branch 3's router to a blank configuration. You name every command, in order, to give it a hostname, a banner, a local user, SSH-only access and a saved configuration; your agent runs only what you name. Close the chat's suggestions: you name every command, your agent only runs it, and you read and explain the output yourself. Record it in `NOTES.md` (what you ran, what you found, how long it took).
+**8. AI-closed check.** First learn the commands and the tests on an example, because you will name both yourself.
+
+```text
+Before my AI-closed check, teach me router set-up on a made-up example router, not one of ours. Go through the Cisco commands in the order I would type them: what each one does, and which mode I'm in. Then show me how to test a router: for each thing we set, the command that shows it, where I type it and the result to expect, including one that must be refused. Answer my questions, then give me one small exercise.
+```
+
+Then, with AI closed, your agent resets branch 3's router to a blank configuration. You name every command, in order, to give it a hostname, a banner, a local user, SSH-only access and a saved configuration, and then the tests that prove it works; your agent runs only what you name. Close the chat's suggestions: you name every command, your agent only runs it, and you read and explain the output yourself. Record it in `NOTES.md` (what you ran, what you found, how long it took).
 
 **9. Check your work.** Run the checker and every test before you commit. Fix what fails, then run only what failed again.
 
