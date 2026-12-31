@@ -1,0 +1,112 @@
+Basic setup of Valmora's four routers (step 1)
+
+Left: what the lab router (FRRouting on Linux) uses. Right: the same setting on a Cisco router (IOS).
+Passwords are never written here: they are in lab/secrets/.
+
+enter configuration
+  FRRouting: vtysh, then: configure terminal
+  Cisco IOS: enable, then: configure terminal
+hostname
+  FRRouting: hostname br1-rtr
+  Cisco IOS: hostname BR1-RTR
+banner
+  FRRouting: /etc/frr/banner.txt (sshd shows it before the password; vtysh: banner motd file)
+  Cisco IOS: banner motd #...#
+local user
+  FRRouting: Linux user netadmin, whose shell is vtysh
+  Cisco IOS: username netadmin privilege 15 secret <password>
+domain name (for the key)
+  FRRouting: not needed
+  Cisco IOS: ip domain-name valmora.lab
+SSH key
+  FRRouting: ssh-keygen -A (a new key on each router)
+  Cisco IOS: crypto key generate rsa modulus 2048
+SSH version 2 only
+  FRRouting: OpenSSH only has version 2
+  Cisco IOS: ip ssh version 2
+remote lines
+  FRRouting: sshd with AllowUsers netadmin; no Telnet service
+  Cisco IOS: line vty 0 15 / transport input ssh / login local
+save
+  FRRouting: write file
+  Cisco IOS: copy running-config startup-config
+
+! ---------- hq-rtr ----------
+enable
+configure terminal
+hostname HQ-RTR
+banner motd #
+This system belongs to Valmora Bank.
+Only authorized staff are allowed to use it.
+All the actions in the activities are logged and recorded.
+Any unauthorized access or attempt may lead to legal actions.
+#
+username netadmin privilege 15 secret <password from lab/secrets/>
+ip domain-name valmora.lab
+crypto key generate rsa modulus 2048
+ip ssh version 2
+line vty 0 15
+ transport input ssh
+ login local
+end
+copy running-config startup-config
+
+! ---------- br1-rtr ----------
+enable
+configure terminal
+hostname BR1-RTR
+banner motd #
+This system belongs to Valmora Bank.
+Only authorized staff are allowed to use it.
+All the actions in the activities are logged and recorded.
+Any unauthorized access or attempt may lead to legal actions.
+#
+username netadmin privilege 15 secret <password from lab/secrets/>
+ip domain-name valmora.lab
+crypto key generate rsa modulus 2048
+ip ssh version 2
+line vty 0 15
+ transport input ssh
+ login local
+end
+copy running-config startup-config
+
+! ---------- br2-rtr ----------
+enable
+configure terminal
+hostname BR2-RTR
+banner motd #
+This system belongs to Valmora Bank.
+Only authorized staff are allowed to use it.
+All the actions in the activities are logged and recorded.
+Any unauthorized access or attempt may lead to legal actions.
+#
+username netadmin privilege 15 secret <password from lab/secrets/>
+ip domain-name valmora.lab
+crypto key generate rsa modulus 2048
+ip ssh version 2
+line vty 0 15
+ transport input ssh
+ login local
+end
+copy running-config startup-config
+
+! ---------- br3-rtr ----------
+enable
+configure terminal
+hostname BR3-RTR
+banner motd #
+This system belongs to Valmora Bank.
+Only authorized staff are allowed to use it.
+All the actions in the activities are logged and recorded.
+Any unauthorized access or attempt may lead to legal actions.
+#
+username netadmin privilege 15 secret <password from lab/secrets/>
+ip domain-name valmora.lab
+crypto key generate rsa modulus 2048
+ip ssh version 2
+line vty 0 15
+ transport input ssh
+ login local
+end
+copy running-config startup-config

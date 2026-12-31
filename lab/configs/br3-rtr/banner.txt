@@ -1,0 +1,4 @@
+This system belongs to Valmora Bank.
+Only authorized staff are allowed to use it.
+All the actions in the activities are logged and recorded.
+Any unauthorized access or attempt may lead to legal actions.

@@ -1,0 +1,54 @@
+Branch 1 router, before and after 'docker restart' (31 Dec 2026 15:44)
+
+=== running configuration BEFORE
+Building configuration...
+
+Current configuration:
+!
+frr version 10.7.1_git
+frr defaults traditional
+hostname br1-rtr
+service integrated-vtysh-config
+!
+end
+
+=== running configuration AFTER
+Building configuration...
+
+Current configuration:
+!
+frr version 10.7.1_git
+frr defaults traditional
+hostname br1-rtr
+service integrated-vtysh-config
+!
+end
+
+=== lines that changed
+none: the two are identical
+
+=== temporary address before:
+eth1@if24        UP             10.66.255.2/30 
+=== temporary address after:
+(none)
+
+=== network ports before:
+eth1
+eth2
+eth3
+=== network ports after:
+no cables
+
+=== after rebuilding the lab and running lab/configs/router-login.sh
+hq-rtr SSH works, router says: hostname hq-rtr
+hq-rtr curl: (7) Failed to connect to 10.66.1.1 port 23 after 0 ms: Could not connect to server
+hq-rtr curl: (7) Failed to connect to 10.66.1.1 port 2623 after 0 ms: Could not connect to server
+br1-rtr SSH works, router says: hostname br1-rtr
+br1-rtr curl: (7) Failed to connect to 10.66.255.2 port 23 after 0 ms: Could not connect to server
+br1-rtr curl: (7) Failed to connect to 10.66.255.2 port 2623 after 0 ms: Could not connect to server
+br2-rtr SSH works, router says: hostname br2-rtr
+br2-rtr curl: (7) Failed to connect to 10.66.255.6 port 23 after 0 ms: Could not connect to server
+br2-rtr curl: (7) Failed to connect to 10.66.255.6 port 2623 after 0 ms: Could not connect to server
+br3-rtr SSH works, router says: hostname br3-rtr
+br3-rtr curl: (7) Failed to connect to 10.66.255.10 port 23 after 0 ms: Could not connect to server
+br3-rtr curl: (7) Failed to connect to 10.66.255.10 port 2623 after 0 ms: Could not connect to server
