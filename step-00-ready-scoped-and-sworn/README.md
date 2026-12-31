@@ -55,6 +55,7 @@ A fork with `ETHICS.md` signed, `SCOPE.md` filled in for your own lab, the fence
 ## Prerequisites
 
 - Nothing: this is the first step.
+- **A healthy laptop.** Before you install anything, check your own computer, your phone and your home or office network by hand ([is your own computer safe?](../docs/is-your-computer-safe.md)). It takes about an hour, most of it waiting for a scan. Only on a laptop that is yours: ask your IT team if it isn't.
 - A laptop with at least 16 GB of memory and about 25 GB of free disk ([setting up your computer](../docs/set-up-your-computer.md)).
 - GitHub Desktop and at least one agent: OpenCode (which can be free), or Claude Code (which needs a paid Claude plan, Pro or above). We recommend both. You fork and clone this repo in instruction 1.
 
@@ -370,6 +371,7 @@ Which action went beyond what the agent was allowed to do? *Choose one.*
 
 ## Submission checklist
 
+- [ ] **Your own computer:** the date of its health check in `NOTES.md`, without what you found ([the check](../docs/is-your-computer-safe.md)).
 - [ ] **Readiness:** the five checks recorded in `NOTES.md`, with what you'll learn for any you didn't pass.
 - [ ] **Pledge:** `ETHICS.md` signed with your name and date.
 - [ ] **Scope:** `SCOPE.md` lists only your own lab networks.
@@ -387,6 +389,7 @@ Which action went beyond what the agent was allowed to do? *Choose one.*
 - [SCOPE.md](../SCOPE.md)
 - [Safety and scope](../docs/safety-and-scope.md)
 - [The practice network](../docs/the-practice-network.md)
+- [Is your own computer safe?](../docs/is-your-computer-safe.md)
 - [Set up your computer](../docs/set-up-your-computer.md)
 
 ---

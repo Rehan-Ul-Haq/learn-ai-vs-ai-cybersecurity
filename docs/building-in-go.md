@@ -34,8 +34,6 @@ The bridge runs somewhere else: on the client's own network, unattended, on a ma
 - **It runs many things at once.** Raider starts several scans side by side, each with a time limit, and Go has that built in.
 - **You have just used Go.** You wrote the bridge in step 14, so the module, the pinned image and the checks are familiar.
 
-**Did you already build Raider in TypeScript?** It still counts. You don't have to build it again.
-
 ## ARTEX in Go, Sentinel in TypeScript
 
 The FBI describes ARTEX as an open-source, multi-agent platform written in Go ([FBI FLASH, 13 November 2026](https://www.ic3.gov/CSA/2026/261113.pdf)). One published test found a single Go program with a Next.js web console inside it and a PostgreSQL database ([IT-Connect](https://www.it-connect.tech/i-tested-artex-the-ai-offensive-framework-the-fbi-fears/)). Its author's reasons for choosing Go aren't in our sources. The table shows what each language is good at.

@@ -88,7 +88,7 @@ Every piece the learner writes (Sentinel, its MCP server, Valmora's support work
 ├── practice/          # the practice pages: a small page for each step (step-NN.html), each mock (mock-n-a.html and so on) and
 │                      # ai-basics.html, with practice.js and practice.css shared by all. They hold no questions
 ├── .nojekyll          # tells GitHub Pages to serve every file as it is, so the practice pages can read the READMEs
-├── skills/            # work-checker/ and practice-questions/ (the source; copies in .claude/skills/)
+├── skills/            # work-checker/, practice-questions/, computer-checkup/ and network-checkup/ (the source; copies in .claude/skills/)
 └── step-NN-<name>/    # one README per step; step-36 also holds mock-n-a/, mock-n-b/, mock-s-a/, mock-s-b/
 ```
 
@@ -131,7 +131,7 @@ When a step changes, update together: the step README and its practice questions
 
 ## Skills
 
-`skills/work-checker/` checks a step before a commit (required files, `NOTES.md` with the design call committed first, no secrets or `lab/secrets/` content staged, no change to the rails, the scope-guard tests passing, no real-looking personal data, the cross-tenant suite present from step 11) and never fixes, commits, tags, pushes or deploys. `skills/practice-questions/` asks a step's questions one at a time, each with its shared case, and runs the step 36 mocks only as timed sittings (no question before `mock-begin`, no verdict or help before `mock-finish`). After changing a skill, run its self-test, copy it to `.claude/skills/<name>/` and rebuild `skills/<name>-skill.zip`. After changing a question, run the practice-questions skill's `score` on its step, and `validate` on `ai-basics/` if you changed that.
+`skills/work-checker/` checks a step before a commit (required files, `NOTES.md` with the design call committed first, no secrets or `lab/secrets/` content staged, no change to the rails, the scope-guard tests passing, no real-looking personal data, the cross-tenant suite present from step 11) and never fixes, commits, tags, pushes or deploys. `skills/practice-questions/` asks a step's questions one at a time, each with its shared case, and runs the step 36 mocks only as timed sittings (no question before `mock-begin`, no verdict or help before `mock-finish`). `skills/computer-checkup/` (`SKILL.md` and `mac-rules.jsonc`, OpenCode limits that must hold exactly the Mac commands in `SKILL.md`; no script) reads the settings of the learner's own laptop with a fixed list of read-only commands, never scans a network, and changes nothing without a yes; `skills/network-checkup/` (`SKILL.md` only) reads the list of devices the laptop already knows and compares it with the learner's own list. **Neither skill may ever scan or test a home or office network:** `SCOPE.md` and `ETHICS.md` forbid it here. The skill that does (`device-scan`, for one address of the reader's own at a time) lives with the book, in the `ai-cybersecurity` repo, and stops if its folder holds a `SCOPE.md` (Zia, December 31, 2026). `docs/is-your-computer-safe.md` is the check by hand, before any agent is installed. After changing a skill that has a self-test, run it, copy it to `.claude/skills/<name>/` and rebuild `skills/<name>-skill.zip`. After changing a question, run the practice-questions skill's `score` on its step, and `validate` on `ai-basics/` if you changed that.
 
 ## Students and submissions
 

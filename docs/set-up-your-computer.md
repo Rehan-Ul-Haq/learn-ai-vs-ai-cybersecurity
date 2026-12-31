@@ -11,7 +11,7 @@ You use the Windows laptop or Mac you already have, as it is: **no dual boot, no
 | Free disk | About 25 GB | About 25 GB |
 | Status | **Still being tested** | Tested on an Apple Silicon Mac (M1 Max, 20 December 2026); Intel Macs still being tested |
 
-**Before you start:** at least one agent (OpenCode, or Claude Desktop with a paid plan, Pro or above; [how to choose](working-with-your-agent.md#which-one-to-use)), GitHub Desktop, your fork cloned, and about an hour on a good connection (the lab images are large).
+**Before you start:** a [healthy computer](is-your-computer-safe.md), at least one agent (OpenCode, or Claude Desktop with a paid plan, Pro or above; [how to choose](working-with-your-agent.md#which-one-to-use)), GitHub Desktop, your fork cloned, and about an hour on a good connection (the lab images are large).
 
 ## Windows: WSL2 and Docker Desktop
 

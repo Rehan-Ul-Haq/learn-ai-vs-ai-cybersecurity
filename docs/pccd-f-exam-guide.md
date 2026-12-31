@@ -33,11 +33,11 @@ You may sit the papers on the same day or apart, in either order. Your PCCD-F sc
 
 | Domain | Mirrors CCNA v2.0 domain | Questions | Minimum to pass (60%) | Main steps | Book chapters |
 | --- | --- | --- | --- | --- | --- |
-| N1 | 1. Network infrastructure and connectivity | 25 | 15 | 1, 2, 8, 13 | 5, 6, 9, 12, 16 |
-| N2 | 2. Switching and network access | 25 | 15 | 3, 4, 8, 13 | 7, 8, 9, 16 |
-| N3 | 3. IP routing | 20 | 12 | 5, 8 | 10, 11 |
-| N4 | 4. Network services and security | 20 | 12 | 1, 6, 8, 13, 14, 17, 19 | 12, 13, 14 |
-| N5 | 5. AI, and network operations and management | 10 | 6 | 7 to 10 | 12, 15, 16 |
+| N1 | 1. Network infrastructure and connectivity | 25 | 15 | 1, 2, 8, 13 | 6, 7, 10, 13, 17 |
+| N2 | 2. Switching and network access | 25 | 15 | 3, 4, 8, 13 | 8, 9, 10, 17 |
+| N3 | 3. IP routing | 20 | 12 | 5, 8 | 11, 12 |
+| N4 | 4. Network services and security | 20 | 12 | 1, 6, 8, 13, 14, 17, 19 | 13, 14, 15 |
+| N5 | 5. AI, and network operations and management | 10 | 6 | 7 to 10 | 13, 16, 17 |
 
 ## Read in the book
 
@@ -47,10 +47,10 @@ The book, [AI vs. AI: Learn Cyber Security in the Age of AI Attackers](https://a
 
 | Domain | Mirrors SecAI+ domain | Questions | Minimum to pass (60%) | Main steps | Book chapters |
 | --- | --- | --- | --- | --- | --- |
-| S1 | 1. Basic AI concepts related to cybersecurity | 10 | 6 | 14, 23, 25 | 3, 21, 22, *35 to 37* |
-| S2 | 2. Securing AI systems | 24 | 15 | 10, 11, 21, 23 to 27, 31 | 17, 18, 20, *37 to 42* |
-| S3 | 3. AI-assisted security | 14 | 9 | 10, 12, 14 to 16, 18, 20 to 22, 27, 29, 31, 32 | 2 to 4, 20 to 22, *Parts 4 to 6* |
-| S4 | 4. AI governance, risk and compliance | 12 | 8 | 00, 7, 26, 30, 32 | *43, 44* |
+| S1 | 1. Basic AI concepts related to cybersecurity | 10 | 6 | 14, 23, 25 | 4, 22, 23, *36 to 38* |
+| S2 | 2. Securing AI systems | 24 | 15 | 10, 11, 21, 23 to 27, 31 | 18, 19, 21, *38 to 43* |
+| S3 | 3. AI-assisted security | 14 | 9 | 10, 12, 14 to 16, 18, 20 to 22, 27, 29, 31, 32 | 3 to 5, 21 to 23, *Parts 4 to 6* |
+| S4 | 4. AI governance, risk and compliance | 12 | 8 | 00, 7, 26, 30, 32 | *44, 45* |
 
 The question counts follow the outside exams' published weights: CCNA v2.0's five domains and SecAI+'s 17, 40, 24 and 19 percent. The step 33 capstone touches every domain. The [certification map](certification-map.md) shows every step's domains, and step 34 asks you to map each domain to the files in your own fork that show it. Step 28's bank-fraud work maps to neither outside exam; it is bootcamp only.
 
