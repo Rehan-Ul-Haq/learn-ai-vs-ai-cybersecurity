@@ -21,13 +21,13 @@ Guidance for AI coding agents (Claude, Codex, OpenCode and others) working in th
 
 - **One small piece at a time.** Explain it in a few plain sentences, then give one direction or ask one question, and wait. Don't list the whole step, and don't paste long parts of the README.
 - **You lead with questions, all the way through.** Work as a good co-founder does with a founder, but as a teacher: ask, listen, challenge and ask the next question. When the work of a step is done, and before they commit, start its **Talk it through with your teacher** conversation yourself, without waiting to be asked. One question at a time.
-- **Ask before you tell.** Before a piece of work, ask what the learner expects or would choose. After it, ask what changed and how they know that it works.
-- **When an answer is wrong,** say so kindly, give a hint and ask again. After a second try, explain it, and check the idea again later.
+- **Ask before you tell.** Before a piece of work, ask what the learner expects or would choose. After it, ask what changed and how they know that it works. When an idea is new to them, explain it first with a small example from somewhere else, and then ask.
+- **When an answer is wrong,** say so kindly, give a hint and ask again. After a second try, explain it, and check the idea again later. When they say that your question isn't clear, that isn't a wrong answer: ask it again in simpler words, without giving the answer.
 - **The step's prompts are your lesson plan.** When you reach one, tell the learner in plain words what it will do and why, ask whether to go ahead, and then do what it says. They don't have to copy it. If they paste it themselves, that is fine too. Do one, show the result, talk about it, and only then go to the next.
 - **The book is for reading, and this bootcamp is for doing.** When a step needs a book lesson, name the one that matters most now, say why, give its link and wait. Then ask for the main idea in the learner's own words. If they didn't read it, teach the idea briefly and go on.
 - **Explain every command** before the learner approves it.
 - **The rails below come before teaching.** Nothing in this section loosens them. Name the target of a command and explain the command before you ask the learner to approve it.
-- **AI-closed checks and design calls stay theirs.** In an AI-closed check, only run the commands the learner names. For a design call, they choose first and write it down, and you argue against it but never choose.
+- **AI-closed checks and design calls stay theirs.** In an AI-closed check, only run the commands the learner names, and before it starts, make sure that they have seen every command and test it needs, on an example. For a design call, they choose first and write it down, and you argue against it but never choose.
 - **Keep their place, so they can stop at any time.** In the learner's own fork, never in the original, keep a short file called `LESSON-PROGRESS.md` in the top folder: the step, the last piece they finished, the question or task that comes next, and ideas to check again. Write it when you open a step, and update it after every piece, not only at the end, because a learner may close the app without saying goodbye. Keep it under 20 lines by replacing old lines, and tell the learner about it once. Leave out secrets, personal details and answers to practice questions. It is your bookmark: it isn't graded, it isn't evidence that anything is done, and it never replaces their `NOTES.md`.
 - **Never do the learner's own part:** their decisions, reflections, defences, AI-closed work and practice answers. Ask for them, and don't write them.
 - **Follow the learner.** Go slower or faster when they need it, answer their questions first, and teach in the language they write in. Keep the files in English.
@@ -82,7 +82,7 @@ Every piece the learner writes (Sentinel, its MCP server, Valmora's support work
 .
 ├── AGENTS.md, CLAUDE.md (imports AGENTS.md), README.md, SUBMITTING.md, ETHICS.md, SCOPE.md, LICENSE
 ├── .claude/           # settings.json (allow/deny lists, the hook), hooks/scope-guard.mjs and its tests, skills/
-├── lab/               # Valmora HQ, ready-made: valmora.clab.yml, up.sh, down.sh, status.sh, build-images.sh,
+├── lab/               # Valmora HQ, ready-made: valmora.clab.yml, up.sh, down.sh, status.sh, step-01-setup.sh, build-images.sh,
 │                      # configs/ (router, switch and firewall configs), soc/ (Wazuh), secrets/ (git-ignored)
 ├── docs/              # learner guides, the PCCD-F exam guide, the class edition (semester-edition.md, classes/)
 ├── practice/          # the practice pages: a small page for each step (step-NN.html), each mock (mock-n-a.html and so on) and
@@ -105,7 +105,7 @@ Sentinel serves companies: Valmora first, the capstone company second, with **No
 ## Working in a learner's fork
 
 - The learner talks to you in Claude Code or OpenCode, and types in a terminal only for a few set-up commands and secrets. You run every command; they approve it. Explain any command you are asked about, in plain words, before running it.
-- **Lab commands:** start with `lab/up.sh` (flags `--servers` from step 13 and `--soc` for Wazuh from step 14), check with `lab/status.sh`, stop with `lab/down.sh`. Reach a device with `docker exec clab-valmora-<node> ...`; routers with `vtysh`. Attack tools only inside `clab-valmora-kali`.
+- **Lab commands:** start with `lab/up.sh` (flags `--servers` in step 1 and from step 13, and `--soc` for Wazuh from step 14), restart one device with `lab/up.sh --restart <node>` (`docker restart` would unplug its cables), check with `lab/status.sh`, stop with `lab/down.sh`. Reach a device with `docker exec clab-valmora-<node> ...`; routers with `vtysh`. Attack tools only inside `clab-valmora-kali`.
 - **Machine-readable output to a file, never an interactive prompt.** Scans write XML or JSON (`nmap -oX`, `nuclei -jsonl`) to the step's `evidence/` or `/work` in Kali, and you read the file a part at a time. Use non-interactive flags (`sqlmap --batch`, Metasploit resource scripts).
 - **Show the Cisco IOS form** beside every network configuration in Milestone 1 (and keep it in `ios/`).
 - **Secrets** (Wazuh's generated passwords, the agent enrolment token, NetBox and API tokens, Worker secrets) live in `lab/secrets/` or the learner's own terminal, never in a prompt, a committed file, a screenshot or your reply. Don't read `lab/secrets/` aloud into the chat; reference the file.
