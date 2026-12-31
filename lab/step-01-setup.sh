@@ -37,7 +37,8 @@ on hq-rtr 'pgrep -x dnsmasq >/dev/null || dnsmasq --no-resolv --no-hosts --bind-
   --listen-address=10.66.1.1 --local=/valmora.lab/ --host-record=web.valmora.lab,10.66.2.10'
 
 # HTTPS: a test certificate that only hq-staff1 trusts, made once. The key goes straight to the web server, never printed.
-if ! docker exec clab-valmora-web test -s /etc/nginx/step-01-web.pem; then
+# The last step leaves a marker, so a run that stopped half way is done again from the start.
+if ! docker exec clab-valmora-web test -e /etc/nginx/step-01-ready; then
   on hq-staff1 'cd /root
     openssl req -x509 -newkey rsa:2048 -nodes -days 30 -subj /CN=web.valmora.lab \
       -addext subjectAltName=DNS:web.valmora.lab -keyout web.key -out web.crt 2>/dev/null
@@ -45,7 +46,7 @@ if ! docker exec clab-valmora-web test -s /etc/nginx/step-01-web.pem; then
     update-ca-certificates --fresh >/dev/null 2>&1'
   on hq-staff1 'cat /root/web.key /root/web.crt; rm /root/web.key' \
     | docker exec -i clab-valmora-web sh -ec 'umask 077; cat > /etc/nginx/step-01-web.pem'
-  docker exec -i clab-valmora-web sh -ec 'cat > /etc/nginx/conf.d/step-01-https.conf; nginx -t -q; nginx -s reload 2>/dev/null' <<'NGINX'
+  docker exec -i clab-valmora-web sh -ec 'cat > /etc/nginx/conf.d/step-01-https.conf; nginx -t -q; nginx -s reload 2>/dev/null; touch /etc/nginx/step-01-ready' <<'NGINX'
 server {
   listen 443 ssl;
   server_name web.valmora.lab;

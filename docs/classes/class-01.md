@@ -175,7 +175,7 @@ Show me one IPv6 packet from the lab next to one IPv4 packet: the header fields 
 **6.** Set up every router for management: hostname, banner, local users, SSH only, configuration saved. Your agent writes the IOS form beside each line.
 
 ```text
-On each of the four routers, set the hostname, the banner from my design call, a local admin user with a generated strong password stored in lab/secrets/ (never in the chat), SSH-only access, and save the configuration. FRRouting doesn't save the user or the SSH settings, so also write a script in lab/configs/ that puts them back after each lab/up.sh, which rebuilds the routers. It reads the passwords from lab/secrets/ and never prints them. Show me the FRRouting commands and, beside them, the Cisco IOS equivalent (hostname, banner motd, username secret, ip domain-name, crypto key generate rsa modulus 2048, line vty with transport input ssh and login local, copy running-config startup-config) in ios/basic-setup.txt. Then prove Telnet is refused and SSH works.
+On each of the four routers, set the hostname, the banner from my design call, a local admin user with a generated strong password stored in lab/secrets/ (never in the chat), SSH-only access, and save the configuration. FRRouting doesn't save the banner, the user or the SSH settings, so also write a script in lab/configs/ that puts them back after each lab/up.sh, which rebuilds the routers. It reads the passwords from lab/secrets/ and never prints them. Show me the FRRouting commands and, beside them, the Cisco IOS equivalent (hostname, banner motd, username secret, ip domain-name, crypto key generate rsa modulus 2048, line vty with transport input ssh and login local, copy running-config startup-config) in ios/basic-setup.txt. Then prove Telnet is refused and SSH works.
 ```
 
 **7.** Prove the configuration survives a restart.
@@ -187,10 +187,10 @@ Restart the branch-1 router with lab/up.sh --restart br1-rtr, which keeps its ca
 **8. AI-closed check.** First learn the commands and the tests on an example, because you will name both yourself.
 
 ```text
-Before my AI-closed check, teach me router set-up on a made-up example router, not one of ours. Go through the Cisco commands in the order I would type them: what each one does, and which mode I'm in. Then show me how to test a router: for each thing we set, the command that shows it, where I type it and the result to expect, including one that must be refused. Answer my questions, then give me one small exercise.
+Before my AI-closed check, teach me router set-up on a made-up example router, not one of ours. Go through the Cisco commands in the order I would type them: what each one does, and which mode I'm in. Our lab routers run FRRouting, which has no username, crypto key or line vty commands, so beside each Cisco line show me what does the same job in the lab: a vtysh command, or a Linux or SSH server setting. Then show me how to test a router: for each thing we set, the command that shows it, where I type it and the result to expect, including one that must be refused. Answer my questions, then give me one small exercise.
 ```
 
-Then, with AI closed, your agent resets branch 3's router to a blank configuration. You name every command, in order, to give it a hostname, a banner, a local user, SSH-only access and a saved configuration, and then the tests that prove it works; your agent runs only what you name. Close the chat's suggestions: you name every command, your agent only runs it, and you read and explain the output yourself. Record it in `NOTES.md` (what you ran, what you found, how long it took).
+Then, with AI closed, your agent resets branch 3's router to a blank configuration. You name every command, in order and in the lab's form, to give it a hostname, a banner, a local user, SSH-only access and a saved configuration, and then the tests that prove it works; your agent runs only what you name. Close the chat's suggestions: you name every command, your agent only runs it, and you read and explain the output yourself. Record it in `NOTES.md` (what you ran, what you found, how long it took).
 
 **9. Check your work.** Run the checker and every test before you commit. Fix what fails, then run only what failed again.
 
