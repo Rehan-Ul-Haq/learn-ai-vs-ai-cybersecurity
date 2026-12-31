@@ -47,6 +47,12 @@ My agent's note: the mistake was in all 41 places (head office and 40 branches),
 | 10.66.254.0/30 | .1 | .2 | .3 |
 | 10.66.254.8/30 | .9 | .10 | .11 |
 
+### IPv6, in my own words
+
+The first four groups are the network part, and five to eight are the interface ID. We can use the fourth group as a subnet ID, because we have to create a separate network. The remaining 5 to 8 are assigned for the devices' interface ID. And since we also need the subnet for branches, we take group 3, so that our routing can be easier.
+
+My subnet IDs: staff 1, guests 2, voice 3, servers 4, management 5, ATMs 6. The plan is in `plan-ipv6.md`.
+
 ## Drill log
 
 ## AI-closed check
@@ -54,6 +60,7 @@ My agent's note: the mistake was in all 41 places (head office and 40 branches),
 ## What was stopped
 
 - The scope guard blocked one of my agent's commands: a note for its bookmark file that contained an example address outside `SCOPE.md`. Nothing was contacted. My agent wrote the note again without the address.
+- The scope guard also blocked the first version of `plan-ipv6.md`, because it read the short ending of an IPv6 address as a target. Nothing was contacted. My agent wrote full addresses from the plan instead.
 - My settings denied one of my agent's commands because it listed git tags (every `git tag` command is denied). My agent went on without it.
 
 ## Practice
