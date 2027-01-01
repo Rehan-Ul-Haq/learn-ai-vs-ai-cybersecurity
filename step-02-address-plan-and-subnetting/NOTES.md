@@ -19,6 +19,12 @@ Design-call question: How will you split addresses across 40 branches, and what 
 
 ## What I did and how to repeat it
 
+### NetBox, and how to repeat it
+
+- Start it: `lab/up.sh --with netbox`, then open port 8000 on this computer.
+- Load the plan: in `tools/netbox-load/`, run `npm install` once, then `npm run load`. It adds only what is missing.
+- Check it: `npm run check -- "Branch 17"`. Result on 1 Jan 2027: 658 prefixes, the same as the plan files, and no overlaps. The export is `evidence/netbox-prefixes.json`.
+
 ### The mistake I found in my agent's draft plan
 
 In `plan-ipv4.md`, the server network is a /28, but the last number of its mask was 224. I found it by checking branch 1. In my words: "it should be 240".
@@ -52,6 +58,8 @@ My agent's note: the mistake was in all 41 places (head office and 40 branches),
 The first four groups are the network part, and five to eight are the interface ID. We can use the fourth group as a subnet ID, because we have to create a separate network. The remaining 5 to 8 are assigned for the devices' interface ID. And since we also need the subnet for branches, we take group 3, so that our routing can be easier.
 
 My subnet IDs: staff 1, guests 2, voice 3, servers 4, management 5, ATMs 6. The plan is in `plan-ipv6.md`.
+
+My VLAN numbers, the same in every branch: staff 10, guests 20, voice 30, servers 40, management 50, ATMs 60.
 
 ## Drill log
 

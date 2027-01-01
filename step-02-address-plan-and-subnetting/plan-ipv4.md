@@ -23,6 +23,19 @@ The figures are for the largest branch, with growth included. The router needs o
 | ATMs | 5 | /29 | 6 |
 | Link between two routers | 2 | /30 | 2 |
 
+## VLAN numbers
+
+Chosen by the learner, and the same in every place, because each place has its own switch.
+
+| Network | VLAN |
+| --- | --- |
+| Staff | 10 |
+| Guests | 20 |
+| Voice | 30 |
+| Servers | 40 |
+| Management | 50 |
+| ATMs | 60 |
+
 ## Summary routes
 
 | Covers | Route |

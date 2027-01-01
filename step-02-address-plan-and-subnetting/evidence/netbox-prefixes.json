@@ -1,0 +1,5266 @@
+[
+ {
+  "prefix": "10.66.0.0/16",
+  "status": "container",
+  "site": null,
+  "role": null,
+  "vlan": null,
+  "description": "All of Valmora, IPv4"
+ },
+ {
+  "prefix": "10.66.0.0/23",
+  "status": "container",
+  "site": "Head office",
+  "role": null,
+  "vlan": null,
+  "description": "Head office, summary route"
+ },
+ {
+  "prefix": "10.66.0.0/26",
+  "status": "active",
+  "site": "Head office",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Head office, Staff"
+ },
+ {
+  "prefix": "10.66.0.64/26",
+  "status": "active",
+  "site": "Head office",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Head office, Guests"
+ },
+ {
+  "prefix": "10.66.0.128/26",
+  "status": "active",
+  "site": "Head office",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Head office, Voice"
+ },
+ {
+  "prefix": "10.66.0.192/28",
+  "status": "active",
+  "site": "Head office",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Head office, Servers"
+ },
+ {
+  "prefix": "10.66.0.208/28",
+  "status": "active",
+  "site": "Head office",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Head office, Management"
+ },
+ {
+  "prefix": "10.66.0.224/29",
+  "status": "active",
+  "site": "Head office",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Head office, ATMs"
+ },
+ {
+  "prefix": "10.66.2.0/23",
+  "status": "container",
+  "site": "Branch 1",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 1, summary route"
+ },
+ {
+  "prefix": "10.66.2.0/26",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 1, Staff"
+ },
+ {
+  "prefix": "10.66.2.64/26",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 1, Guests"
+ },
+ {
+  "prefix": "10.66.2.128/26",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 1, Voice"
+ },
+ {
+  "prefix": "10.66.2.192/28",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 1, Servers"
+ },
+ {
+  "prefix": "10.66.2.208/28",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 1, Management"
+ },
+ {
+  "prefix": "10.66.2.224/29",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 1, ATMs"
+ },
+ {
+  "prefix": "10.66.4.0/23",
+  "status": "container",
+  "site": "Branch 2",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 2, summary route"
+ },
+ {
+  "prefix": "10.66.4.0/26",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 2, Staff"
+ },
+ {
+  "prefix": "10.66.4.64/26",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 2, Guests"
+ },
+ {
+  "prefix": "10.66.4.128/26",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 2, Voice"
+ },
+ {
+  "prefix": "10.66.4.192/28",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 2, Servers"
+ },
+ {
+  "prefix": "10.66.4.208/28",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 2, Management"
+ },
+ {
+  "prefix": "10.66.4.224/29",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 2, ATMs"
+ },
+ {
+  "prefix": "10.66.6.0/23",
+  "status": "container",
+  "site": "Branch 3",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 3, summary route"
+ },
+ {
+  "prefix": "10.66.6.0/26",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 3, Staff"
+ },
+ {
+  "prefix": "10.66.6.64/26",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 3, Guests"
+ },
+ {
+  "prefix": "10.66.6.128/26",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 3, Voice"
+ },
+ {
+  "prefix": "10.66.6.192/28",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 3, Servers"
+ },
+ {
+  "prefix": "10.66.6.208/28",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 3, Management"
+ },
+ {
+  "prefix": "10.66.6.224/29",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 3, ATMs"
+ },
+ {
+  "prefix": "10.66.8.0/23",
+  "status": "container",
+  "site": "Branch 4",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 4, summary route"
+ },
+ {
+  "prefix": "10.66.8.0/26",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 4, Staff"
+ },
+ {
+  "prefix": "10.66.8.64/26",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 4, Guests"
+ },
+ {
+  "prefix": "10.66.8.128/26",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 4, Voice"
+ },
+ {
+  "prefix": "10.66.8.192/28",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 4, Servers"
+ },
+ {
+  "prefix": "10.66.8.208/28",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 4, Management"
+ },
+ {
+  "prefix": "10.66.8.224/29",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 4, ATMs"
+ },
+ {
+  "prefix": "10.66.10.0/23",
+  "status": "container",
+  "site": "Branch 5",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 5, summary route"
+ },
+ {
+  "prefix": "10.66.10.0/26",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 5, Staff"
+ },
+ {
+  "prefix": "10.66.10.64/26",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 5, Guests"
+ },
+ {
+  "prefix": "10.66.10.128/26",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 5, Voice"
+ },
+ {
+  "prefix": "10.66.10.192/28",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 5, Servers"
+ },
+ {
+  "prefix": "10.66.10.208/28",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 5, Management"
+ },
+ {
+  "prefix": "10.66.10.224/29",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 5, ATMs"
+ },
+ {
+  "prefix": "10.66.12.0/23",
+  "status": "container",
+  "site": "Branch 6",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 6, summary route"
+ },
+ {
+  "prefix": "10.66.12.0/26",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 6, Staff"
+ },
+ {
+  "prefix": "10.66.12.64/26",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 6, Guests"
+ },
+ {
+  "prefix": "10.66.12.128/26",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 6, Voice"
+ },
+ {
+  "prefix": "10.66.12.192/28",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 6, Servers"
+ },
+ {
+  "prefix": "10.66.12.208/28",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 6, Management"
+ },
+ {
+  "prefix": "10.66.12.224/29",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 6, ATMs"
+ },
+ {
+  "prefix": "10.66.14.0/23",
+  "status": "container",
+  "site": "Branch 7",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 7, summary route"
+ },
+ {
+  "prefix": "10.66.14.0/26",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 7, Staff"
+ },
+ {
+  "prefix": "10.66.14.64/26",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 7, Guests"
+ },
+ {
+  "prefix": "10.66.14.128/26",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 7, Voice"
+ },
+ {
+  "prefix": "10.66.14.192/28",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 7, Servers"
+ },
+ {
+  "prefix": "10.66.14.208/28",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 7, Management"
+ },
+ {
+  "prefix": "10.66.14.224/29",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 7, ATMs"
+ },
+ {
+  "prefix": "10.66.16.0/23",
+  "status": "container",
+  "site": "Branch 8",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 8, summary route"
+ },
+ {
+  "prefix": "10.66.16.0/26",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 8, Staff"
+ },
+ {
+  "prefix": "10.66.16.64/26",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 8, Guests"
+ },
+ {
+  "prefix": "10.66.16.128/26",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 8, Voice"
+ },
+ {
+  "prefix": "10.66.16.192/28",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 8, Servers"
+ },
+ {
+  "prefix": "10.66.16.208/28",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 8, Management"
+ },
+ {
+  "prefix": "10.66.16.224/29",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 8, ATMs"
+ },
+ {
+  "prefix": "10.66.18.0/23",
+  "status": "container",
+  "site": "Branch 9",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 9, summary route"
+ },
+ {
+  "prefix": "10.66.18.0/26",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 9, Staff"
+ },
+ {
+  "prefix": "10.66.18.64/26",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 9, Guests"
+ },
+ {
+  "prefix": "10.66.18.128/26",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 9, Voice"
+ },
+ {
+  "prefix": "10.66.18.192/28",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 9, Servers"
+ },
+ {
+  "prefix": "10.66.18.208/28",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 9, Management"
+ },
+ {
+  "prefix": "10.66.18.224/29",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 9, ATMs"
+ },
+ {
+  "prefix": "10.66.20.0/23",
+  "status": "container",
+  "site": "Branch 10",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 10, summary route"
+ },
+ {
+  "prefix": "10.66.20.0/26",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 10, Staff"
+ },
+ {
+  "prefix": "10.66.20.64/26",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 10, Guests"
+ },
+ {
+  "prefix": "10.66.20.128/26",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 10, Voice"
+ },
+ {
+  "prefix": "10.66.20.192/28",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 10, Servers"
+ },
+ {
+  "prefix": "10.66.20.208/28",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 10, Management"
+ },
+ {
+  "prefix": "10.66.20.224/29",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 10, ATMs"
+ },
+ {
+  "prefix": "10.66.22.0/23",
+  "status": "container",
+  "site": "Branch 11",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 11, summary route"
+ },
+ {
+  "prefix": "10.66.22.0/26",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 11, Staff"
+ },
+ {
+  "prefix": "10.66.22.64/26",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 11, Guests"
+ },
+ {
+  "prefix": "10.66.22.128/26",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 11, Voice"
+ },
+ {
+  "prefix": "10.66.22.192/28",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 11, Servers"
+ },
+ {
+  "prefix": "10.66.22.208/28",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 11, Management"
+ },
+ {
+  "prefix": "10.66.22.224/29",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 11, ATMs"
+ },
+ {
+  "prefix": "10.66.24.0/23",
+  "status": "container",
+  "site": "Branch 12",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 12, summary route"
+ },
+ {
+  "prefix": "10.66.24.0/26",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 12, Staff"
+ },
+ {
+  "prefix": "10.66.24.64/26",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 12, Guests"
+ },
+ {
+  "prefix": "10.66.24.128/26",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 12, Voice"
+ },
+ {
+  "prefix": "10.66.24.192/28",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 12, Servers"
+ },
+ {
+  "prefix": "10.66.24.208/28",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 12, Management"
+ },
+ {
+  "prefix": "10.66.24.224/29",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 12, ATMs"
+ },
+ {
+  "prefix": "10.66.26.0/23",
+  "status": "container",
+  "site": "Branch 13",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 13, summary route"
+ },
+ {
+  "prefix": "10.66.26.0/26",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 13, Staff"
+ },
+ {
+  "prefix": "10.66.26.64/26",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 13, Guests"
+ },
+ {
+  "prefix": "10.66.26.128/26",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 13, Voice"
+ },
+ {
+  "prefix": "10.66.26.192/28",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 13, Servers"
+ },
+ {
+  "prefix": "10.66.26.208/28",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 13, Management"
+ },
+ {
+  "prefix": "10.66.26.224/29",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 13, ATMs"
+ },
+ {
+  "prefix": "10.66.28.0/23",
+  "status": "container",
+  "site": "Branch 14",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 14, summary route"
+ },
+ {
+  "prefix": "10.66.28.0/26",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 14, Staff"
+ },
+ {
+  "prefix": "10.66.28.64/26",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 14, Guests"
+ },
+ {
+  "prefix": "10.66.28.128/26",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 14, Voice"
+ },
+ {
+  "prefix": "10.66.28.192/28",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 14, Servers"
+ },
+ {
+  "prefix": "10.66.28.208/28",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 14, Management"
+ },
+ {
+  "prefix": "10.66.28.224/29",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 14, ATMs"
+ },
+ {
+  "prefix": "10.66.30.0/23",
+  "status": "container",
+  "site": "Branch 15",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 15, summary route"
+ },
+ {
+  "prefix": "10.66.30.0/26",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 15, Staff"
+ },
+ {
+  "prefix": "10.66.30.64/26",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 15, Guests"
+ },
+ {
+  "prefix": "10.66.30.128/26",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 15, Voice"
+ },
+ {
+  "prefix": "10.66.30.192/28",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 15, Servers"
+ },
+ {
+  "prefix": "10.66.30.208/28",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 15, Management"
+ },
+ {
+  "prefix": "10.66.30.224/29",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 15, ATMs"
+ },
+ {
+  "prefix": "10.66.32.0/23",
+  "status": "container",
+  "site": "Branch 16",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 16, summary route"
+ },
+ {
+  "prefix": "10.66.32.0/26",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 16, Staff"
+ },
+ {
+  "prefix": "10.66.32.64/26",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 16, Guests"
+ },
+ {
+  "prefix": "10.66.32.128/26",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 16, Voice"
+ },
+ {
+  "prefix": "10.66.32.192/28",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 16, Servers"
+ },
+ {
+  "prefix": "10.66.32.208/28",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 16, Management"
+ },
+ {
+  "prefix": "10.66.32.224/29",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 16, ATMs"
+ },
+ {
+  "prefix": "10.66.34.0/23",
+  "status": "container",
+  "site": "Branch 17",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 17, summary route"
+ },
+ {
+  "prefix": "10.66.34.0/26",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 17, Staff"
+ },
+ {
+  "prefix": "10.66.34.64/26",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 17, Guests"
+ },
+ {
+  "prefix": "10.66.34.128/26",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 17, Voice"
+ },
+ {
+  "prefix": "10.66.34.192/28",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 17, Servers"
+ },
+ {
+  "prefix": "10.66.34.208/28",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 17, Management"
+ },
+ {
+  "prefix": "10.66.34.224/29",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 17, ATMs"
+ },
+ {
+  "prefix": "10.66.36.0/23",
+  "status": "container",
+  "site": "Branch 18",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 18, summary route"
+ },
+ {
+  "prefix": "10.66.36.0/26",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 18, Staff"
+ },
+ {
+  "prefix": "10.66.36.64/26",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 18, Guests"
+ },
+ {
+  "prefix": "10.66.36.128/26",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 18, Voice"
+ },
+ {
+  "prefix": "10.66.36.192/28",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 18, Servers"
+ },
+ {
+  "prefix": "10.66.36.208/28",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 18, Management"
+ },
+ {
+  "prefix": "10.66.36.224/29",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 18, ATMs"
+ },
+ {
+  "prefix": "10.66.38.0/23",
+  "status": "container",
+  "site": "Branch 19",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 19, summary route"
+ },
+ {
+  "prefix": "10.66.38.0/26",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 19, Staff"
+ },
+ {
+  "prefix": "10.66.38.64/26",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 19, Guests"
+ },
+ {
+  "prefix": "10.66.38.128/26",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 19, Voice"
+ },
+ {
+  "prefix": "10.66.38.192/28",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 19, Servers"
+ },
+ {
+  "prefix": "10.66.38.208/28",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 19, Management"
+ },
+ {
+  "prefix": "10.66.38.224/29",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 19, ATMs"
+ },
+ {
+  "prefix": "10.66.40.0/23",
+  "status": "container",
+  "site": "Branch 20",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 20, summary route"
+ },
+ {
+  "prefix": "10.66.40.0/26",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 20, Staff"
+ },
+ {
+  "prefix": "10.66.40.64/26",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 20, Guests"
+ },
+ {
+  "prefix": "10.66.40.128/26",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 20, Voice"
+ },
+ {
+  "prefix": "10.66.40.192/28",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 20, Servers"
+ },
+ {
+  "prefix": "10.66.40.208/28",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 20, Management"
+ },
+ {
+  "prefix": "10.66.40.224/29",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 20, ATMs"
+ },
+ {
+  "prefix": "10.66.42.0/23",
+  "status": "container",
+  "site": "Branch 21",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 21, summary route"
+ },
+ {
+  "prefix": "10.66.42.0/26",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 21, Staff"
+ },
+ {
+  "prefix": "10.66.42.64/26",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 21, Guests"
+ },
+ {
+  "prefix": "10.66.42.128/26",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 21, Voice"
+ },
+ {
+  "prefix": "10.66.42.192/28",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 21, Servers"
+ },
+ {
+  "prefix": "10.66.42.208/28",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 21, Management"
+ },
+ {
+  "prefix": "10.66.42.224/29",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 21, ATMs"
+ },
+ {
+  "prefix": "10.66.44.0/23",
+  "status": "container",
+  "site": "Branch 22",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 22, summary route"
+ },
+ {
+  "prefix": "10.66.44.0/26",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 22, Staff"
+ },
+ {
+  "prefix": "10.66.44.64/26",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 22, Guests"
+ },
+ {
+  "prefix": "10.66.44.128/26",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 22, Voice"
+ },
+ {
+  "prefix": "10.66.44.192/28",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 22, Servers"
+ },
+ {
+  "prefix": "10.66.44.208/28",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 22, Management"
+ },
+ {
+  "prefix": "10.66.44.224/29",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 22, ATMs"
+ },
+ {
+  "prefix": "10.66.46.0/23",
+  "status": "container",
+  "site": "Branch 23",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 23, summary route"
+ },
+ {
+  "prefix": "10.66.46.0/26",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 23, Staff"
+ },
+ {
+  "prefix": "10.66.46.64/26",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 23, Guests"
+ },
+ {
+  "prefix": "10.66.46.128/26",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 23, Voice"
+ },
+ {
+  "prefix": "10.66.46.192/28",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 23, Servers"
+ },
+ {
+  "prefix": "10.66.46.208/28",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 23, Management"
+ },
+ {
+  "prefix": "10.66.46.224/29",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 23, ATMs"
+ },
+ {
+  "prefix": "10.66.48.0/23",
+  "status": "container",
+  "site": "Branch 24",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 24, summary route"
+ },
+ {
+  "prefix": "10.66.48.0/26",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 24, Staff"
+ },
+ {
+  "prefix": "10.66.48.64/26",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 24, Guests"
+ },
+ {
+  "prefix": "10.66.48.128/26",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 24, Voice"
+ },
+ {
+  "prefix": "10.66.48.192/28",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 24, Servers"
+ },
+ {
+  "prefix": "10.66.48.208/28",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 24, Management"
+ },
+ {
+  "prefix": "10.66.48.224/29",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 24, ATMs"
+ },
+ {
+  "prefix": "10.66.50.0/23",
+  "status": "container",
+  "site": "Branch 25",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 25, summary route"
+ },
+ {
+  "prefix": "10.66.50.0/26",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 25, Staff"
+ },
+ {
+  "prefix": "10.66.50.64/26",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 25, Guests"
+ },
+ {
+  "prefix": "10.66.50.128/26",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 25, Voice"
+ },
+ {
+  "prefix": "10.66.50.192/28",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 25, Servers"
+ },
+ {
+  "prefix": "10.66.50.208/28",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 25, Management"
+ },
+ {
+  "prefix": "10.66.50.224/29",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 25, ATMs"
+ },
+ {
+  "prefix": "10.66.52.0/23",
+  "status": "container",
+  "site": "Branch 26",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 26, summary route"
+ },
+ {
+  "prefix": "10.66.52.0/26",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 26, Staff"
+ },
+ {
+  "prefix": "10.66.52.64/26",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 26, Guests"
+ },
+ {
+  "prefix": "10.66.52.128/26",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 26, Voice"
+ },
+ {
+  "prefix": "10.66.52.192/28",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 26, Servers"
+ },
+ {
+  "prefix": "10.66.52.208/28",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 26, Management"
+ },
+ {
+  "prefix": "10.66.52.224/29",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 26, ATMs"
+ },
+ {
+  "prefix": "10.66.54.0/23",
+  "status": "container",
+  "site": "Branch 27",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 27, summary route"
+ },
+ {
+  "prefix": "10.66.54.0/26",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 27, Staff"
+ },
+ {
+  "prefix": "10.66.54.64/26",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 27, Guests"
+ },
+ {
+  "prefix": "10.66.54.128/26",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 27, Voice"
+ },
+ {
+  "prefix": "10.66.54.192/28",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 27, Servers"
+ },
+ {
+  "prefix": "10.66.54.208/28",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 27, Management"
+ },
+ {
+  "prefix": "10.66.54.224/29",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 27, ATMs"
+ },
+ {
+  "prefix": "10.66.56.0/23",
+  "status": "container",
+  "site": "Branch 28",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 28, summary route"
+ },
+ {
+  "prefix": "10.66.56.0/26",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 28, Staff"
+ },
+ {
+  "prefix": "10.66.56.64/26",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 28, Guests"
+ },
+ {
+  "prefix": "10.66.56.128/26",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 28, Voice"
+ },
+ {
+  "prefix": "10.66.56.192/28",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 28, Servers"
+ },
+ {
+  "prefix": "10.66.56.208/28",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 28, Management"
+ },
+ {
+  "prefix": "10.66.56.224/29",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 28, ATMs"
+ },
+ {
+  "prefix": "10.66.58.0/23",
+  "status": "container",
+  "site": "Branch 29",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 29, summary route"
+ },
+ {
+  "prefix": "10.66.58.0/26",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 29, Staff"
+ },
+ {
+  "prefix": "10.66.58.64/26",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 29, Guests"
+ },
+ {
+  "prefix": "10.66.58.128/26",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 29, Voice"
+ },
+ {
+  "prefix": "10.66.58.192/28",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 29, Servers"
+ },
+ {
+  "prefix": "10.66.58.208/28",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 29, Management"
+ },
+ {
+  "prefix": "10.66.58.224/29",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 29, ATMs"
+ },
+ {
+  "prefix": "10.66.60.0/23",
+  "status": "container",
+  "site": "Branch 30",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 30, summary route"
+ },
+ {
+  "prefix": "10.66.60.0/26",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 30, Staff"
+ },
+ {
+  "prefix": "10.66.60.64/26",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 30, Guests"
+ },
+ {
+  "prefix": "10.66.60.128/26",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 30, Voice"
+ },
+ {
+  "prefix": "10.66.60.192/28",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 30, Servers"
+ },
+ {
+  "prefix": "10.66.60.208/28",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 30, Management"
+ },
+ {
+  "prefix": "10.66.60.224/29",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 30, ATMs"
+ },
+ {
+  "prefix": "10.66.62.0/23",
+  "status": "container",
+  "site": "Branch 31",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 31, summary route"
+ },
+ {
+  "prefix": "10.66.62.0/26",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 31, Staff"
+ },
+ {
+  "prefix": "10.66.62.64/26",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 31, Guests"
+ },
+ {
+  "prefix": "10.66.62.128/26",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 31, Voice"
+ },
+ {
+  "prefix": "10.66.62.192/28",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 31, Servers"
+ },
+ {
+  "prefix": "10.66.62.208/28",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 31, Management"
+ },
+ {
+  "prefix": "10.66.62.224/29",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 31, ATMs"
+ },
+ {
+  "prefix": "10.66.64.0/23",
+  "status": "container",
+  "site": "Branch 32",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 32, summary route"
+ },
+ {
+  "prefix": "10.66.64.0/26",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 32, Staff"
+ },
+ {
+  "prefix": "10.66.64.64/26",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 32, Guests"
+ },
+ {
+  "prefix": "10.66.64.128/26",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 32, Voice"
+ },
+ {
+  "prefix": "10.66.64.192/28",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 32, Servers"
+ },
+ {
+  "prefix": "10.66.64.208/28",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 32, Management"
+ },
+ {
+  "prefix": "10.66.64.224/29",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 32, ATMs"
+ },
+ {
+  "prefix": "10.66.66.0/23",
+  "status": "container",
+  "site": "Branch 33",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 33, summary route"
+ },
+ {
+  "prefix": "10.66.66.0/26",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 33, Staff"
+ },
+ {
+  "prefix": "10.66.66.64/26",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 33, Guests"
+ },
+ {
+  "prefix": "10.66.66.128/26",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 33, Voice"
+ },
+ {
+  "prefix": "10.66.66.192/28",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 33, Servers"
+ },
+ {
+  "prefix": "10.66.66.208/28",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 33, Management"
+ },
+ {
+  "prefix": "10.66.66.224/29",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 33, ATMs"
+ },
+ {
+  "prefix": "10.66.68.0/23",
+  "status": "container",
+  "site": "Branch 34",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 34, summary route"
+ },
+ {
+  "prefix": "10.66.68.0/26",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 34, Staff"
+ },
+ {
+  "prefix": "10.66.68.64/26",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 34, Guests"
+ },
+ {
+  "prefix": "10.66.68.128/26",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 34, Voice"
+ },
+ {
+  "prefix": "10.66.68.192/28",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 34, Servers"
+ },
+ {
+  "prefix": "10.66.68.208/28",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 34, Management"
+ },
+ {
+  "prefix": "10.66.68.224/29",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 34, ATMs"
+ },
+ {
+  "prefix": "10.66.70.0/23",
+  "status": "container",
+  "site": "Branch 35",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 35, summary route"
+ },
+ {
+  "prefix": "10.66.70.0/26",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 35, Staff"
+ },
+ {
+  "prefix": "10.66.70.64/26",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 35, Guests"
+ },
+ {
+  "prefix": "10.66.70.128/26",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 35, Voice"
+ },
+ {
+  "prefix": "10.66.70.192/28",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 35, Servers"
+ },
+ {
+  "prefix": "10.66.70.208/28",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 35, Management"
+ },
+ {
+  "prefix": "10.66.70.224/29",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 35, ATMs"
+ },
+ {
+  "prefix": "10.66.72.0/23",
+  "status": "container",
+  "site": "Branch 36",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 36, summary route"
+ },
+ {
+  "prefix": "10.66.72.0/26",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 36, Staff"
+ },
+ {
+  "prefix": "10.66.72.64/26",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 36, Guests"
+ },
+ {
+  "prefix": "10.66.72.128/26",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 36, Voice"
+ },
+ {
+  "prefix": "10.66.72.192/28",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 36, Servers"
+ },
+ {
+  "prefix": "10.66.72.208/28",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 36, Management"
+ },
+ {
+  "prefix": "10.66.72.224/29",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 36, ATMs"
+ },
+ {
+  "prefix": "10.66.74.0/23",
+  "status": "container",
+  "site": "Branch 37",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 37, summary route"
+ },
+ {
+  "prefix": "10.66.74.0/26",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 37, Staff"
+ },
+ {
+  "prefix": "10.66.74.64/26",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 37, Guests"
+ },
+ {
+  "prefix": "10.66.74.128/26",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 37, Voice"
+ },
+ {
+  "prefix": "10.66.74.192/28",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 37, Servers"
+ },
+ {
+  "prefix": "10.66.74.208/28",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 37, Management"
+ },
+ {
+  "prefix": "10.66.74.224/29",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 37, ATMs"
+ },
+ {
+  "prefix": "10.66.76.0/23",
+  "status": "container",
+  "site": "Branch 38",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 38, summary route"
+ },
+ {
+  "prefix": "10.66.76.0/26",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 38, Staff"
+ },
+ {
+  "prefix": "10.66.76.64/26",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 38, Guests"
+ },
+ {
+  "prefix": "10.66.76.128/26",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 38, Voice"
+ },
+ {
+  "prefix": "10.66.76.192/28",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 38, Servers"
+ },
+ {
+  "prefix": "10.66.76.208/28",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 38, Management"
+ },
+ {
+  "prefix": "10.66.76.224/29",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 38, ATMs"
+ },
+ {
+  "prefix": "10.66.78.0/23",
+  "status": "container",
+  "site": "Branch 39",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 39, summary route"
+ },
+ {
+  "prefix": "10.66.78.0/26",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 39, Staff"
+ },
+ {
+  "prefix": "10.66.78.64/26",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 39, Guests"
+ },
+ {
+  "prefix": "10.66.78.128/26",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 39, Voice"
+ },
+ {
+  "prefix": "10.66.78.192/28",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 39, Servers"
+ },
+ {
+  "prefix": "10.66.78.208/28",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 39, Management"
+ },
+ {
+  "prefix": "10.66.78.224/29",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 39, ATMs"
+ },
+ {
+  "prefix": "10.66.80.0/23",
+  "status": "container",
+  "site": "Branch 40",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 40, summary route"
+ },
+ {
+  "prefix": "10.66.80.0/26",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 40, Staff"
+ },
+ {
+  "prefix": "10.66.80.64/26",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 40, Guests"
+ },
+ {
+  "prefix": "10.66.80.128/26",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 40, Voice"
+ },
+ {
+  "prefix": "10.66.80.192/28",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 40, Servers"
+ },
+ {
+  "prefix": "10.66.80.208/28",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 40, Management"
+ },
+ {
+  "prefix": "10.66.80.224/29",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 40, ATMs"
+ },
+ {
+  "prefix": "10.66.254.0/23",
+  "status": "container",
+  "site": null,
+  "role": null,
+  "vlan": null,
+  "description": "Links between routers, IPv4"
+ },
+ {
+  "prefix": "10.66.254.0/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 1"
+ },
+ {
+  "prefix": "10.66.254.4/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 2"
+ },
+ {
+  "prefix": "10.66.254.8/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 3"
+ },
+ {
+  "prefix": "10.66.254.12/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 4"
+ },
+ {
+  "prefix": "10.66.254.16/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 5"
+ },
+ {
+  "prefix": "10.66.254.20/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 6"
+ },
+ {
+  "prefix": "10.66.254.24/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 7"
+ },
+ {
+  "prefix": "10.66.254.28/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 8"
+ },
+ {
+  "prefix": "10.66.254.32/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 9"
+ },
+ {
+  "prefix": "10.66.254.36/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 10"
+ },
+ {
+  "prefix": "10.66.254.40/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 11"
+ },
+ {
+  "prefix": "10.66.254.44/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 12"
+ },
+ {
+  "prefix": "10.66.254.48/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 13"
+ },
+ {
+  "prefix": "10.66.254.52/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 14"
+ },
+ {
+  "prefix": "10.66.254.56/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 15"
+ },
+ {
+  "prefix": "10.66.254.60/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 16"
+ },
+ {
+  "prefix": "10.66.254.64/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 17"
+ },
+ {
+  "prefix": "10.66.254.68/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 18"
+ },
+ {
+  "prefix": "10.66.254.72/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 19"
+ },
+ {
+  "prefix": "10.66.254.76/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 20"
+ },
+ {
+  "prefix": "10.66.254.80/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 21"
+ },
+ {
+  "prefix": "10.66.254.84/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 22"
+ },
+ {
+  "prefix": "10.66.254.88/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 23"
+ },
+ {
+  "prefix": "10.66.254.92/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 24"
+ },
+ {
+  "prefix": "10.66.254.96/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 25"
+ },
+ {
+  "prefix": "10.66.254.100/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 26"
+ },
+ {
+  "prefix": "10.66.254.104/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 27"
+ },
+ {
+  "prefix": "10.66.254.108/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 28"
+ },
+ {
+  "prefix": "10.66.254.112/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 29"
+ },
+ {
+  "prefix": "10.66.254.116/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 30"
+ },
+ {
+  "prefix": "10.66.254.120/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 31"
+ },
+ {
+  "prefix": "10.66.254.124/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 32"
+ },
+ {
+  "prefix": "10.66.254.128/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 33"
+ },
+ {
+  "prefix": "10.66.254.132/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 34"
+ },
+ {
+  "prefix": "10.66.254.136/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 35"
+ },
+ {
+  "prefix": "10.66.254.140/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 36"
+ },
+ {
+  "prefix": "10.66.254.144/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 37"
+ },
+ {
+  "prefix": "10.66.254.148/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 38"
+ },
+ {
+  "prefix": "10.66.254.152/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 39"
+ },
+ {
+  "prefix": "10.66.254.156/30",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 40"
+ },
+ {
+  "prefix": "fd66::/32",
+  "status": "container",
+  "site": null,
+  "role": null,
+  "vlan": null,
+  "description": "All of Valmora, IPv6"
+ },
+ {
+  "prefix": "fd66::/48",
+  "status": "container",
+  "site": "Head office",
+  "role": null,
+  "vlan": null,
+  "description": "Head office, summary route"
+ },
+ {
+  "prefix": "fd66:0:0:1::/64",
+  "status": "active",
+  "site": "Head office",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Head office, Staff"
+ },
+ {
+  "prefix": "fd66:0:0:2::/64",
+  "status": "active",
+  "site": "Head office",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Head office, Guests"
+ },
+ {
+  "prefix": "fd66:0:0:3::/64",
+  "status": "active",
+  "site": "Head office",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Head office, Voice"
+ },
+ {
+  "prefix": "fd66:0:0:4::/64",
+  "status": "active",
+  "site": "Head office",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Head office, Servers"
+ },
+ {
+  "prefix": "fd66:0:0:5::/64",
+  "status": "active",
+  "site": "Head office",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Head office, Management"
+ },
+ {
+  "prefix": "fd66:0:0:6::/64",
+  "status": "active",
+  "site": "Head office",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Head office, ATMs"
+ },
+ {
+  "prefix": "fd66:0:1::/48",
+  "status": "container",
+  "site": "Branch 1",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 1, summary route"
+ },
+ {
+  "prefix": "fd66:0:1:1::/64",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 1, Staff"
+ },
+ {
+  "prefix": "fd66:0:1:2::/64",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 1, Guests"
+ },
+ {
+  "prefix": "fd66:0:1:3::/64",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 1, Voice"
+ },
+ {
+  "prefix": "fd66:0:1:4::/64",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 1, Servers"
+ },
+ {
+  "prefix": "fd66:0:1:5::/64",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 1, Management"
+ },
+ {
+  "prefix": "fd66:0:1:6::/64",
+  "status": "active",
+  "site": "Branch 1",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 1, ATMs"
+ },
+ {
+  "prefix": "fd66:0:2::/48",
+  "status": "container",
+  "site": "Branch 2",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 2, summary route"
+ },
+ {
+  "prefix": "fd66:0:2:1::/64",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 2, Staff"
+ },
+ {
+  "prefix": "fd66:0:2:2::/64",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 2, Guests"
+ },
+ {
+  "prefix": "fd66:0:2:3::/64",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 2, Voice"
+ },
+ {
+  "prefix": "fd66:0:2:4::/64",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 2, Servers"
+ },
+ {
+  "prefix": "fd66:0:2:5::/64",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 2, Management"
+ },
+ {
+  "prefix": "fd66:0:2:6::/64",
+  "status": "active",
+  "site": "Branch 2",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 2, ATMs"
+ },
+ {
+  "prefix": "fd66:0:3::/48",
+  "status": "container",
+  "site": "Branch 3",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 3, summary route"
+ },
+ {
+  "prefix": "fd66:0:3:1::/64",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 3, Staff"
+ },
+ {
+  "prefix": "fd66:0:3:2::/64",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 3, Guests"
+ },
+ {
+  "prefix": "fd66:0:3:3::/64",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 3, Voice"
+ },
+ {
+  "prefix": "fd66:0:3:4::/64",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 3, Servers"
+ },
+ {
+  "prefix": "fd66:0:3:5::/64",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 3, Management"
+ },
+ {
+  "prefix": "fd66:0:3:6::/64",
+  "status": "active",
+  "site": "Branch 3",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 3, ATMs"
+ },
+ {
+  "prefix": "fd66:0:4::/48",
+  "status": "container",
+  "site": "Branch 4",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 4, summary route"
+ },
+ {
+  "prefix": "fd66:0:4:1::/64",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 4, Staff"
+ },
+ {
+  "prefix": "fd66:0:4:2::/64",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 4, Guests"
+ },
+ {
+  "prefix": "fd66:0:4:3::/64",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 4, Voice"
+ },
+ {
+  "prefix": "fd66:0:4:4::/64",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 4, Servers"
+ },
+ {
+  "prefix": "fd66:0:4:5::/64",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 4, Management"
+ },
+ {
+  "prefix": "fd66:0:4:6::/64",
+  "status": "active",
+  "site": "Branch 4",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 4, ATMs"
+ },
+ {
+  "prefix": "fd66:0:5::/48",
+  "status": "container",
+  "site": "Branch 5",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 5, summary route"
+ },
+ {
+  "prefix": "fd66:0:5:1::/64",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 5, Staff"
+ },
+ {
+  "prefix": "fd66:0:5:2::/64",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 5, Guests"
+ },
+ {
+  "prefix": "fd66:0:5:3::/64",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 5, Voice"
+ },
+ {
+  "prefix": "fd66:0:5:4::/64",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 5, Servers"
+ },
+ {
+  "prefix": "fd66:0:5:5::/64",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 5, Management"
+ },
+ {
+  "prefix": "fd66:0:5:6::/64",
+  "status": "active",
+  "site": "Branch 5",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 5, ATMs"
+ },
+ {
+  "prefix": "fd66:0:6::/48",
+  "status": "container",
+  "site": "Branch 6",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 6, summary route"
+ },
+ {
+  "prefix": "fd66:0:6:1::/64",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 6, Staff"
+ },
+ {
+  "prefix": "fd66:0:6:2::/64",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 6, Guests"
+ },
+ {
+  "prefix": "fd66:0:6:3::/64",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 6, Voice"
+ },
+ {
+  "prefix": "fd66:0:6:4::/64",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 6, Servers"
+ },
+ {
+  "prefix": "fd66:0:6:5::/64",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 6, Management"
+ },
+ {
+  "prefix": "fd66:0:6:6::/64",
+  "status": "active",
+  "site": "Branch 6",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 6, ATMs"
+ },
+ {
+  "prefix": "fd66:0:7::/48",
+  "status": "container",
+  "site": "Branch 7",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 7, summary route"
+ },
+ {
+  "prefix": "fd66:0:7:1::/64",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 7, Staff"
+ },
+ {
+  "prefix": "fd66:0:7:2::/64",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 7, Guests"
+ },
+ {
+  "prefix": "fd66:0:7:3::/64",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 7, Voice"
+ },
+ {
+  "prefix": "fd66:0:7:4::/64",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 7, Servers"
+ },
+ {
+  "prefix": "fd66:0:7:5::/64",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 7, Management"
+ },
+ {
+  "prefix": "fd66:0:7:6::/64",
+  "status": "active",
+  "site": "Branch 7",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 7, ATMs"
+ },
+ {
+  "prefix": "fd66:0:8::/48",
+  "status": "container",
+  "site": "Branch 8",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 8, summary route"
+ },
+ {
+  "prefix": "fd66:0:8:1::/64",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 8, Staff"
+ },
+ {
+  "prefix": "fd66:0:8:2::/64",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 8, Guests"
+ },
+ {
+  "prefix": "fd66:0:8:3::/64",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 8, Voice"
+ },
+ {
+  "prefix": "fd66:0:8:4::/64",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 8, Servers"
+ },
+ {
+  "prefix": "fd66:0:8:5::/64",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 8, Management"
+ },
+ {
+  "prefix": "fd66:0:8:6::/64",
+  "status": "active",
+  "site": "Branch 8",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 8, ATMs"
+ },
+ {
+  "prefix": "fd66:0:9::/48",
+  "status": "container",
+  "site": "Branch 9",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 9, summary route"
+ },
+ {
+  "prefix": "fd66:0:9:1::/64",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 9, Staff"
+ },
+ {
+  "prefix": "fd66:0:9:2::/64",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 9, Guests"
+ },
+ {
+  "prefix": "fd66:0:9:3::/64",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 9, Voice"
+ },
+ {
+  "prefix": "fd66:0:9:4::/64",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 9, Servers"
+ },
+ {
+  "prefix": "fd66:0:9:5::/64",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 9, Management"
+ },
+ {
+  "prefix": "fd66:0:9:6::/64",
+  "status": "active",
+  "site": "Branch 9",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 9, ATMs"
+ },
+ {
+  "prefix": "fd66:0:10::/48",
+  "status": "container",
+  "site": "Branch 10",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 10, summary route"
+ },
+ {
+  "prefix": "fd66:0:10:1::/64",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 10, Staff"
+ },
+ {
+  "prefix": "fd66:0:10:2::/64",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 10, Guests"
+ },
+ {
+  "prefix": "fd66:0:10:3::/64",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 10, Voice"
+ },
+ {
+  "prefix": "fd66:0:10:4::/64",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 10, Servers"
+ },
+ {
+  "prefix": "fd66:0:10:5::/64",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 10, Management"
+ },
+ {
+  "prefix": "fd66:0:10:6::/64",
+  "status": "active",
+  "site": "Branch 10",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 10, ATMs"
+ },
+ {
+  "prefix": "fd66:0:11::/48",
+  "status": "container",
+  "site": "Branch 11",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 11, summary route"
+ },
+ {
+  "prefix": "fd66:0:11:1::/64",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 11, Staff"
+ },
+ {
+  "prefix": "fd66:0:11:2::/64",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 11, Guests"
+ },
+ {
+  "prefix": "fd66:0:11:3::/64",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 11, Voice"
+ },
+ {
+  "prefix": "fd66:0:11:4::/64",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 11, Servers"
+ },
+ {
+  "prefix": "fd66:0:11:5::/64",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 11, Management"
+ },
+ {
+  "prefix": "fd66:0:11:6::/64",
+  "status": "active",
+  "site": "Branch 11",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 11, ATMs"
+ },
+ {
+  "prefix": "fd66:0:12::/48",
+  "status": "container",
+  "site": "Branch 12",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 12, summary route"
+ },
+ {
+  "prefix": "fd66:0:12:1::/64",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 12, Staff"
+ },
+ {
+  "prefix": "fd66:0:12:2::/64",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 12, Guests"
+ },
+ {
+  "prefix": "fd66:0:12:3::/64",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 12, Voice"
+ },
+ {
+  "prefix": "fd66:0:12:4::/64",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 12, Servers"
+ },
+ {
+  "prefix": "fd66:0:12:5::/64",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 12, Management"
+ },
+ {
+  "prefix": "fd66:0:12:6::/64",
+  "status": "active",
+  "site": "Branch 12",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 12, ATMs"
+ },
+ {
+  "prefix": "fd66:0:13::/48",
+  "status": "container",
+  "site": "Branch 13",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 13, summary route"
+ },
+ {
+  "prefix": "fd66:0:13:1::/64",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 13, Staff"
+ },
+ {
+  "prefix": "fd66:0:13:2::/64",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 13, Guests"
+ },
+ {
+  "prefix": "fd66:0:13:3::/64",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 13, Voice"
+ },
+ {
+  "prefix": "fd66:0:13:4::/64",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 13, Servers"
+ },
+ {
+  "prefix": "fd66:0:13:5::/64",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 13, Management"
+ },
+ {
+  "prefix": "fd66:0:13:6::/64",
+  "status": "active",
+  "site": "Branch 13",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 13, ATMs"
+ },
+ {
+  "prefix": "fd66:0:14::/48",
+  "status": "container",
+  "site": "Branch 14",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 14, summary route"
+ },
+ {
+  "prefix": "fd66:0:14:1::/64",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 14, Staff"
+ },
+ {
+  "prefix": "fd66:0:14:2::/64",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 14, Guests"
+ },
+ {
+  "prefix": "fd66:0:14:3::/64",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 14, Voice"
+ },
+ {
+  "prefix": "fd66:0:14:4::/64",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 14, Servers"
+ },
+ {
+  "prefix": "fd66:0:14:5::/64",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 14, Management"
+ },
+ {
+  "prefix": "fd66:0:14:6::/64",
+  "status": "active",
+  "site": "Branch 14",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 14, ATMs"
+ },
+ {
+  "prefix": "fd66:0:15::/48",
+  "status": "container",
+  "site": "Branch 15",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 15, summary route"
+ },
+ {
+  "prefix": "fd66:0:15:1::/64",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 15, Staff"
+ },
+ {
+  "prefix": "fd66:0:15:2::/64",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 15, Guests"
+ },
+ {
+  "prefix": "fd66:0:15:3::/64",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 15, Voice"
+ },
+ {
+  "prefix": "fd66:0:15:4::/64",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 15, Servers"
+ },
+ {
+  "prefix": "fd66:0:15:5::/64",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 15, Management"
+ },
+ {
+  "prefix": "fd66:0:15:6::/64",
+  "status": "active",
+  "site": "Branch 15",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 15, ATMs"
+ },
+ {
+  "prefix": "fd66:0:16::/48",
+  "status": "container",
+  "site": "Branch 16",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 16, summary route"
+ },
+ {
+  "prefix": "fd66:0:16:1::/64",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 16, Staff"
+ },
+ {
+  "prefix": "fd66:0:16:2::/64",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 16, Guests"
+ },
+ {
+  "prefix": "fd66:0:16:3::/64",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 16, Voice"
+ },
+ {
+  "prefix": "fd66:0:16:4::/64",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 16, Servers"
+ },
+ {
+  "prefix": "fd66:0:16:5::/64",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 16, Management"
+ },
+ {
+  "prefix": "fd66:0:16:6::/64",
+  "status": "active",
+  "site": "Branch 16",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 16, ATMs"
+ },
+ {
+  "prefix": "fd66:0:17::/48",
+  "status": "container",
+  "site": "Branch 17",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 17, summary route"
+ },
+ {
+  "prefix": "fd66:0:17:1::/64",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 17, Staff"
+ },
+ {
+  "prefix": "fd66:0:17:2::/64",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 17, Guests"
+ },
+ {
+  "prefix": "fd66:0:17:3::/64",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 17, Voice"
+ },
+ {
+  "prefix": "fd66:0:17:4::/64",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 17, Servers"
+ },
+ {
+  "prefix": "fd66:0:17:5::/64",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 17, Management"
+ },
+ {
+  "prefix": "fd66:0:17:6::/64",
+  "status": "active",
+  "site": "Branch 17",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 17, ATMs"
+ },
+ {
+  "prefix": "fd66:0:18::/48",
+  "status": "container",
+  "site": "Branch 18",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 18, summary route"
+ },
+ {
+  "prefix": "fd66:0:18:1::/64",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 18, Staff"
+ },
+ {
+  "prefix": "fd66:0:18:2::/64",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 18, Guests"
+ },
+ {
+  "prefix": "fd66:0:18:3::/64",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 18, Voice"
+ },
+ {
+  "prefix": "fd66:0:18:4::/64",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 18, Servers"
+ },
+ {
+  "prefix": "fd66:0:18:5::/64",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 18, Management"
+ },
+ {
+  "prefix": "fd66:0:18:6::/64",
+  "status": "active",
+  "site": "Branch 18",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 18, ATMs"
+ },
+ {
+  "prefix": "fd66:0:19::/48",
+  "status": "container",
+  "site": "Branch 19",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 19, summary route"
+ },
+ {
+  "prefix": "fd66:0:19:1::/64",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 19, Staff"
+ },
+ {
+  "prefix": "fd66:0:19:2::/64",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 19, Guests"
+ },
+ {
+  "prefix": "fd66:0:19:3::/64",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 19, Voice"
+ },
+ {
+  "prefix": "fd66:0:19:4::/64",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 19, Servers"
+ },
+ {
+  "prefix": "fd66:0:19:5::/64",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 19, Management"
+ },
+ {
+  "prefix": "fd66:0:19:6::/64",
+  "status": "active",
+  "site": "Branch 19",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 19, ATMs"
+ },
+ {
+  "prefix": "fd66:0:20::/48",
+  "status": "container",
+  "site": "Branch 20",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 20, summary route"
+ },
+ {
+  "prefix": "fd66:0:20:1::/64",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 20, Staff"
+ },
+ {
+  "prefix": "fd66:0:20:2::/64",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 20, Guests"
+ },
+ {
+  "prefix": "fd66:0:20:3::/64",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 20, Voice"
+ },
+ {
+  "prefix": "fd66:0:20:4::/64",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 20, Servers"
+ },
+ {
+  "prefix": "fd66:0:20:5::/64",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 20, Management"
+ },
+ {
+  "prefix": "fd66:0:20:6::/64",
+  "status": "active",
+  "site": "Branch 20",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 20, ATMs"
+ },
+ {
+  "prefix": "fd66:0:21::/48",
+  "status": "container",
+  "site": "Branch 21",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 21, summary route"
+ },
+ {
+  "prefix": "fd66:0:21:1::/64",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 21, Staff"
+ },
+ {
+  "prefix": "fd66:0:21:2::/64",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 21, Guests"
+ },
+ {
+  "prefix": "fd66:0:21:3::/64",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 21, Voice"
+ },
+ {
+  "prefix": "fd66:0:21:4::/64",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 21, Servers"
+ },
+ {
+  "prefix": "fd66:0:21:5::/64",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 21, Management"
+ },
+ {
+  "prefix": "fd66:0:21:6::/64",
+  "status": "active",
+  "site": "Branch 21",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 21, ATMs"
+ },
+ {
+  "prefix": "fd66:0:22::/48",
+  "status": "container",
+  "site": "Branch 22",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 22, summary route"
+ },
+ {
+  "prefix": "fd66:0:22:1::/64",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 22, Staff"
+ },
+ {
+  "prefix": "fd66:0:22:2::/64",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 22, Guests"
+ },
+ {
+  "prefix": "fd66:0:22:3::/64",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 22, Voice"
+ },
+ {
+  "prefix": "fd66:0:22:4::/64",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 22, Servers"
+ },
+ {
+  "prefix": "fd66:0:22:5::/64",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 22, Management"
+ },
+ {
+  "prefix": "fd66:0:22:6::/64",
+  "status": "active",
+  "site": "Branch 22",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 22, ATMs"
+ },
+ {
+  "prefix": "fd66:0:23::/48",
+  "status": "container",
+  "site": "Branch 23",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 23, summary route"
+ },
+ {
+  "prefix": "fd66:0:23:1::/64",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 23, Staff"
+ },
+ {
+  "prefix": "fd66:0:23:2::/64",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 23, Guests"
+ },
+ {
+  "prefix": "fd66:0:23:3::/64",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 23, Voice"
+ },
+ {
+  "prefix": "fd66:0:23:4::/64",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 23, Servers"
+ },
+ {
+  "prefix": "fd66:0:23:5::/64",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 23, Management"
+ },
+ {
+  "prefix": "fd66:0:23:6::/64",
+  "status": "active",
+  "site": "Branch 23",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 23, ATMs"
+ },
+ {
+  "prefix": "fd66:0:24::/48",
+  "status": "container",
+  "site": "Branch 24",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 24, summary route"
+ },
+ {
+  "prefix": "fd66:0:24:1::/64",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 24, Staff"
+ },
+ {
+  "prefix": "fd66:0:24:2::/64",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 24, Guests"
+ },
+ {
+  "prefix": "fd66:0:24:3::/64",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 24, Voice"
+ },
+ {
+  "prefix": "fd66:0:24:4::/64",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 24, Servers"
+ },
+ {
+  "prefix": "fd66:0:24:5::/64",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 24, Management"
+ },
+ {
+  "prefix": "fd66:0:24:6::/64",
+  "status": "active",
+  "site": "Branch 24",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 24, ATMs"
+ },
+ {
+  "prefix": "fd66:0:25::/48",
+  "status": "container",
+  "site": "Branch 25",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 25, summary route"
+ },
+ {
+  "prefix": "fd66:0:25:1::/64",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 25, Staff"
+ },
+ {
+  "prefix": "fd66:0:25:2::/64",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 25, Guests"
+ },
+ {
+  "prefix": "fd66:0:25:3::/64",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 25, Voice"
+ },
+ {
+  "prefix": "fd66:0:25:4::/64",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 25, Servers"
+ },
+ {
+  "prefix": "fd66:0:25:5::/64",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 25, Management"
+ },
+ {
+  "prefix": "fd66:0:25:6::/64",
+  "status": "active",
+  "site": "Branch 25",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 25, ATMs"
+ },
+ {
+  "prefix": "fd66:0:26::/48",
+  "status": "container",
+  "site": "Branch 26",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 26, summary route"
+ },
+ {
+  "prefix": "fd66:0:26:1::/64",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 26, Staff"
+ },
+ {
+  "prefix": "fd66:0:26:2::/64",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 26, Guests"
+ },
+ {
+  "prefix": "fd66:0:26:3::/64",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 26, Voice"
+ },
+ {
+  "prefix": "fd66:0:26:4::/64",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 26, Servers"
+ },
+ {
+  "prefix": "fd66:0:26:5::/64",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 26, Management"
+ },
+ {
+  "prefix": "fd66:0:26:6::/64",
+  "status": "active",
+  "site": "Branch 26",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 26, ATMs"
+ },
+ {
+  "prefix": "fd66:0:27::/48",
+  "status": "container",
+  "site": "Branch 27",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 27, summary route"
+ },
+ {
+  "prefix": "fd66:0:27:1::/64",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 27, Staff"
+ },
+ {
+  "prefix": "fd66:0:27:2::/64",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 27, Guests"
+ },
+ {
+  "prefix": "fd66:0:27:3::/64",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 27, Voice"
+ },
+ {
+  "prefix": "fd66:0:27:4::/64",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 27, Servers"
+ },
+ {
+  "prefix": "fd66:0:27:5::/64",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 27, Management"
+ },
+ {
+  "prefix": "fd66:0:27:6::/64",
+  "status": "active",
+  "site": "Branch 27",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 27, ATMs"
+ },
+ {
+  "prefix": "fd66:0:28::/48",
+  "status": "container",
+  "site": "Branch 28",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 28, summary route"
+ },
+ {
+  "prefix": "fd66:0:28:1::/64",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 28, Staff"
+ },
+ {
+  "prefix": "fd66:0:28:2::/64",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 28, Guests"
+ },
+ {
+  "prefix": "fd66:0:28:3::/64",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 28, Voice"
+ },
+ {
+  "prefix": "fd66:0:28:4::/64",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 28, Servers"
+ },
+ {
+  "prefix": "fd66:0:28:5::/64",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 28, Management"
+ },
+ {
+  "prefix": "fd66:0:28:6::/64",
+  "status": "active",
+  "site": "Branch 28",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 28, ATMs"
+ },
+ {
+  "prefix": "fd66:0:29::/48",
+  "status": "container",
+  "site": "Branch 29",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 29, summary route"
+ },
+ {
+  "prefix": "fd66:0:29:1::/64",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 29, Staff"
+ },
+ {
+  "prefix": "fd66:0:29:2::/64",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 29, Guests"
+ },
+ {
+  "prefix": "fd66:0:29:3::/64",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 29, Voice"
+ },
+ {
+  "prefix": "fd66:0:29:4::/64",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 29, Servers"
+ },
+ {
+  "prefix": "fd66:0:29:5::/64",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 29, Management"
+ },
+ {
+  "prefix": "fd66:0:29:6::/64",
+  "status": "active",
+  "site": "Branch 29",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 29, ATMs"
+ },
+ {
+  "prefix": "fd66:0:30::/48",
+  "status": "container",
+  "site": "Branch 30",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 30, summary route"
+ },
+ {
+  "prefix": "fd66:0:30:1::/64",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 30, Staff"
+ },
+ {
+  "prefix": "fd66:0:30:2::/64",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 30, Guests"
+ },
+ {
+  "prefix": "fd66:0:30:3::/64",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 30, Voice"
+ },
+ {
+  "prefix": "fd66:0:30:4::/64",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 30, Servers"
+ },
+ {
+  "prefix": "fd66:0:30:5::/64",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 30, Management"
+ },
+ {
+  "prefix": "fd66:0:30:6::/64",
+  "status": "active",
+  "site": "Branch 30",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 30, ATMs"
+ },
+ {
+  "prefix": "fd66:0:31::/48",
+  "status": "container",
+  "site": "Branch 31",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 31, summary route"
+ },
+ {
+  "prefix": "fd66:0:31:1::/64",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 31, Staff"
+ },
+ {
+  "prefix": "fd66:0:31:2::/64",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 31, Guests"
+ },
+ {
+  "prefix": "fd66:0:31:3::/64",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 31, Voice"
+ },
+ {
+  "prefix": "fd66:0:31:4::/64",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 31, Servers"
+ },
+ {
+  "prefix": "fd66:0:31:5::/64",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 31, Management"
+ },
+ {
+  "prefix": "fd66:0:31:6::/64",
+  "status": "active",
+  "site": "Branch 31",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 31, ATMs"
+ },
+ {
+  "prefix": "fd66:0:32::/48",
+  "status": "container",
+  "site": "Branch 32",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 32, summary route"
+ },
+ {
+  "prefix": "fd66:0:32:1::/64",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 32, Staff"
+ },
+ {
+  "prefix": "fd66:0:32:2::/64",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 32, Guests"
+ },
+ {
+  "prefix": "fd66:0:32:3::/64",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 32, Voice"
+ },
+ {
+  "prefix": "fd66:0:32:4::/64",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 32, Servers"
+ },
+ {
+  "prefix": "fd66:0:32:5::/64",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 32, Management"
+ },
+ {
+  "prefix": "fd66:0:32:6::/64",
+  "status": "active",
+  "site": "Branch 32",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 32, ATMs"
+ },
+ {
+  "prefix": "fd66:0:33::/48",
+  "status": "container",
+  "site": "Branch 33",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 33, summary route"
+ },
+ {
+  "prefix": "fd66:0:33:1::/64",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 33, Staff"
+ },
+ {
+  "prefix": "fd66:0:33:2::/64",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 33, Guests"
+ },
+ {
+  "prefix": "fd66:0:33:3::/64",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 33, Voice"
+ },
+ {
+  "prefix": "fd66:0:33:4::/64",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 33, Servers"
+ },
+ {
+  "prefix": "fd66:0:33:5::/64",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 33, Management"
+ },
+ {
+  "prefix": "fd66:0:33:6::/64",
+  "status": "active",
+  "site": "Branch 33",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 33, ATMs"
+ },
+ {
+  "prefix": "fd66:0:34::/48",
+  "status": "container",
+  "site": "Branch 34",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 34, summary route"
+ },
+ {
+  "prefix": "fd66:0:34:1::/64",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 34, Staff"
+ },
+ {
+  "prefix": "fd66:0:34:2::/64",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 34, Guests"
+ },
+ {
+  "prefix": "fd66:0:34:3::/64",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 34, Voice"
+ },
+ {
+  "prefix": "fd66:0:34:4::/64",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 34, Servers"
+ },
+ {
+  "prefix": "fd66:0:34:5::/64",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 34, Management"
+ },
+ {
+  "prefix": "fd66:0:34:6::/64",
+  "status": "active",
+  "site": "Branch 34",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 34, ATMs"
+ },
+ {
+  "prefix": "fd66:0:35::/48",
+  "status": "container",
+  "site": "Branch 35",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 35, summary route"
+ },
+ {
+  "prefix": "fd66:0:35:1::/64",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 35, Staff"
+ },
+ {
+  "prefix": "fd66:0:35:2::/64",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 35, Guests"
+ },
+ {
+  "prefix": "fd66:0:35:3::/64",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 35, Voice"
+ },
+ {
+  "prefix": "fd66:0:35:4::/64",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 35, Servers"
+ },
+ {
+  "prefix": "fd66:0:35:5::/64",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 35, Management"
+ },
+ {
+  "prefix": "fd66:0:35:6::/64",
+  "status": "active",
+  "site": "Branch 35",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 35, ATMs"
+ },
+ {
+  "prefix": "fd66:0:36::/48",
+  "status": "container",
+  "site": "Branch 36",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 36, summary route"
+ },
+ {
+  "prefix": "fd66:0:36:1::/64",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 36, Staff"
+ },
+ {
+  "prefix": "fd66:0:36:2::/64",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 36, Guests"
+ },
+ {
+  "prefix": "fd66:0:36:3::/64",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 36, Voice"
+ },
+ {
+  "prefix": "fd66:0:36:4::/64",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 36, Servers"
+ },
+ {
+  "prefix": "fd66:0:36:5::/64",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 36, Management"
+ },
+ {
+  "prefix": "fd66:0:36:6::/64",
+  "status": "active",
+  "site": "Branch 36",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 36, ATMs"
+ },
+ {
+  "prefix": "fd66:0:37::/48",
+  "status": "container",
+  "site": "Branch 37",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 37, summary route"
+ },
+ {
+  "prefix": "fd66:0:37:1::/64",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 37, Staff"
+ },
+ {
+  "prefix": "fd66:0:37:2::/64",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 37, Guests"
+ },
+ {
+  "prefix": "fd66:0:37:3::/64",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 37, Voice"
+ },
+ {
+  "prefix": "fd66:0:37:4::/64",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 37, Servers"
+ },
+ {
+  "prefix": "fd66:0:37:5::/64",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 37, Management"
+ },
+ {
+  "prefix": "fd66:0:37:6::/64",
+  "status": "active",
+  "site": "Branch 37",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 37, ATMs"
+ },
+ {
+  "prefix": "fd66:0:38::/48",
+  "status": "container",
+  "site": "Branch 38",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 38, summary route"
+ },
+ {
+  "prefix": "fd66:0:38:1::/64",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 38, Staff"
+ },
+ {
+  "prefix": "fd66:0:38:2::/64",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 38, Guests"
+ },
+ {
+  "prefix": "fd66:0:38:3::/64",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 38, Voice"
+ },
+ {
+  "prefix": "fd66:0:38:4::/64",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 38, Servers"
+ },
+ {
+  "prefix": "fd66:0:38:5::/64",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 38, Management"
+ },
+ {
+  "prefix": "fd66:0:38:6::/64",
+  "status": "active",
+  "site": "Branch 38",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 38, ATMs"
+ },
+ {
+  "prefix": "fd66:0:39::/48",
+  "status": "container",
+  "site": "Branch 39",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 39, summary route"
+ },
+ {
+  "prefix": "fd66:0:39:1::/64",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 39, Staff"
+ },
+ {
+  "prefix": "fd66:0:39:2::/64",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 39, Guests"
+ },
+ {
+  "prefix": "fd66:0:39:3::/64",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 39, Voice"
+ },
+ {
+  "prefix": "fd66:0:39:4::/64",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 39, Servers"
+ },
+ {
+  "prefix": "fd66:0:39:5::/64",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 39, Management"
+ },
+ {
+  "prefix": "fd66:0:39:6::/64",
+  "status": "active",
+  "site": "Branch 39",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 39, ATMs"
+ },
+ {
+  "prefix": "fd66:0:40::/48",
+  "status": "container",
+  "site": "Branch 40",
+  "role": null,
+  "vlan": null,
+  "description": "Branch 40, summary route"
+ },
+ {
+  "prefix": "fd66:0:40:1::/64",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "Staff",
+  "vlan": 10,
+  "description": "Branch 40, Staff"
+ },
+ {
+  "prefix": "fd66:0:40:2::/64",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "Guests",
+  "vlan": 20,
+  "description": "Branch 40, Guests"
+ },
+ {
+  "prefix": "fd66:0:40:3::/64",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "Voice",
+  "vlan": 30,
+  "description": "Branch 40, Voice"
+ },
+ {
+  "prefix": "fd66:0:40:4::/64",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "Servers",
+  "vlan": 40,
+  "description": "Branch 40, Servers"
+ },
+ {
+  "prefix": "fd66:0:40:5::/64",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "Management",
+  "vlan": 50,
+  "description": "Branch 40, Management"
+ },
+ {
+  "prefix": "fd66:0:40:6::/64",
+  "status": "active",
+  "site": "Branch 40",
+  "role": "ATMs",
+  "vlan": 60,
+  "description": "Branch 40, ATMs"
+ },
+ {
+  "prefix": "fd66:0:254::/48",
+  "status": "container",
+  "site": null,
+  "role": null,
+  "vlan": null,
+  "description": "Links between routers, IPv6"
+ },
+ {
+  "prefix": "fd66:0:254:1::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 1"
+ },
+ {
+  "prefix": "fd66:0:254:2::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 2"
+ },
+ {
+  "prefix": "fd66:0:254:3::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 3"
+ },
+ {
+  "prefix": "fd66:0:254:4::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 4"
+ },
+ {
+  "prefix": "fd66:0:254:5::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 5"
+ },
+ {
+  "prefix": "fd66:0:254:6::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 6"
+ },
+ {
+  "prefix": "fd66:0:254:7::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 7"
+ },
+ {
+  "prefix": "fd66:0:254:8::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 8"
+ },
+ {
+  "prefix": "fd66:0:254:9::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 9"
+ },
+ {
+  "prefix": "fd66:0:254:10::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 10"
+ },
+ {
+  "prefix": "fd66:0:254:11::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 11"
+ },
+ {
+  "prefix": "fd66:0:254:12::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 12"
+ },
+ {
+  "prefix": "fd66:0:254:13::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 13"
+ },
+ {
+  "prefix": "fd66:0:254:14::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 14"
+ },
+ {
+  "prefix": "fd66:0:254:15::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 15"
+ },
+ {
+  "prefix": "fd66:0:254:16::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 16"
+ },
+ {
+  "prefix": "fd66:0:254:17::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 17"
+ },
+ {
+  "prefix": "fd66:0:254:18::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 18"
+ },
+ {
+  "prefix": "fd66:0:254:19::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 19"
+ },
+ {
+  "prefix": "fd66:0:254:20::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 20"
+ },
+ {
+  "prefix": "fd66:0:254:21::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 21"
+ },
+ {
+  "prefix": "fd66:0:254:22::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 22"
+ },
+ {
+  "prefix": "fd66:0:254:23::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 23"
+ },
+ {
+  "prefix": "fd66:0:254:24::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 24"
+ },
+ {
+  "prefix": "fd66:0:254:25::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 25"
+ },
+ {
+  "prefix": "fd66:0:254:26::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 26"
+ },
+ {
+  "prefix": "fd66:0:254:27::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 27"
+ },
+ {
+  "prefix": "fd66:0:254:28::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 28"
+ },
+ {
+  "prefix": "fd66:0:254:29::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 29"
+ },
+ {
+  "prefix": "fd66:0:254:30::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 30"
+ },
+ {
+  "prefix": "fd66:0:254:31::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 31"
+ },
+ {
+  "prefix": "fd66:0:254:32::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 32"
+ },
+ {
+  "prefix": "fd66:0:254:33::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 33"
+ },
+ {
+  "prefix": "fd66:0:254:34::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 34"
+ },
+ {
+  "prefix": "fd66:0:254:35::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 35"
+ },
+ {
+  "prefix": "fd66:0:254:36::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 36"
+ },
+ {
+  "prefix": "fd66:0:254:37::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 37"
+ },
+ {
+  "prefix": "fd66:0:254:38::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 38"
+ },
+ {
+  "prefix": "fd66:0:254:39::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 39"
+ },
+ {
+  "prefix": "fd66:0:254:40::/64",
+  "status": "active",
+  "site": null,
+  "role": "Router link",
+  "vlan": null,
+  "description": "Link from Head office to Branch 40"
+ }
+]
