@@ -118,7 +118,7 @@ I've written my design call for step 03 in the Decisions table of step-03-switch
 **3.** Add the second HQ switch to the lab and create the VLANs from your plan.
 
 ```text
-Add a second HQ switch, hq-sw2, to lab/valmora.clab.yml, linked to hq-sw1 by two cables, and keep both cables down for now. Connect four small desktops to it, so that every zone has a device to test with: hq-staff2, hq-guest1, hq-atm1 and hq-phone1. Then create the staff, server, ATM, guest, voice and management VLANs from my step 2 plan on both switches, with access ports for each lab host in the right VLAN. Show me the Linux bridge commands and the IOS form beside them in ios/switching.txt (vlan, name, switchport mode access, switchport access vlan).
+Add a second HQ switch, hq-sw2, to lab/valmora.clab.yml, linked to hq-sw1 by two cables, and keep both cables down for now. Connect four small desktops to it, so that every zone has a device to test with: hq-staff2, hq-guest1, hq-atm1 and hq-phone1. Start the lab with lab/up.sh --servers, because the servers are a zone too. Then create the staff, server, ATM, guest, voice and management VLANs from my step 2 plan on both switches, with access ports for each lab host in the right VLAN. Show me the Linux bridge commands and the IOS form beside them in ios/switching.txt (vlan, name, switchport mode access, switchport access vlan).
 ```
 
 **4.** Trunk the switches and tag the frames. Watch the tags in a capture.
@@ -148,7 +148,7 @@ Replace the two separate links with one LACP bundle (Linux bond in 802.3ad mode)
 **8.** Prove the zones with a test, not a diagram.
 
 ```text
-Write tests/zones.sh: from one host in each VLAN, try to reach one host in every other VLAN and print a matrix of reached or blocked. At this stage there is no router between VLANs, so every cross-zone cell must be blocked. Different subnets alone would already stop a ping, so try each cell a second time from a spare address in the other zone's subnet, and take that address away afterwards. Also show that each device answers inside its own VLAN. Run it and save the matrix to evidence/zones.txt.
+First check with lab/status.sh that a server is running. If none is, stop and tell me, because lab/up.sh rebuilds the lab and clears the addresses of its hosts. Then write tests/zones.sh: from one host in each VLAN, try to reach one host in every other VLAN and print a matrix of reached or blocked. At this stage there is no router between VLANs, so every cross-zone cell must be blocked. Different subnets alone would already stop a ping, so try each cell a second time from a spare address in the other zone's subnet, and take that address away afterwards. Also show that each device answers inside its own VLAN. Run it and save the matrix to evidence/zones.txt.
 ```
 
 **9. AI-closed check.** First ask your agent to list in `ios/switching.txt` the commands that show a port's VLAN, move the port and test the result, with how to read their output. Then your agent moves one access port into the wrong VLAN without telling you. With AI closed, find which port and fix it, naming each command. Close the chat's suggestions: you name every command, your agent only runs it, and you read and explain the output yourself. Record it in `NOTES.md` (what you ran, what you found, how long it took).

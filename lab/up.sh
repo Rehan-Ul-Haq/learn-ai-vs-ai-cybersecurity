@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Start Valmora HQ. Usage: lab/up.sh [--servers] [--soc] [--with <group>]...   or   lab/up.sh --restart <device>
 #   (no flag)   the network: routers, switch, desktops, the edge and Kali
-#   --servers   also dc1, files, web, mail and juice (in step 1, for its web page, and from step 13)
+#   --servers   also dc1, files, web, mail and juice (in step 1, for its web page, and from step 3)
 #   --soc       also Wazuh on the SOC network (from step 14; needs about 4 GB more memory)
 #   --with G    also a tool group, used only in the steps that need it (see lab/tools/run.sh):
 #               netbox, batfish, ids, phish, bloodhound, ir, airt. netbox, batfish, bloodhound and airt don't need the lab running.
@@ -47,7 +47,17 @@ docker network inspect valmora-soc >/dev/null 2>&1 || \
   docker network create --internal --subnet 10.67.0.0/24 valmora-soc >/dev/null
 mkdir -p ../evidence-kali secrets
 # The devices to start come from valmora.clab.yml, by their group label, so a device you add there starts too.
-nodes() { awk -v g="$1" '/^  links:/ { exit } /^    [a-z0-9-]+:/ { n = $1; sub(/:.*/, "", n) } $0 ~ ("group: *" g "[ ,}]") { print n }' valmora.clab.yml | paste -sd, -; }
+# "nodes network" and "nodes servers" list a group; "nodes none" lists the devices in neither, which would not start.
+nodes() {
+  awk -v g="$1" -v q="[\"']?" '
+    /^  links:/ { exit } /^  nodes:/ { on = 1; next } !on || /^ *#/ { next }
+    /^    [^ #][^:]*:/ { if (g == "none" && n && !ok) print n; n = $1; gsub(/[:"\r]/, "", n); ok = 0 }
+    n && $0 ~ ("group" q ": *" q "(network|servers)" q "([ ,}\r]|$)") { ok = 1 }
+    n && g != "none" && $0 ~ ("group" q ": *" q g q "([ ,}\r]|$)") { print n }
+    END { if (g == "none" && n && !ok) print n }' valmora.clab.yml | paste -sd, -
+}
+SKIPPED="$(nodes none)"
+[ -z "$SKIPPED" ] || echo "WARNING: not started, because valmora.clab.yml gives them no group label (network or servers): $SKIPPED"
 FILTER="$(nodes network)"
 [ "$SERVERS" = 1 ] && FILTER="$FILTER,$(nodes servers)"
 clab deploy -t valmora.clab.yml --reconfigure --node-filter "$FILTER"
