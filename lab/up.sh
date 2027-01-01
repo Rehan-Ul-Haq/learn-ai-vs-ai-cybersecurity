@@ -28,7 +28,7 @@ while [ $# -gt 0 ]; do
 done
 if [ -n "$RESTART" ]; then
   clab restart -t valmora.clab.yml --node "$RESTART"
-  [ "$RESTART" != hq-sw1 ] || docker exec clab-valmora-hq-sw1 sh /etc/switch/apply.sh
+  case "$RESTART" in hq-sw1|hq-sw2) docker exec "clab-valmora-$RESTART" sh /etc/switch/apply.sh ;; esac
   exit 0
 fi
 # Tools on their own (lab/up.sh --with netbox), or added to a running lab, don't restart the lab.
@@ -46,12 +46,12 @@ fi
 docker network inspect valmora-soc >/dev/null 2>&1 || \
   docker network create --internal --subnet 10.67.0.0/24 valmora-soc >/dev/null
 mkdir -p ../evidence-kali secrets
-FILTER="hq-rtr,hq-sw1,hq-admin,hq-staff1,radius,br1-rtr,br1-staff1,br2-rtr,br2-staff1,br3-rtr,br3-staff1,edge,kali"
+FILTER="hq-rtr,hq-sw1,hq-sw2,hq-admin,hq-staff1,hq-staff2,hq-guest1,hq-atm1,hq-phone1,radius,br1-rtr,br1-staff1,br2-rtr,br2-staff1,br3-rtr,br3-staff1,edge,kali"
 [ "$SERVERS" = 1 ] && FILTER="$FILTER,dc1,files,web,mail,juice"
 clab deploy -t valmora.clab.yml --reconfigure --node-filter "$FILTER"
 # Each router reads its saved configuration (lab/configs/<router>/frr.conf, mounted as /etc/frr) when it starts,
-# and vtysh "write file" saves back to the same file. The switch's saved configuration is applied here:
-docker exec clab-valmora-hq-sw1 sh /etc/switch/apply.sh 2>/dev/null || true
+# and vtysh "write file" saves back to the same file. The switches' saved configurations are applied here:
+for s in hq-sw1 hq-sw2; do docker exec "clab-valmora-$s" sh /etc/switch/apply.sh || echo "WARNING: $s: its saved configuration failed"; done
 # Every router makes its own SSH host keys. With shared keys, whoever copies one could pretend to be any router.
 for r in $(docker ps --filter "label=containerlab=valmora" --filter "label=role=router" --format '{{.Names}}'); do
   docker exec "$r" sh -c 'rm -f /etc/ssh/ssh_host_*; ssh-keygen -A >/dev/null'

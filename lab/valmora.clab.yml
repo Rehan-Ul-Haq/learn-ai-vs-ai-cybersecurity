@@ -34,6 +34,23 @@ topology:
       labels: { group: network, role: switch }
       network-mode: none
       binds: [ configs/hq-sw1:/etc/switch ]
+    hq-sw2:                              # the second switch (step 3)
+      image: valmora/switch:2027.03
+      labels: { group: network, role: switch }
+      network-mode: none
+      binds: [ configs/hq-sw2:/etc/switch ]
+    hq-staff2:                           # step 3: on hq-sw2, so that staff traffic crosses the trunk
+      labels: { group: network, role: desktop }
+      network-mode: none
+    hq-guest1:                           # step 3: one device for each zone that had none
+      labels: { group: network, role: desktop }
+      network-mode: none
+    hq-atm1:
+      labels: { group: network, role: desktop }
+      network-mode: none
+    hq-phone1:
+      labels: { group: network, role: desktop }
+      network-mode: none
     hq-admin:
       labels: { group: network, role: desktop }
       network-mode: none
@@ -113,6 +130,13 @@ topology:
     - endpoints: ["hq-sw1:eth12", "web:eth1"]
     - endpoints: ["hq-sw1:eth13", "mail:eth1"]
     - endpoints: ["hq-sw1:eth14", "juice:eth1"]
+    # head office, second switch (step 3): two cables between the switches, then its devices
+    - endpoints: ["hq-sw1:eth20", "hq-sw2:eth20"]
+    - endpoints: ["hq-sw1:eth21", "hq-sw2:eth21"]
+    - endpoints: ["hq-sw2:eth1", "hq-guest1:eth1"]
+    - endpoints: ["hq-sw2:eth2", "hq-atm1:eth1"]
+    - endpoints: ["hq-sw2:eth3", "hq-phone1:eth1"]
+    - endpoints: ["hq-sw2:eth4", "hq-staff2:eth1"]
     # WAN: head office to each branch
     - endpoints: ["hq-rtr:eth2", "br1-rtr:eth1"]
     - endpoints: ["hq-rtr:eth3", "br2-rtr:eth1"]

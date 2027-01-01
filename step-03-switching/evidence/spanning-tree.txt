@@ -1,0 +1,31 @@
+=== hq-sw1
+bridge_id 1000.aac1ab0ddc95
+root_id 1000.aac1ab0ddc95
+root_port 0
+root_path_cost 0
+eth1 state=forwarding priority=32 cost=2
+eth2 state=forwarding priority=32 cost=2
+eth3 state=forwarding priority=32 cost=2
+eth4 state=forwarding priority=32 cost=2
+eth10 state=forwarding priority=32 cost=2
+eth11 state=forwarding priority=32 cost=2
+eth12 state=forwarding priority=32 cost=2
+eth13 state=forwarding priority=32 cost=2
+eth14 state=forwarding priority=32 cost=2
+eth20 state=forwarding priority=32 cost=2
+eth21 state=forwarding priority=32 cost=2
+eth20 port_id=0x800a other_end_port=32778
+eth21 port_id=0x800b other_end_port=32779
+=== hq-sw2
+bridge_id 2000.aac1ab35b9e4
+root_id 1000.aac1ab0ddc95
+root_port 5
+root_path_cost 2
+eth20 state=forwarding priority=32 cost=2
+eth21 state=blocking priority=32 cost=2
+eth1 state=forwarding priority=32 cost=2
+eth2 state=forwarding priority=32 cost=2
+eth3 state=forwarding priority=32 cost=2
+eth4 state=forwarding priority=32 cost=2
+eth20 port_id=0x8005 other_end_port=32778
+eth21 port_id=0x8006 other_end_port=32779

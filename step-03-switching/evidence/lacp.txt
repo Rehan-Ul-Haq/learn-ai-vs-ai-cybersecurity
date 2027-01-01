@@ -1,0 +1,26 @@
+=== hq-sw1
+Bonding Mode: IEEE 802.3ad Dynamic link aggregation
+MII Status: up
+	Aggregator ID: 1
+	Number of ports: 2
+Slave Interface: eth20
+MII Status: up
+Aggregator ID: 1
+Slave Interface: eth21
+MII Status: up
+Aggregator ID: 1
+12: po1: <BROADCAST,MULTICAST,MASTER,UP,LOWER_UP> mtu 1500 master br0 state forwarding priority 32 cost 2 
+port vlan-id po1 10 20 30 40 50 60 4092 PVID Egress Untagged 
+=== hq-sw2
+Bonding Mode: IEEE 802.3ad Dynamic link aggregation
+MII Status: up
+	Aggregator ID: 1
+	Number of ports: 2
+Slave Interface: eth20
+MII Status: up
+Aggregator ID: 1
+Slave Interface: eth21
+MII Status: up
+Aggregator ID: 1
+12: po1: <BROADCAST,MULTICAST,MASTER,UP,LOWER_UP> mtu 1500 master br0 state forwarding priority 32 cost 2 
+port vlan-id po1 10 20 30 40 50 60 4092 PVID Egress Untagged 

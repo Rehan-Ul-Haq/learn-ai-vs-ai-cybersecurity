@@ -1,0 +1,13 @@
+Valmora head office, zone test, 2027-01-01 19:56
+Each line: from this zone to the zone at the top.
+
+from \ to staff      guests     voice      servers    mgmt       atms       
+staff     -          blocked    blocked    blocked    blocked    blocked    
+guests    blocked    -          blocked    blocked    blocked    blocked    
+voice     blocked    blocked    -          blocked    blocked    blocked    
+servers   blocked    blocked    blocked    -          blocked    blocked    
+mgmt      blocked    blocked    blocked    blocked    -          blocked    
+atms      blocked    blocked    blocked    blocked    blocked    -          
+same VLAN reached    reached    reached    reached    reached    reached    
+
+PASS: no zone reaches another, and every device answers inside its own VLAN.

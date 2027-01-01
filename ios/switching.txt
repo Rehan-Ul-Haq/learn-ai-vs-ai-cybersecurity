@@ -1,0 +1,130 @@
+Head office switches hq-sw1 and hq-sw2 (step 3)
+
+Linux: what the lab switch (a Linux bridge) uses. Cisco IOS: the same setting on a Cisco switch.
+The lab's port eth3 is written as GigabitEthernet1/0/3 here, and so on.
+
+1. VLANs (the same on both switches)
+  Linux:     ip link set br0 type bridge vlan_filtering 1 vlan_default_pvid 0
+             (a Linux bridge has no VLAN names, and a VLAN exists as soon as a port uses it)
+  Cisco IOS: vlan 10
+              name STAFF
+             vlan 20
+              name GUESTS
+             vlan 30
+              name VOICE
+             vlan 40
+              name SERVERS
+             vlan 50
+              name MANAGEMENT
+             vlan 60
+              name ATMS
+
+2. Access ports (one example: hq-staff1, on port 3 of hq-sw1)
+  Linux:     bridge vlan add dev eth3 vid 10 pvid untagged
+  Cisco IOS: interface GigabitEthernet1/0/3
+              description hq-staff1
+              switchport mode access
+              switchport access vlan 10
+
+   hq-sw1                            hq-sw2
+   port 1   VLAN 50  hq-rtr          port 1   VLAN 20  hq-guest1
+   port 2   VLAN 50  hq-admin        port 2   VLAN 60  hq-atm1
+   port 3   VLAN 10  hq-staff1       port 3   VLAN 30  hq-phone1
+   port 4   VLAN 50  radius          port 4   VLAN 10  hq-staff2
+   port 10  VLAN 40  dc1
+   port 11  VLAN 40  files
+   port 12  VLAN 40  web
+   port 13  VLAN 40  mail
+   port 14  VLAN 40  juice
+
+   A port that nobody has set up: in the lab it has no VLAN, so it carries nothing.
+   On a Cisco switch it is in VLAN 1, so unused ports are turned off by hand:
+     interface range GigabitEthernet1/0/5 - 9
+      shutdown
+
+3. The trunk between the switches (ports 20 and 21 on both, set the same way)
+  Linux:     bridge vlan add dev eth20 vid 10        (and the same for 20, 30, 40, 50 and 60)
+             bridge vlan add dev eth20 vid 4092 pvid untagged
+  Cisco IOS: vlan 4092
+              name NATIVE-UNUSED
+             interface GigabitEthernet1/0/20
+              description trunk to the other switch
+              switchport mode trunk
+              switchport nonegotiate
+              switchport trunk allowed vlan 10,20,30,40,50,60
+              switchport trunk native vlan 4092
+  4092 is not on the allowed list, so a Cisco switch drops ordinary frames that arrive without a tag.
+  VLAN numbers above 1005 need VTP version 3, or VTP in transparent or off mode (vtp mode transparent).
+
+4. Commands that only look and change nothing
+  In the lab, each one starts with the switch's name: docker exec clab-valmora-hq-sw1 <command>
+
+  Which VLAN is each port in, and what does the trunk carry?
+    Linux:     bridge vlan show              (one port only: bridge vlan show dev eth3)
+    Cisco IOS: show vlan brief               (access ports)
+               show interfaces trunk         (trunks)
+    How to read a line of the Linux output, such as: eth3   10 PVID Egress Untagged
+      eth3             the port
+      10               the VLAN that the port is in
+      PVID             port VLAN ID: a frame that arrives without a tag goes into this VLAN
+      Egress Untagged  frames leave this port without a tag (normal for every access port)
+  Which ports are up or down?
+    Linux:     ip -br link
+    Cisco IOS: show interfaces status
+  Which MAC address is behind which port, and in which VLAN?
+    Linux:     bridge fdb show br br0
+    Cisco IOS: show mac address-table
+
+5. Spanning tree, with the root chosen by priority
+  Linux:     ip link set br0 type bridge stp_state 1 priority 4096      (hq-sw1, the root)
+             ip link set br0 type bridge stp_state 1 priority 8192      (hq-sw2, the backup root)
+  Cisco IOS: spanning-tree mode rapid-pvst
+             spanning-tree vlan 10,20,30,40,50,60 priority 4096         (HQ-SW1)
+             spanning-tree vlan 10,20,30,40,50,60 priority 8192         (HQ-SW2)
+  To look:
+    Linux:     bridge link show       (the state of each port: forwarding, blocking and so on)
+    Cisco IOS: show spanning-tree
+  Two differences. The Linux bridge runs the older standard, 802.1D: one tree for all VLANs, and a port
+  waits 30 seconds before it forwards. Cisco's Rapid PVST+ runs one tree for each VLAN and is much faster.
+
+6. Ports for devices: PortFast and BPDU guard (access ports only, never on ports 20 and 21)
+  Linux:     bridge link set dev eth4 guard on
+  Cisco IOS: interface GigabitEthernet1/0/4
+              spanning-tree portfast
+              spanning-tree bpduguard enable
+  PortFast lets a device's port forward at once, without the wait. The Linux bridge has no such setting.
+
+  Bring back a port that BPDU guard has shut down, after the cause is removed:
+    Linux:     ip link set eth4 down, then: ip link set eth4 up
+    Cisco IOS: interface GigabitEthernet1/0/4
+                shutdown
+                no shutdown
+  To look:
+    Linux:     bridge link show dev eth4              (the port shows: disabled)
+    Cisco IOS: show interfaces status err-disabled
+
+7. The two cables as one LACP bundle (ports 20 and 21 on both switches)
+  Linux:     ip link add po1 type bond mode 802.3ad miimon 100 lacp_rate fast
+             ip link set eth20 master po1
+             ip link set eth21 master po1
+             (then the trunk settings of section 3 go on po1, not on eth20 and eth21)
+  Cisco IOS: interface range GigabitEthernet1/0/20 - 21
+              channel-group 1 mode active
+             interface Port-channel1
+              switchport mode trunk
+              switchport nonegotiate
+              switchport trunk allowed vlan 10,20,30,40,50,60
+              switchport trunk native vlan 4092
+  To look:
+    Linux:     cat /proc/net/bonding/po1
+    Cisco IOS: show etherchannel summary
+
+8. Move a port to another VLAN (example: port 12 is in VLAN 10 and should be in VLAN 40)
+  Linux, two commands, on the switch that has the port:
+             bridge vlan del dev eth12 vid 10                  (take it out of the wrong VLAN)
+             bridge vlan add dev eth12 vid 40 pvid untagged    (put it in the right VLAN)
+  Cisco IOS, one command, because an access port has only one VLAN and the new one replaces the old one:
+             interface GigabitEthernet1/0/12
+              switchport access vlan 40
+  To test a repair, on this computer and not on a switch:
+             tests/zones.sh      (every zone blocked from every other, and every device answers in its own VLAN)

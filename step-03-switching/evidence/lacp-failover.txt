@@ -1,0 +1,16 @@
+TEST 1: cable on port 20
+Before: 20 pings left hq-sw1 as: port 20 +22, port 21 +1 frames
+Pulled eth20 after 3 seconds
+	Number of ports: 1
+100 packets transmitted, 100 received, 0% packet loss, time 10315ms
+missing ping numbers: 
+Put back: 	Number of ports: 2
+
+TEST 2: cable on port 21
+Before: 20 pings left hq-sw1 as: port 20 +22, port 21 +1 frames
+Pulled eth21 after 3 seconds
+	Number of ports: 1
+100 packets transmitted, 100 received, 0% packet loss, time 10302ms
+missing ping numbers: 
+Put back: 	Number of ports: 2
+

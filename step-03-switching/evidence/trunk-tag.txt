@@ -1,0 +1,8 @@
+13:17:39.667888 aa:c1:ab:66:99:01 > ff:ff:ff:ff:ff:ff, ethertype 802.1Q (0x8100), length 46: vlan 10, p 0, ethertype ARP (0x0806), Request who-has 10.66.0.11 tell 10.66.0.10, length 28
+13:17:39.667973 aa:c1:ab:71:6b:a3 > aa:c1:ab:66:99:01, ethertype 802.1Q (0x8100), length 46: vlan 10, p 0, ethertype ARP (0x0806), Reply 10.66.0.11 is-at aa:c1:ab:71:6b:a3, length 28
+13:17:39.667985 aa:c1:ab:66:99:01 > aa:c1:ab:71:6b:a3, ethertype 802.1Q (0x8100), length 102: vlan 10, p 0, ethertype IPv4 (0x0800), 10.66.0.10 > 10.66.0.11: ICMP echo request, id 1686, seq 1, length 64
+13:17:39.668065 aa:c1:ab:71:6b:a3 > aa:c1:ab:66:99:01, ethertype 802.1Q (0x8100), length 102: vlan 10, p 0, ethertype IPv4 (0x0800), 10.66.0.11 > 10.66.0.10: ICMP echo reply, id 1686, seq 1, length 64
+13:17:40.683447 aa:c1:ab:66:99:01 > aa:c1:ab:71:6b:a3, ethertype 802.1Q (0x8100), length 102: vlan 10, p 0, ethertype IPv4 (0x0800), 10.66.0.10 > 10.66.0.11: ICMP echo request, id 1686, seq 2, length 64
+13:17:40.683718 aa:c1:ab:71:6b:a3 > aa:c1:ab:66:99:01, ethertype 802.1Q (0x8100), length 102: vlan 10, p 0, ethertype IPv4 (0x0800), 10.66.0.11 > 10.66.0.10: ICMP echo reply, id 1686, seq 2, length 64
+13:17:41.708851 aa:c1:ab:66:99:01 > aa:c1:ab:71:6b:a3, ethertype 802.1Q (0x8100), length 102: vlan 10, p 0, ethertype IPv4 (0x0800), 10.66.0.10 > 10.66.0.11: ICMP echo request, id 1686, seq 3, length 64
+13:17:41.709031 aa:c1:ab:71:6b:a3 > aa:c1:ab:66:99:01, ethertype 802.1Q (0x8100), length 102: vlan 10, p 0, ethertype IPv4 (0x0800), 10.66.0.11 > 10.66.0.10: ICMP echo reply, id 1686, seq 3, length 64

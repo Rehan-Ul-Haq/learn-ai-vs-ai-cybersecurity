@@ -1,0 +1,14 @@
+1. Before the rogue switch
+  port 4 on hq-sw2: forwarding
+  root: 1000.aac1ab0ddc95
+2. Five seconds after connecting a rogue switch with priority 0 to port 4
+  port 4 on hq-sw2: disabled
+  root: 1000.aac1ab0ddc95
+  hq-staff1 to port 4: 2 packets transmitted, 0 received, 100% packet loss, time 309ms
+3. The rogue switch is removed, nobody has touched port 4
+  port 4 on hq-sw2: disabled
+  root: 1000.aac1ab0ddc95
+4. 32 seconds after an engineer turns port 4 off and on
+  port 4 on hq-sw2: forwarding
+  root: 1000.aac1ab0ddc95
+  hq-staff1 to hq-staff2: 2 packets transmitted, 2 received, 0% packet loss, time 302ms
