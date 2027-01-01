@@ -4,8 +4,8 @@ import { subnet, summarise } from "../src/subnet.ts";
 import { handAnswers } from "./hand-answers.ts";
 
 describe("the learner's hand answers", () => {
-  it.each(handAnswers)("$cidr", (answer) => {
-    expect(subnet(answer.cidr)).toMatchObject(answer);
+  it.each(handAnswers)("$input", ({ input, answer }) => {
+    expect(subnet(input)).toMatchObject(answer);
   });
 });
 

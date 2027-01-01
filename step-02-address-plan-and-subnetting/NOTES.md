@@ -1,11 +1,11 @@
 # Step 02 notes: Address Plan and Subnetting at Exam Speed
 
-Lab: already running, started with lab/up.sh --servers · Docker memory at peak: ___ GB
+Lab: already running, started with lab/up.sh --servers · Docker memory: about 2.3 GB of 7.7 GB with NetBox running (one reading on 1 Jan 2027, not a measured peak)
 Agent and model: Claude Code · Claude Opus 5.6
 Route: On my own
-Hours: in class 0 · at home ___ · total ___
+Hours: in class 0 · at home 5 · total 5
 
-Done when:
+Done when: not written before I started
 
 ## Decisions
 
@@ -39,6 +39,25 @@ My agent's note: the mistake was in all 41 places (head office and 40 branches),
 | --- | --- | --- | --- | --- |
 | 1 | 10.66.34.64/26 | .65 | .126 | .127 |
 
+From the drill, by hand (I found the subnet that a device is in):
+
+| # | Device | Network | Broadcast |
+| --- | --- | --- | --- |
+| 2 | 10.66.50.100/27 | .96 | .127 (second try, after a pointer) |
+| 3 | 10.66.72.77/28 | .64 | .79 |
+| 4 | 10.66.94.45/29 | .40 | .47 |
+| 5 | 10.66.118.150/26 | .128 | .191 |
+
+From the AI-closed check, by hand:
+
+| # | Device | Network | Broadcast |
+| --- | --- | --- | --- |
+| 6 | 10.66.22.90/28 | .80 | .95 |
+| 7 | 10.66.46.140/27 | .128 | .159 (I first typed 59: a typing mistake) |
+| 8 | 10.66.98.70/26 | .64 | .127 |
+| 9 | 10.66.110.21/29 | .16 | .23 |
+| 10 | 10.66.124.180/25 | .128 | .255 |
+
 **Nine more, worked out by my calculator** (`tools/subnet/`), not by hand:
 
 | Subnet | First usable | Last usable | Broadcast |
@@ -63,7 +82,46 @@ My VLAN numbers, the same in every branch: staff 10, guests 20, voice 30, server
 
 ## Drill log
 
+### Round 1, 1 Jan 2027
+
+Right on the first try: 7 of 10, and one more half right. The times include my agent's own part, so they are longer than my thinking time.
+
+| # | Question | My answer | Result | Seconds |
+| --- | --- | --- | --- | --- |
+| 1 | 10.66.50.100/27 network and broadcast | .100 and .131 | wrong | 143 |
+| 1b | second try after a pointer | .96 and .127 | right | - |
+| 2 | usable in /28 | 14 | right | 237 |
+| 3 | smallest for 25, and its mask | /27, mask 127 | half right | 93 |
+| 3b | mask, second try after a pointer | 224 | right | - |
+| 4 | summary of 20 and 21 | 10.66.20.0/23 | right | 104 |
+| 5 | 10.66.72.77/28 network and broadcast | .64 and .79 | right | 71 |
+| 6 | smallest for 70, and its mask | /25, mask 128 | right | 86 |
+| 7 | 10.66.94.45/29 network and broadcast | .40 and .47 | right | 39 |
+| 8 | usable in /25 | 126 | right | 22 |
+| 9 | 10.66.118.150/26 network and broadcast | .128 and .191 | right | 51 |
+| 10 | summary of 40 to 43 | /23 | wrong | 35 |
+| 10b | second try after a pointer | /22 | right | - |
+
 ## AI-closed check
+
+Ten new subnetting questions in one message on 1 Jan 2027, on paper, with no calculator and no help.
+
+**How long it took:** 236 seconds for all ten, about 24 seconds each. The whole set was timed, not each question.
+
+**Result:** the slash numbers, network addresses and usable count were all right. One broadcast address had a typing mistake (59 for 159). Four answers were incomplete: I gave /28, /26, /23 and /22 without the masks or the start of the routes. I completed these five after the clock had stopped.
+
+| # | Question | My answer in the time | Completed afterwards |
+| --- | --- | --- | --- |
+| 1 | 10.66.22.90/28 | 80, 95 | |
+| 2 | 10.66.46.140/27 | 128, 59 | 159 |
+| 3 | 10.66.98.70/26 | 64, 127 | |
+| 4 | 10.66.110.21/29 | 16, 23 | |
+| 5 | 10.66.124.180/25 | 128, 255 | |
+| 6 | Usable addresses in a /27 | 30 | |
+| 7 | Smallest subnet for 10 | /28 | mask 240 |
+| 8 | Smallest subnet for 40 | /26 | mask 192 |
+| 9 | One route for 72 and 73 | /23 | 10.66.72.0 to 10.66.73.255 |
+| 10 | One route for 84 to 87 | /22 | 10.66.84.0 to 10.66.87.255 |
 
 ## What was stopped
 
@@ -90,6 +148,6 @@ Missed:
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned: In this step, I learned to create an IP plan, the subnetting, and what the subnet is. And I also learned a little bit about IP version 6.
+- What was hard, and how I got past it: The hard part was learning about IP version 6, because it is a little bit confusing and it is different from IP version 4. So I asked questions from Claude and got past it.
+- What I will learn next on my own: Next I will learn IP version 6.
