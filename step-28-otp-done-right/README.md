@@ -14,7 +14,12 @@ One-time passwords protect most of the world's bank transfers, and attackers hav
 
 ## Learn first
 
-> 📚 The book has no chapter on this step's subject (networking, servers, directories and endpoints are outside it), so this step links the official sources instead.
+**Read in the book first** (about 5 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 33, The Bank Robbery Pattern**
+  - [33.1 A Code for Exactly One Payment](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/the-bank-robbery-pattern/a-code-for-one-payment/)
+
+**Helps too, and can wait:** [4.6 False Faces and False News](https://aicybersecurity.panaversity.org/docs/the-new-threat/how-an-attack-unfolds/false-faces-false-news/), [27.6 Second Factors and Passkeys: Which Attack Does Each One Stop?](https://aicybersecurity.panaversity.org/docs/attacking-safely/web-passwords-and-directory/second-factors/).
 
 **Official docs**
 
@@ -60,7 +65,7 @@ An OTP service for Valmora's (synthetic) transfers: codes bound to amount and pa
 
 > 🤝 **Use Claude Code or [OpenCode](../docs/set-up-opencode.md) for this step.** The prompts, the evidence and the grading are the same.
 >
-> 🛡️ **Our pick for the security work is OpenCode.** You choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
+> 🛡️ **Test with OpenCode, build and fix with Claude Code** ([two agents, two jobs](../docs/working-with-your-agent.md#two-agents-two-jobs)). In OpenCode you choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
 
 ### What good looks like
 

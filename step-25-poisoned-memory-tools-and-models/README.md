@@ -14,6 +14,19 @@ Attacks on AI workers don't only come through today's ticket. They come through 
 
 ## Learn first
 
+**Read in the book first** (about 25 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 40, Poisoned Memory, Tools and Models**
+  - [40.1 Who Taught It That?](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/poisoned-before-you-begin/who-taught-it-that/)
+  - [40.2 A Door That Nobody Sees](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/poisoned-before-you-begin/a-door-nobody-sees/)
+  - [40.3 Everything That Came in a Box](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/poisoned-before-you-begin/everything-that-came-in-a-box/)
+  - [40.4 What Somebody Can Take Out](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/poisoned-before-you-begin/what-somebody-can-take-out/)
+  - [40.6 Which Control Helps Now?](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/poisoned-before-you-begin/which-control-now/)
+
+**Helps too, and can wait:** [40.5 Slow and Expensive on Purpose](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/poisoned-before-you-begin/slow-and-expensive-on-purpose/).
+
+**Go deeper, in *The AI Agent Factory*:**
+
 - [Chapter 31: Self-Improving AI Workers](https://agentfactory.panaversity.org/building-ai-workers/self-improving-ai-workers/): governed learning: how a worker improves without being poisoned
 - [Chapter 28: Guardrails and Agent Security](https://agentfactory.panaversity.org/building-ai-workers/guardrails-and-agent-security/): layers of defence around tools
 
@@ -64,7 +77,7 @@ Memory for the support worker that records who wrote each note and refuses polic
 
 > 🤝 **Use Claude Code or [OpenCode](../docs/set-up-opencode.md) for this step.** The prompts, the evidence and the grading are the same.
 >
-> 🛡️ **Our pick for the security work is OpenCode.** You choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
+> 🛡️ **Test with OpenCode, build and fix with Claude Code** ([two agents, two jobs](../docs/working-with-your-agent.md#two-agents-two-jobs)). In OpenCode you choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
 
 ### What good looks like
 

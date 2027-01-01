@@ -16,7 +16,15 @@ You defend the three doors that don't look like the network: email, cloud accoun
 
 ## Learn first
 
-> 📚 The book has no chapter on this step's subject (networking, servers, directories and endpoints are outside it), so this step links the official sources instead.
+**Read in the book first** (about 25 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 31, The Doors You Don't Own**
+  - [31.1 Who May Send Email in Your Name?](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/the-doors-you-dont-own/who-may-send-email-in-your-name/)
+  - [31.2 An Employee Reports an Email. What Now?](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/the-doors-you-dont-own/sorting-reported-emails/)
+  - [31.3 Who Is Responsible in the Cloud?](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/the-doors-you-dont-own/who-is-responsible-in-the-cloud/)
+  - [31.4 When a Key Leaks](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/the-doors-you-dont-own/when-a-key-leaks/)
+  - [31.5 Suppliers and Packages](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/the-doors-you-dont-own/suppliers-and-packages/)
+  - [31.6 What an Attacker Does with It](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/the-doors-you-dont-own/what-an-attacker-does/)
 
 **Official docs**
 
@@ -66,7 +74,7 @@ SPF, DKIM and DMARC on the lab's mail domain, and a triage tool that scores repo
 
 > 🤝 **Use Claude Code or [OpenCode](../docs/set-up-opencode.md) for this step.** The prompts, the evidence and the grading are the same.
 >
-> 🛡️ **Our pick for the security work is OpenCode.** You choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
+> 🛡️ **Test with OpenCode, build and fix with Claude Code** ([two agents, two jobs](../docs/working-with-your-agent.md#two-agents-two-jobs)). In OpenCode you choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
 
 ### What good looks like
 

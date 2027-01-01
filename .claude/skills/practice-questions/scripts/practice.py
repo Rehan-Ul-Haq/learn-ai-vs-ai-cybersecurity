@@ -30,7 +30,7 @@ import argparse, datetime as dt, difflib, glob, html as htmlmod, json, os, re, s
 from collections import defaultdict
 
 Q_RE = re.compile(r"^\*\*(\d+)\.\*\* ", re.M)
-# A question from the book can have a fifth or sixth option, so letters run to F.
+# A "Choose two" question has five options, and one from the book can have six, so letters run to F.
 A_RE = re.compile(r"^\*\*(\d+)\. ([A-F](?:, [A-F])*)\.\*\*\s*(.*)$", re.M)
 CASE_RE = re.compile(r"^#### Case \d+\b.*$", re.M)
 
@@ -245,19 +245,20 @@ def validate(source, as_mock):
     longest = shortest = 0; spread = defaultdict(int); doms = defaultdict(int)
     for n in sorted(qs):
         b = qs[n]; opts = options_of(b); want, expl = key[n]
-        if sorted(opts) != ["A", "B", "C", "D"]: probs.append(f"question {n} needs exactly four options, A to D"); continue
         two = "Choose two" in b; one = "Choose one" in b
+        if sorted(opts) != list("ABCDE" if two else "ABCD"): probs.append(f"question {n} needs exactly {'five options, A to E' if two else 'four options, A to D'}"); continue
         if not (one or two): probs.append(f"question {n} must say *Choose one.* or *Choose two.*")
         if two != (len(want) == 2) or len(want) > 2: probs.append(f"question {n}: the key has {len(want)} letter(s) but the question says {'Choose two' if two else 'Choose one'}")
         for l in want: spread[l] += 1
         lens = {k: len(v) for k, v in opts.items()}
         if len(want) == 1:
             w = next(iter(want))
-            longest += lens[w] == max(lens.values()); shortest += lens[w] == min(lens.values())
+            rest = [v for k, v in lens.items() if k != w]
+            longest += lens[w] > max(rest); shortest += lens[w] < min(rest)  # a tie gives nothing away
         if not re.search(r"Paper (?:N, Domain [1-5]|S, Domain [1-4]) \(|Bootcamp only", expl): probs.append(f"answer {n} must name its PCCD-F paper and domain (*PCCD-F Paper N, Domain 3 (CCNA 3: IP routing).*)")
         else: doms[domain_of(expl)] += 1
         if not re.search(r"(?:Re-read|Read):.*\]\(", expl): probs.append(f"answer {n} must end with a Read: link to the page, the lesson or the step section it was written from")
-        for l in "ABCD":
+        for l in sorted(opts):
             if l not in want and f"({l})" not in expl and f"{l} " not in expl and f"{l}," not in expl: probs.append(f"answer {n} must say why option {l} is wrong"); break
     singles = sum(1 for n in key if len(key[n][0]) == 1)
     if singles >= 8:
@@ -281,11 +282,11 @@ def validate(source, as_mock):
         mine = os.path.abspath(source)
         for f in glob.glob(os.path.join(root, "step-*", "README.md")) + glob.glob(os.path.join(root, "step-*", "mock-*", "*.md")) + glob.glob(os.path.join(root, "step-35-*", "ai-basics", "*.md")) + glob.glob(os.path.join(root, "step-*", "work", "**", "questions.md"), recursive=True):
             if os.path.abspath(f).startswith(mine + os.sep): continue
-            t = open(f, encoding="utf-8").read(); known_urls |= set(re.findall(r"https://agentfactory\.panaversity\.org/[^)\s#]*", t))
+            t = open(f, encoding="utf-8").read(); known_urls |= set(re.findall(r"https://(?:agentfactory|aicybersecurity)\.panaversity\.org/[^)\s#]*", t))
             old += [stem_of(m.group(0)) for m in re.finditer(r"^\*\*\d+\.\*\* .*$", t, re.M)]
         steps = {os.path.basename(d) for d in glob.glob(os.path.join(root, "step-*"))}
         for n, (_, expl) in key.items():
-            for u in re.findall(r"https://agentfactory\.panaversity\.org/[^)\s#]*", expl):
+            for u in re.findall(r"https://(?:agentfactory|aicybersecurity)\.panaversity\.org/[^)\s#]*", expl):
                 if u not in known_urls: probs.append(f"answer {n} links {u}, which no step or mock links: use a lesson link from the step's README"); break
             for s in re.findall(r"\]\((?:\.\./)+(step-[^/)#]+)", expl):
                 if s not in steps: probs.append(f"answer {n} links a step folder that doesn't exist: {s}"); break
@@ -296,17 +297,22 @@ def validate(source, as_mock):
     return probs
 
 BOOK = "https://agentfactory.panaversity.org/"
+CYBER = "https://aicybersecurity.panaversity.org/"
 
 def learn_first_links(step):
     t = open(os.path.join(step, "README.md"), encoding="utf-8").read()
     s = t.find("## Learn first")
     if s < 0: sys.exit(f"{step}/README.md has no Learn first section.")
     e = t.find("\n## ", s + 5); sec = t[s:e if e > 0 else len(t)]
+    # The lessons that can wait are left out: the learner may not have read them.
+    sec = re.sub(r"(?m)^\*\*Helps too, and can wait:\*\*.*$", "", sec)
     out = []
-    for u in re.findall(r"\((https://agentfactory\.panaversity\.org/[^)#\s]+)", sec):
+    for u in re.findall(r"\((https://(?:agentfactory|aicybersecurity)\.panaversity\.org/[^)#\s]+)", sec):
         if not u.endswith("/"): u += "/"
         # The chapter's own Check yourself round is graded and done in the book, unaided: leave it out.
         if u.rstrip("/").endswith("/check-yourself"): continue
+        # So are the book's practice exams, and its exam map has no questions.
+        if re.search(r"/(?:practice-exam|exam-map)$", u.rstrip("/")): continue
         if u not in out: out.append(u)
     return out
 
@@ -354,7 +360,7 @@ def page_quiz(html):
 def page_address(html, path):
     """Where a saved page lives on the book's site, from its quiz's path or its canonical link."""
     if path and path.endswith(".quiz.yaml"): return BOOK + path[:-len(".quiz.yaml")] + "/"
-    m = re.search(r'<link[^>]*rel="canonical"[^>]*href="(' + re.escape(BOOK) + r'[^"#?]*)"', html)
+    m = re.search(r'<link[^>]*rel="canonical"[^>]*href="((?:' + re.escape(BOOK) + "|" + re.escape(CYBER) + r')[^"#?]*)"', html)
     return m.group(1).rstrip("/") + "/" if m else BOOK
 
 def case_markdown(n, case):
@@ -396,6 +402,10 @@ def cmd_book(step, html_files):
     for url, html in pages:
         title, qs, cases, path = page_quiz(html)
         if url is None: url = page_address(html, path)
+        if url == BOOK:  # a saved page of AI vs. AI doesn't say where it lives, but its questions do
+            for c in cases:
+                href = next((q["read"]["href"] for q in c["questions"] if (q.get("read") or {}).get("href", "").startswith("/docs/")), None)
+                if href: url = CYBER + href.lstrip("/").split("#")[0]; break
         if not qs and not cases: print(f"No Check yourself questions found on {url}."); continue
         used.append(f"- [{title or url}]({url}): {len(qs) + sum(len(c['questions']) for c in cases)} questions" + (f", in {len(cases)} case{'s' if len(cases) > 1 else ''}" if cases else ""))
         lesson = f"*Book lesson: {title or 'this lesson'}.*"
@@ -406,7 +416,7 @@ def cmd_book(step, html_files):
                 qlines.append(case_question(n, q))
                 why = [f"({l}) {w.get('label', '')}: {w.get('why', '')}" for l, w in (q.get("wrong") or {}).items()]
                 read = q.get("read") or {}
-                link = f"[{read['title']}]({BOOK.rstrip('/')}{read['href']})" if read.get("title") and read.get("href") else f"[{title or 'the lesson'}]({url})"
+                link = f"[{read['title']}]({(CYBER if url.startswith(CYBER) else BOOK).rstrip('/')}{read['href']})" if read.get("title") and read.get("href") else f"[{title or 'the lesson'}]({url})"
                 alines.append(f"**{n}. {', '.join(sorted(right))}.** {one_line(q.get('because', ''))} {one_line(' '.join(why))} {lesson} Read: {link}\n")
         if qs and ncase: qlines.append("#### Single questions\n")
         for q in qs:
@@ -425,11 +435,13 @@ def cmd_reach():
     """Can this computer's code reach the book? The skill reads the book only from its website."""
     import urllib.request
     try:
-        req = urllib.request.Request(BOOK, headers={"User-Agent": "practice-questions-skill"})
-        code = urllib.request.urlopen(req, timeout=20).status
-        print(f"The book is reachable at {BOOK} (HTTP {code})."); return True
+        for site in (CYBER, BOOK):
+            req = urllib.request.Request(site, headers={"User-Agent": "practice-questions-skill"})
+            code = urllib.request.urlopen(req, timeout=20).status
+            print(f"The book is reachable at {site} (HTTP {code}).")
+        return True
     except Exception as e:
-        print(f"Can't reach {BOOK} from here ({e}).\nIn Claude: Settings > Capabilities > Code execution and file creation: turn on network access and add agentfactory.panaversity.org to the allowed domains (or allow all domains). Then start a new chat. Until then, save each lesson page from the browser and attach it.")
+        print(f"Can't reach {site} from here ({e}).\nIn Claude: Settings > Capabilities > Code execution and file creation: turn on network access and add aicybersecurity.panaversity.org and agentfactory.panaversity.org to the allowed domains (or allow all domains). Then start a new chat. Until then, save each lesson page from the browser and attach it.")
         return False
 
 def selftest():
@@ -442,14 +454,14 @@ def selftest():
     def case(name, ok): results.append((name, bool(ok)))
     root = tempfile.mkdtemp(prefix="pq-selftest-")
     url = BOOK + "x/lesson-one/"
-    opts = lambda r: "\n".join(f"- **{l}.** {'Right option text here' if l == r else 'Wrong option text, plausible'}" for l in "ABCD")
+    opts = lambda r, two=False: "\n".join(f"- **{l}.** {'Right option text here' if l == r else 'Wrong option text, plausible'}" for l in ("ABCDE" if two else "ABCD"))
     def qset(k, word="Scenario"):
-        return "".join(f"**{n}.** {word} {n}: what should the worker do? *Choose {'two' if n == 4 else 'one'}.*\n\n{opts('ABCD'[n % 4])}\n\n" for n in range(1, k + 1))
+        return "".join(f"**{n}.** {word} {n}: what should the worker do? *Choose {'two' if n == 4 else 'one'}.*\n\n{opts('ABCD'[n % 4], n == 4)}\n\n" for n in range(1, k + 1))
     def aset(k, dom=lambda n: "Paper N, Domain 3 (CCNA 3", read="*Read:* [Lesson one](" + url + ")"):
-        return "".join(f"**{n}. {'A, C' if n == 4 else 'ABCD'[n % 4]}.** Because. (A) no. (B) no. (C) no. (D) no. *PCCD-F {dom(n)}: Test domain).* {read}\n\n" for n in range(1, k + 1))
+        return "".join(f"**{n}. {'A, C' if n == 4 else 'ABCD'[n % 4]}.** Because. (A) no. (B) no. (C) no. (D) no. (E) no. *PCCD-F {dom(n)}: Test domain).* {read}\n\n" for n in range(1, k + 1))
     qs, ans = qset(5), aset(5, read="*Read:* [Key concepts](#key-concepts)")
     step = os.path.join(root, "step-01-test"); os.makedirs(step)
-    open(os.path.join(step, "README.md"), "w").write(f"# Step 01\n\n## Learn first\n\n- [Lesson one]({url})\n\n## Practice questions\n\n{qs}### Answers\n\n<details>\n\n{ans}</details>\n\n## Submission checklist\n")
+    open(os.path.join(step, "README.md"), "w").write(f"# Step 01\n\n## Learn first\n\n- [Lesson one]({url})\n- [Lesson of AI vs. AI]({CYBER}docs/x/lesson/)\n- [Practice exam]({CYBER}docs/x/practice-exam/)\n\n**Helps too, and can wait:** [Later]({CYBER}docs/x/later/).\n\n## Practice questions\n\n{qs}### Answers\n\n<details>\n\n{ans}</details>\n\n## Submission checklist\n")
     s36 = os.path.join(root, "step-36-timed-practice-and-booking"); os.makedirs(s36)
     open(os.path.join(s36, "README.md"), "w").write("# Step 36: Timed Practice and Booking\n\n## Learn first\n\n## Submission checklist\n")
     for name in ("mock-n-a", "mock-n-b", "mock-s-a", "mock-s-b"):
@@ -519,6 +531,7 @@ def selftest():
             {"topic": "Two", "ask": "Which two help?", "options": {l: "Option " + l for l in "ABCDE"}, "answer": ["A", "E"], "because": "They help.", "wrong": {l: {"label": "No", "why": "It does not."} for l in "BCD"}, "nearest": "B"}]}}
         page = '<html><title>Lesson two | Book</title><link rel="canonical" href="' + BOOK + 'x/lesson-two"/><script>self.__next_f.push([1,' + json.dumps(json.dumps(story)) + "])</script></html>"
         open(os.path.join(root, "page2.html"), "w").write(page)
+        case("book reads the lessons of both books, and leaves out what can wait", learn_first_links(os.path.join(root, "step-01-test")) == [url, CYBER + "docs/x/lesson/"])
         c, o = run("book", "step-01-test", "--html", "page2.html"); case("book copies a lesson's case and its questions", "Saved 2 book questions" in o and "in 1 case" in o)
         c, o = run("show", "step-01-test/work/book-questions", "2"); case("show prints the case with every one of its questions", "Case 1: The clinic's desk" in o and "1. No tool changes a record." in o and "Which two help?" in o and "What is wrong?" not in o)
         c, o = run("show", "step-01-test/work/book-questions", "1"); case("a log or file inside a question is shown whole", "$40 is shown" in o and "$$" not in o and "**9.** not a question\n---" in o and "**D.** Four" in o)
@@ -538,6 +551,9 @@ def selftest():
         c, o = run("validate", "step-01-test/work/extra/set-1"); case("validate refuses a domain the paper doesn't have", c != 0 and "PCCD-F paper" in o)
         open(os.path.join(ext, "answers.md"), "w").write("# Answers\n\n" + aset(5))
         c, o = run("validate", "step-01-test/work/extra/set-1"); case("validate passes a well-formed set", c == 0 and "READY" in o)
+        five = open(os.path.join(ext, "questions.md")).read(); open(os.path.join(ext, "questions.md"), "w").write(five.replace("- **E.** Wrong option text, plausible\n", ""))
+        c, o = run("validate", "step-01-test/work/extra/set-1"); case("validate refuses a choose-two question with four options", c != 0 and "question 4 needs exactly five options" in o)
+        open(os.path.join(ext, "questions.md"), "w").write(five)
         c, o = run("validate", "step-01-test/work/extra/set-1", "--mock"); case("validate --mock refuses a mock without its paper's question count", c != 0 and "not 5" in o)
         open(os.path.join(ext, "questions.md"), "w").write("# Extra\n\n> 🤖 Claude-written on today.\n\n#### Case 1: Too short\n\n> A shop.\n\n" + qs.replace("**2.**", "#### Single questions\n\n**2.**"))
         c, o = run("validate", "step-01-test/work/extra/set-1"); case("validate refuses a case with one question or too few facts", c != 0 and "has one question" in o and "keep a case between" in o)

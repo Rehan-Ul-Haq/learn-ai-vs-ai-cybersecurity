@@ -16,6 +16,17 @@ Some of the most damaging breaches need help from inside, and the Bank of Khyber
 
 ## Learn first
 
+**Read in the book first** (about 10 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 23, The Approval Rule**
+  - [23.3 Who May Say Yes, and for How Long?](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/the-approval-rule/who-may-say-yes/)
+- **Chapter 33, The Bank Robbery Pattern**
+  - [33.5 The Inside Job](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/the-bank-robbery-pattern/the-inside-job/)
+
+**Helps too, and can wait:** [23.1 Which Actions Need a Person?](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/the-approval-rule/which-actions-need-a-person/), [33.6 What an Attacker Does with It](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/the-bank-robbery-pattern/what-an-attacker-does/).
+
+**Go deeper, in *The AI Agent Factory*:**
+
 - [Chapter 7: The Authority Envelope](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/): an authority envelope for staff as well as workers
 - [Chapter 10: Governance and Responsible Use](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/): governance: who may do what, and who checks
 
@@ -63,7 +74,7 @@ Maker-checker for changing transfer limits and approving large payments (the mak
 
 > 🤝 **Use Claude Code or [OpenCode](../docs/set-up-opencode.md) for this step.** The prompts, the evidence and the grading are the same.
 >
-> 🛡️ **Our pick for the security work is OpenCode.** You choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
+> 🛡️ **Test with OpenCode, build and fix with Claude Code** ([two agents, two jobs](../docs/working-with-your-agent.md#two-agents-two-jobs)). In OpenCode you choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
 
 ### What good looks like
 

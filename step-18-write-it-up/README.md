@@ -16,7 +16,15 @@ A test nobody can read is worth nothing. You turn milestone 3's findings into a 
 
 ## Learn first
 
-> 📚 The book has no chapter on this step's subject (networking, servers, directories and endpoints are outside it), so this step links the official sources instead.
+**Read in the book first** (about 25 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 28, A Report That Gets Things Fixed**
+  - [28.1 What Makes a Finding?](https://aicybersecurity.panaversity.org/docs/attacking-safely/a-report-that-gets-things-fixed/what-makes-a-finding/)
+  - [28.2 How Bad Is It, in the Client's Words?](https://aicybersecurity.panaversity.org/docs/attacking-safely/a-report-that-gets-things-fixed/how-bad-is-it/)
+  - [28.3 One Page for the Leaders](https://aicybersecurity.panaversity.org/docs/attacking-safely/a-report-that-gets-things-fixed/one-page-for-the-leaders/)
+  - [28.4 When AI Writes the Summary](https://aicybersecurity.panaversity.org/docs/attacking-safely/a-report-that-gets-things-fixed/when-ai-writes-the-summary/)
+  - [28.5 The Retest](https://aicybersecurity.panaversity.org/docs/attacking-safely/a-report-that-gets-things-fixed/the-retest/)
+  - [28.6 Telling a Stranger About Their Flaw](https://aicybersecurity.panaversity.org/docs/attacking-safely/a-report-that-gets-things-fixed/telling-a-stranger/)
 
 **Official docs**
 
@@ -63,7 +71,7 @@ The work of an FDE and a security consultant is judged by the report, not the ex
 
 > 🤝 **Use Claude Code or [OpenCode](../docs/set-up-opencode.md) for this step.** The prompts, the evidence and the grading are the same.
 >
-> 🛡️ **Our pick for the security work is OpenCode.** You choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
+> 🛡️ **Test with OpenCode, build and fix with Claude Code** ([two agents, two jobs](../docs/working-with-your-agent.md#two-agents-two-jobs)). In OpenCode you choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
 
 ### What good looks like
 

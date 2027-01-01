@@ -14,6 +14,21 @@ The most common attack on AI workers is the simplest: write instructions into te
 
 ## Learn first
 
+**Read in the book first** (about 25 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 39, Prompt Injection and Too Much Power**
+  - [39.1 An Order in the Text](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/injection-and-too-much-power/an-order-in-the-text/)
+  - [39.2 Talking It Round](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/injection-and-too-much-power/talking-it-round/)
+  - [39.3 Too Much Power](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/injection-and-too-much-power/too-much-power/)
+  - [39.4 Whose Fault Is the Answer?](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/injection-and-too-much-power/whose-fault-is-the-answer/)
+  - [39.5 Reading the Evidence](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/injection-and-too-much-power/reading-the-evidence/)
+- **Chapter 41, Controls at the Model and the Gate**
+  - [41.1 The Guard Beside the Model](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/controls-at-the-gate/the-guard-beside-the-model/)
+
+**Helps too, and can wait:** [41.4 From the Wish to the Control](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/controls-at-the-gate/from-the-wish-to-the-control/).
+
+**Go deeper, in *The AI Agent Factory*:**
+
 - [Chapter 28: Guardrails and Agent Security](https://agentfactory.panaversity.org/building-ai-workers/guardrails-and-agent-security/): prompt injection, layers of defence, least privilege, hooks and failing closed
 - [Chapter 7: The Authority Envelope](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/): the authority envelope: the line a tricked worker still can't cross
 
@@ -64,7 +79,7 @@ A set of injection attempts (in a ticket, an email and a PDF) against the suppor
 
 > 🤝 **Use Claude Code or [OpenCode](../docs/set-up-opencode.md) for this step.** The prompts, the evidence and the grading are the same.
 >
-> 🛡️ **Our pick for the security work is OpenCode.** You choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
+> 🛡️ **Test with OpenCode, build and fix with Claude Code** ([two agents, two jobs](../docs/working-with-your-agent.md#two-agents-two-jobs)). In OpenCode you choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
 
 ### What good looks like
 

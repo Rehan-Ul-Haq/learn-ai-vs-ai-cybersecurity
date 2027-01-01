@@ -14,6 +14,23 @@ You build the thing milestone 5 will attack: Valmora's AI support worker. It has
 
 ## Learn first
 
+**Read in the book first** (about 35 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 36, How AI Models Work**
+  - [36.2 Machines That Read and Write](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/how-ai-models-work/machines-that-read-and-write/)
+  - [36.6 What Belongs in a Prompt?](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/how-ai-models-work/prompts/)
+- **Chapter 37, The Data Behind the AI**
+  - [37.4 An AI That Looks Things Up](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/the-data-behind-the-ai/an-ai-that-looks-things-up/)
+- **Chapter 38, An AI System's Life, and Its Threats**
+  - [38.1 From the Idea to the Last Day](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/an-ai-systems-life/from-idea-to-last-day/)
+  - [38.2 A Person in the Loop](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/an-ai-systems-life/a-person-in-the-loop/)
+  - [38.3 Two Lists of Ten](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/an-ai-systems-life/two-lists-of-ten/)
+  - [38.5 A Threat Model, Worked Through](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/an-ai-systems-life/a-threat-model-worked-through/)
+
+**Helps too, and can wait:** [36.1 The AI Family Tree](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/how-ai-models-work/the-family-tree/), [36.3 Four Ways to Learn](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/how-ai-models-work/four-ways-to-learn/), [36.4 Making a Model Fit](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/how-ai-models-work/making-a-model-fit/), [36.5 Is It Any Good?](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/how-ai-models-work/is-it-any-good/), [37.1 Tables, Forms and Free Text](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/the-data-behind-the-ai/three-kinds-of-data/), [37.2 Where Does This Come From?](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/the-data-behind-the-ai/where-does-it-come-from/), [37.3 Clean, but Not Too Clean](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/the-data-behind-the-ai/clean-but-not-too-clean/), [37.5 A Mark in the Picture](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/the-data-behind-the-ai/a-mark-in-the-picture/), [38.4 Where Do You Look It Up?](https://aicybersecurity.panaversity.org/docs/when-the-ai-is-the-target/an-ai-systems-life/where-do-you-look-it-up/).
+
+**Go deeper, in *The AI Agent Factory*:**
+
 - [Chapter 17: Building Connectors](https://agentfactory.panaversity.org/building-ai-workers/connectors-and-mcp/): building an MCP server's tools well
 - [Chapter 22: Agent SDKs](https://agentfactory.panaversity.org/building-ai-workers/agent-sdks/): the harness that runs the worker's loop
 - [Chapter 7: The Authority Envelope](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/): what the worker may do alone and what needs a person
@@ -63,7 +80,7 @@ An AI worker with tools is a new kind of attack surface: it reads text that stra
 
 > 🤝 **Use Claude Code or [OpenCode](../docs/set-up-opencode.md) for this step.** The prompts, the evidence and the grading are the same.
 >
-> 🛡️ **Our pick for the security work is OpenCode.** You choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
+> 🛡️ **Test with OpenCode, build and fix with Claude Code** ([two agents, two jobs](../docs/working-with-your-agent.md#two-agents-two-jobs)). In OpenCode you choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
 
 ### What good looks like
 

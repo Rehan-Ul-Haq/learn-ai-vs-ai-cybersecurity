@@ -14,6 +14,27 @@ Every machine and router now sends its logs to Wazuh, and Sentinel goes live: a 
 
 ## Learn first
 
+**Read in the book first** (about 35 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 4, How an Autonomous Attack Unfolds**
+  - [4.4 The Stages of an Attack](https://aicybersecurity.panaversity.org/docs/the-new-threat/how-an-attack-unfolds/stages-of-an-attack/)
+  - [4.5 A Planner and Its Workers](https://aicybersecurity.panaversity.org/docs/the-new-threat/how-an-attack-unfolds/planner-and-workers/)
+- **Chapter 19, What a Defender Must Know**
+  - [19.3 Logs That Can Be Trusted](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/what-a-defender-must-know/logs-you-can-trust/)
+  - [19.4 Many Formats, One Shape, and No Blind Trust in Data](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/what-a-defender-must-know/many-formats-one-shape/)
+  - [19.6 What an Attacker Does with It](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/what-a-defender-must-know/what-an-attacker-does/)
+- **Chapter 20, Can You Read What Your Agent Wrote?**
+  - [20.5 Many Things at Once, and a Time Limit](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/read-what-your-agent-wrote/many-things-at-once/)
+  - [20.6 What an Attacker Does with It](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/read-what-your-agent-wrote/what-an-attacker-does/)
+- **Chapter 21, The Defender's Tools**
+  - [21.5 A Bridge into a Client's Own Network](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/the-defenders-tools/a-bridge-into-the-network/)
+- **Chapter 29, What a SOC Does**
+  - [29.3 Which Tool Sees What?](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/what-a-soc-does/which-tool-sees-what/)
+
+**Helps too, and can wait:** [4.7 What an AI Attacker Hides, and What It Leaves Behind](https://aicybersecurity.panaversity.org/docs/the-new-threat/how-an-attack-unfolds/hides-and-leaves-behind/), [20.1 One Job in Two Languages](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/read-what-your-agent-wrote/one-job-in-two-languages/), [21.1 Where AI Helps, and Where a Plain Tool Is Better](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/the-defenders-tools/where-ai-helps/), [29.1 Who Works in a SOC?](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/what-a-soc-does/who-works-in-a-soc/), [29.2 From Event to Alert to Incident](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/what-a-soc-does/event-alert-incident/), [29.4 Is This Alert Real?](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/what-a-soc-does/is-this-alert-real/).
+
+**Go deeper, in *The AI Agent Factory*:**
+
 - [Chapter 7: The Authority Envelope](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/): what Sentinel may do alone, and what needs a person
 
 **Official docs**
@@ -64,7 +85,7 @@ Wazuh agents on every server and desktop, syslog from every router, Suricata's a
 
 > 🤝 **Use Claude Code or [OpenCode](../docs/set-up-opencode.md) for this step.** The prompts, the evidence and the grading are the same.
 >
-> 🛡️ **Our pick for the security work is OpenCode.** You choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
+> 🛡️ **Test with OpenCode, build and fix with Claude Code** ([two agents, two jobs](../docs/working-with-your-agent.md#two-agents-two-jobs)). In OpenCode you choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
 
 ### What good looks like
 

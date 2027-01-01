@@ -16,7 +16,14 @@ Desktops and laptops are where staff click, where malware lands and where an att
 
 ## Learn first
 
-> 📚 The book has no chapter on this step's subject (networking, servers, directories and endpoints are outside it), so this step links the official sources instead.
+**Read in the book first** (about 15 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 30, Walls Inside the Walls**
+  - [30.4 What Is This Program Doing?](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/walls-inside-the-walls/what-is-this-program-doing/)
+  - [30.5 Approved Programs Only, and the Lost Laptop](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/walls-inside-the-walls/approved-programs-and-the-lost-laptop/)
+  - [30.6 What an Attacker Does with It](https://aicybersecurity.panaversity.org/docs/the-soc-that-never-sleeps/walls-inside-the-walls/what-an-attacker-does/)
+
+**Helps too, and can wait:** [18.5 What Runs on a Computer?](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/security-from-the-ground-up/what-runs-on-a-computer/).
 
 **Official docs**
 
@@ -63,7 +70,7 @@ Wazuh agents with endpoint rules and auditd on the staff desktops; application a
 
 > 🤝 **Use Claude Code or [OpenCode](../docs/set-up-opencode.md) for this step.** The prompts, the evidence and the grading are the same.
 >
-> 🛡️ **Our pick for the security work is OpenCode.** You choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
+> 🛡️ **Test with OpenCode, build and fix with Claude Code** ([two agents, two jobs](../docs/working-with-your-agent.md#two-agents-two-jobs)). In OpenCode you choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
 
 ### What good looks like
 

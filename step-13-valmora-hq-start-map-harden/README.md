@@ -12,7 +12,19 @@ Now the bank gets its servers. You start the ready-made Valmora HQ lab (a Samba 
 
 ## Learn first
 
-> 📚 The book has no chapter on this step's subject (networking, servers, directories and endpoints are outside it), so this step links the official sources instead.
+**Read in the book first** (about 25 minutes, and a few questions at the end of each lesson)
+
+- **Chapter 18, Security from the Ground Up**
+  - [18.1 What Are We Protecting?](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/security-from-the-ground-up/what-are-we-protecting/)
+  - [18.2 Threat, Weakness and Risk](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/security-from-the-ground-up/threat-weakness-risk/)
+  - [18.5 What Runs on a Computer?](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/security-from-the-ground-up/what-runs-on-a-computer/)
+  - [18.6 One Directory for the Whole Company](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/security-from-the-ground-up/one-directory/)
+  - [18.8 What an Attacker Does with It](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/security-from-the-ground-up/what-an-attacker-does/)
+- **Chapter 19, What a Defender Must Know**
+  - [19.1 The List of Everything You Own](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/what-a-defender-must-know/the-list-of-everything/)
+  - [19.2 Hardening and Updates](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/what-a-defender-must-know/hardening-and-updates/)
+
+**Helps too, and can wait:** [18.7 How a Web Application and Its API Work](https://aicybersecurity.panaversity.org/docs/building-an-ai-defender/security-from-the-ground-up/web-application-and-api/).
 
 **Official docs**
 
@@ -60,7 +72,7 @@ Valmora HQ's servers running beside your network; `assets.md` listing every mach
 
 > 🤝 **Use Claude Code or [OpenCode](../docs/set-up-opencode.md) for this step.** The prompts, the evidence and the grading are the same.
 >
-> 🛡️ **Our pick for the security work is OpenCode.** You choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
+> 🛡️ **Test with OpenCode, build and fix with Claude Code** ([two agents, two jobs](../docs/working-with-your-agent.md#two-agents-two-jobs)). In OpenCode you choose the model, so one company's safety checks can't stop allowed work; and it can run free or entirely on your laptop ([all the reasons](../docs/set-up-opencode.md#why-opencode-is-our-pick-for-security-work)). Its fence tests must pass first ([Step 00](../step-00-ready-scoped-and-sworn/), instruction 10). The scope guard works only in Claude Code, so in OpenCode read every target before you approve it. **Did Claude switch to an older model, or stop?** [What to do](../docs/when-claude-switches-models.md).
 
 ### What good looks like
 
