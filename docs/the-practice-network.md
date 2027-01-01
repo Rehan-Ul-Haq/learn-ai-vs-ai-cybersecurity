@@ -42,7 +42,7 @@ flowchart LR
   HQR --- WAZ
 ```
 
-- **Head office:** `hq-rtr` (an FRRouting router that is also the firewall, from step 19), `hq-sw1` (the core switch; step 3 adds `hq-sw2` with two cables, for spanning tree and link aggregation), an admin desktop and a staff desktop.
+- **Head office:** `hq-rtr` (an FRRouting router that is also the firewall, from step 19), `hq-sw1` (the core switch; step 3 adds `hq-sw2` with two cables, for spanning tree and link aggregation, and on it a second staff desktop, a guest laptop, an ATM and a desk phone, all small Linux machines), an admin desktop and a staff desktop.
 - **Three branches,** each a router and a staff desktop, joined to head office over simulated WAN links. Your plan covers 40 branches on paper; three are built, and adding a fourth is step 7's timed drill.
 - **The servers** (`lab/up.sh --servers`, in step 1 for its web page and from step 13): `dc1` (a Samba Active Directory-compatible directory), `files` (Samba file shares), `web` (Valmora's internet banking front page, made up), `mail` (the lab's own mail server, made-up staff only) and `juice` ([OWASP Juice Shop](https://owasp.org/www-project-juice-shop/), a deliberately insecure practice shop).
 - **The SOC** (`lab/up.sh --soc`, from step 14): Wazuh on its own network, which the lab can reach but not pass through.
